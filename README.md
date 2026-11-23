@@ -57,26 +57,21 @@ Sistema modular de e-commerce desarrollado por fases, que permite:
 
 ## 📂 Estructura del Proyecto
 
+Son **tres repos git**. `api/` y `web/` son independientes y cada uno se despliega
+en Hostinger al hacer push a su `main`; el repo raíz no los registra, solo guarda lo que los une.
+
 ```
-project-marketplace/
-├── docs/                        # 📚 Documentación completa
-│   ├── REQUIREMENTS.md          # Levantamiento de requerimientos
-│   ├── DATABASE_SCHEMA.md       # Diagrama de base de datos
-│   ├── USER_FLOWS.md            # Diagramas de flujo de usuario
-│   ├── ARCHITECTURE.md          # Arquitectura del sistema
-│   └── ROADMAP.md               # Roadmap de desarrollo
-│
-├── web/                         # 🌐 Aplicación React Web (Fase 1)
-│   └── (pendiente)
-│
-├── mobile/                      # 📱 App React Native (Fase 4)
-│   └── (pendiente)
-│
-├── backend/                     # 🔧 API Node.js (Fase 2)
-│   └── (pendiente)
-│
-└── README.md                    # Este archivo
+project-marketplace/             # repo raíz: alexjr17/project-marketplace
+├── api/                         # repo propio: alexjr17/project-marketplace-api (Laravel 12)
+├── web/                         # repo propio: alexjr17/project-marketplace-web (React 19 + Vite)
+│   └── dist/                    # build que sirve producción (se commitea, sin source maps)
+├── docs/                        # documentación
+├── recursos/                    # maniquíes 3D de referencia
+├── docker-compose.yml           # entorno local (front :5173, API :8000, MariaDB :3307)
+└── README.md
 ```
+
+Para clonar todo: clonar el repo raíz y, dentro de él, `api/` y `web/` desde sus repos.
 
 ---
 

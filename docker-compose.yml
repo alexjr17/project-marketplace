@@ -1,4 +1,4 @@
-﻿services:
+services:
   # Base de datos MariaDB
   db:
     image: mariadb:10.11

@@ -51,3 +51,13 @@ api/uploads/
 
 # Archivos de debug temporales
 api/routes/debug-*.php
+
+# api/ y web/ son repos git independientes (cada uno se despliega en Hostinger
+# al hacer push a su main). Este repo raíz solo guarda lo que los une:
+# docker-compose, documentación y recursos.
+/api/
+/web/
+
+# Archivos sueltos que no van al repo
+*.zip
+/fotos-ia-3d/

@@ -1,9 +1,0 @@
-export { default as api } from './api.service';
-export { default as authService } from './auth.service';
-export { default as productsService } from './products.service';
-export { default as catalogsService } from './catalogs.service';
-export { default as settingsService } from './settings.service';
-export { default as ordersService } from './orders.service';
-export { default as usersService } from './users.service';
-export { default as addressesService } from './addresses.service';
-export { default as rolesService } from './roles.service';
