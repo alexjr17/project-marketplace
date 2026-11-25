@@ -37,8 +37,8 @@ services:
       # locales (/uploads/...) a URLs HTTPS públicas cuando publica fotos en
       # Facebook/Instagram (Meta tiene que poder descargar la imagen).
       NGROK_DOMAIN: ${NGROK_DOMAIN:-}
-      # Asistente de IA del módulo de mensajería. Opciones: mock | groq.
-      AI_PROVIDER: ${AI_PROVIDER:-mock}
+      # Asistente de IA del módulo de mensajería: mock | groq. Vacío = groq si hay GROQ_API_KEY.
+      AI_PROVIDER: ${AI_PROVIDER:-}
       GROQ_API_KEY: ${GROQ_API_KEY:-}
       GROQ_ASSISTANT_MODEL: ${GROQ_ASSISTANT_MODEL:-openai/gpt-oss-20b}
     ports:
