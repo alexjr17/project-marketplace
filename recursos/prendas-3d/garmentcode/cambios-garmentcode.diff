@@ -1,5 +1,24 @@
+diff --git a/assets/garment_programs/collars.py b/assets/garment_programs/collars.py
+index feedd4f..974171d 100644
+--- a/assets/garment_programs/collars.py
++++ b/assets/garment_programs/collars.py
+@@ -76,6 +76,14 @@ def CircleNeckHalf(depth, width, **kwargs):
+     subdiv = circle.subdivide_len([0.5, 0.5])
+     return pyg.EdgeSequence(subdiv[0])
+ 
++def CrewNeckHalf(depth, width, angle=0, **kwargs):
++    """Cuello redondo de confección (Vexa): la curva sale perpendicular a la costura del hombro
++    (inclinada `angle` grados) y llega horizontal al centro. Así frente y espalda, cosidos por el hombro,
++    forman un solo óvalo sin esquina."""
++    t = np.tan(np.deg2rad(angle)) if 0 < angle < 80 else 0.0
++    cx = min(t * depth, width / 2 * 0.9)
++    return pyg.EdgeSequence(pyg.CurveEdge([0, 0], [width / 2, -depth], [[cx, -depth]], relative=False))
++
+ def Bezier2NeckHalf(depth, width, flip=False, x=0.5, y=0.3, **kwargs):
+     """2d degree Bezier curve as neckline"""
+ 
 diff --git a/pygarment/meshgen/garment.py b/pygarment/meshgen/garment.py
-index 2a75f81..4eb9bcf 100644
+index 2a75f81..e4f6b93 100644
 --- a/pygarment/meshgen/garment.py
 +++ b/pygarment/meshgen/garment.py
 @@ -90,7 +90,7 @@ class Cloth:
@@ -43,7 +62,18 @@ index 2a75f81..4eb9bcf 100644
              # Starts sim from smoothed-out body and slowly restores original details
              smoothing_total_smoothing_factor = config.smoothing_total_smoothing_factor
              smoothing_num_steps = config.smoothing_num_steps
-@@ -382,6 +405,15 @@ class Cloth:
+@@ -175,6 +198,10 @@ class Cloth:
+             self.body_vertices_device_buffer = wp.array(body_vertices, dtype=wp.vec3, device=self.device)
+             self.v_body = body_vertices
+         
++        # Vexa: caminar sin bajada de brazos también necesita el búfer del cuerpo
++        if getattr(self, 'vexa_walk', None) is not None and not hasattr(self, 'body_vertices_device_buffer'):
++            self.body_indices = body_indices
++            self.body_vertices_device_buffer = wp.array(body_vertices, dtype=wp.vec3, device=self.device)
+         self.body_mesh = wp.sim.Mesh(body_vertices, body_indices)
+         
+         body_pos = wp.vec3(0.0, 0, 0.0)
+@@ -382,6 +409,15 @@ class Cloth:
                  self.update_smooth_body_shape()
                  if self.sim_use_graph:
                      self.create_graph()
@@ -59,7 +89,7 @@ index 2a75f81..4eb9bcf 100644
              if (self.model.attachment_constraint 
                      and frame >= self.config.attachment_frames):  
                  self.model.attachment_constraint = False
-@@ -397,7 +429,7 @@ class Cloth:
+@@ -397,7 +433,7 @@ class Cloth:
              # Update vertices of last frame
              self.last_verts = self.current_verts
              # NOTE Makes a copy if particle_q device is not CPU

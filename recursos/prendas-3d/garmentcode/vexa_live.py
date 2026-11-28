@@ -8,6 +8,10 @@ def _n(P, F):
     for j in range(3): np.add.at(n, F[:, j], fn)
     return n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-12)
 def push(garment):
+    import os
+    fi = 'D:/herramientas/gc-out/faces_internas.npy'
+    if not getattr(garment, '_vexa_faces', False):
+        np.save(fi, np.asarray(garment.f_cloth).reshape(-1, 3)); garment._vexa_faces = True
     P = np.asarray(garment.current_verts, float) / 100; F = np.asarray(garment.f_cloth).reshape(-1, 3)
     BV = np.asarray(garment.v_body, float) / 100; BF = np.asarray(garment.f_body).reshape(-1, 3)
     U = np.c_[P[:, 0], P[:, 1]] * 1.0

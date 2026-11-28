@@ -45,6 +45,16 @@ maniquí, y convertido al formato del visor (4 piezas en el patrón: frente, esp
 
 Los scripts tienen rutas de la carpeta temporal donde se hicieron: ajustarlas antes de reutilizarlos.
 
+## Versión actual (v14)
+
+- Cuerpo: el promedio masculino de GarmentCode (`D:\herramientas\gc-bodies-mean`), brazos a ~33°; la
+  prenda se cose directo en esa pose. Tela de 180 g/m²: `garmentcode/vexa_180.yaml`
+  (`VEXA_PROPS=...`). Caminado suave (`WALK_TWIST=1.5 WALK_BOB=0.006`).
+- `conversion/build_store.sh <tag> <nombre>`: arma el modelo quieto, el paso caminando y el mapa de
+  costuras (`seams.py`: surcos, doble pespunte a 2,0/2,6 cm, tira de cuello de 2,2 cm con pespunte a 3 cm).
+- El jersey (tejido) lo dibuja el visor sobre el patrón: `knit` en `models.ts`.
+- Patrones de cada prenda en `patrones/<prenda>/`.
+
 ## Pendiente
 
 - Oversize y buzo con este método (GarmentCode trae capucha `Hood2Panels`, puños y pretina).

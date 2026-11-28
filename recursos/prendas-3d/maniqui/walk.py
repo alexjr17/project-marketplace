@@ -1,10 +1,13 @@
 # Ciclo de caminar en el lugar sobre el maniquí (sin esqueleto: giros por zonas con transiciones suaves).
 # Piernas desde la cadera + rodilla, brazos al revés de las piernas, torso sube/baja y gira un poco.
 import numpy as np, json, sys
-B=np.load('tripo-body33.npz'); V0=B['V']; FIT=json.load(open('tripo-fit33.json'))
-seg=json.load(open('D:/herramientas/gc-bodies/ggg_body_segmentation.json'))
+import os
+B=np.load(os.environ.get('WALK_BODY','tripo-body33.npz')); V0=B['V']; FIT=json.load(open(os.environ.get('WALK_FIT','tripo-fit33.json')))
+seg=json.load(open(os.environ.get('WALK_SEG','D:/herramientas/gc-bodies/ggg_body_segmentation.json')))
+OUTW=os.environ.get('WALK_OUT','D:/herramientas/gc-bodies/walk.npz')
 N=int(sys.argv[1]) if len(sys.argv)>1 else 66; RAMP=int(sys.argv[2]) if len(sys.argv)>2 else 2
-A_LEG=np.radians(20); A_KNEE=np.radians(35); A_ARM=np.radians(13); BOB=0.012; TWIST=np.radians(4)
+import os as _o
+A_LEG=np.radians(20); A_KNEE=np.radians(35); A_ARM=np.radians(13); BOB=float(_o.environ.get('WALK_BOB','0.012')); TWIST=np.radians(float(_o.environ.get('WALK_TWIST','4')))
 def ss(x): x=np.clip(x,0,1); return x*x*(3-2*x)
 def rot_x(P,c,a,w):   # giro alrededor del eje x por c, ángulo a por vértice (pesado)
     r=P-c; aa=a*w; ca,sa=np.cos(aa),np.sin(aa)
@@ -42,7 +45,7 @@ def pose(t,amp):
     return P
 ramp=np.array([pose(k/N,(k+1)/(RAMP*N)) for k in range(RAMP*N)],np.float32)
 loop=np.array([pose(k/N,1.0) for k in range(N)],np.float32)
-np.savez('D:/herramientas/gc-bodies/walk.npz',ramp=ramp,loop=loop)
+np.savez(OUTW,ramp=ramp,loop=loop)
 print('caminar: rampa',len(ramp),'cuadros, ciclo',len(loop),'cuadros')
 # vista: 8 poses del ciclo en fila para revisar
 import sys as _s; _s.path.insert(0,'../ov'); from glbio import write

@@ -13,7 +13,7 @@ from pygarment.meshgen.sim_config import PathCofig
 def main():
     name, design_path = sys.argv[1], sys.argv[2]
     body_name = sys.argv[3] if len(sys.argv) > 3 else 'tripo'
-    BODIES = Path('D:/herramientas/gc-bodies')
+    BODIES = Path(__import__('os').environ.get('VEXA_BODIES', 'D:/herramientas/gc-bodies'))
     OUT = Path('D:/herramientas/gc-out')
     OUT.mkdir(exist_ok=True)
     body = BodyParameters(str(BODIES / f'{body_name}.yaml'))
@@ -28,7 +28,7 @@ def main():
     spec = folder / f'{name}_specification.json'
     print('patrón:', spec)
 
-    props = Properties('./assets/Sim_props/vexa_sim_props.yaml')
+    props = Properties(__import__('os').environ.get('VEXA_PROPS', './assets/Sim_props/vexa_sim_props.yaml'))
     props.set_section_stats('sim', fails={}, sim_time={}, spf={}, fin_frame={}, body_collisions={}, self_collisions={})
     props.set_section_stats('render', render_time={})
     sysp = Properties('./system.json')

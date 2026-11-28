@@ -62,7 +62,17 @@ for p,side in ((2,-1),(3,1)):
     down=np.array([-side,-1.0,0]); down-=ax*(ax@down); down/=np.linalg.norm(down)
     sel=(piece[ea]==p)&(piece[eb]==p)&(half[ea]!=half[eb])
     mid=V[ee[sel]].mean(1); lower=((mid-mu)@down)>0
-    cut+=[tuple(e) for e in ee[sel][lower]]
-    print('manga',p,'costura delantera/trasera',int(sel.sum()),'se abre por abajo',int(lower.sum()))
+    cand=ee[sel][lower]
+    # solo el tramo continuo que nace en el puño (borde abierto de la manga): la costura de abajo
+    from scipy.sparse import coo_matrix as _c
+    from scipy.sparse.csgraph import connected_components as _cc
+    if len(cand):
+        vs=np.unique(cand); loc={v:i for i,v in enumerate(vs)}
+        n_,lab_=_cc(_c((np.ones(len(cand)),([loc[a] for a,_ in cand],[loc[b] for _,b in cand])),shape=(len(vs),len(vs))),directed=False)
+        Eall=np.sort(np.r_[F[:,[0,1]],F[:,[1,2]],F[:,[2,0]]],1); u_,c_=np.unique(Eall,axis=0,return_counts=True); open_v=set(u_[c_==1].ravel())
+        keep=set(lab_[i] for i,v in enumerate(vs) if v in open_v)
+        cand=np.array([e for e in cand if lab_[loc[e[0]]] in keep])
+    cut+=[tuple(e) for e in cand]
+    print('manga',p,'costura delantera/trasera',int(sel.sum()),'se abre por abajo',len(cand))
 print('caras por pieza',np.bincount(piece,minlength=4),'tamaño',V.min(0).round(3),V.max(0).round(3))
 np.save(f'{tag}-oP.npy',V); np.save(f'{tag}-oF.npy',F); np.save(f'{tag}-piece.npy',piece); np.save(f'{tag}-seam.npy',np.array(cut))
