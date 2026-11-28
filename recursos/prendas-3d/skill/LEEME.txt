@@ -1,0 +1,1 @@
+Copia de la skill instalada en ~/.claude/skills/prendas-3d (para reinstalarla en otro equipo, copiar esta carpeta ahí).
