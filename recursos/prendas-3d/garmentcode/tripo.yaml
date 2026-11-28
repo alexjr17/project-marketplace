@@ -1,0 +1,27 @@
+body:
+  arm_length: 56.5291
+  arm_pose_angle: 67.6
+  armscye_depth: 13.066
+  back_width: 47.7634
+  bum_points: 15.0581
+  bust: 96.8001
+  bust_line: 25.7952
+  bust_points: 16.7816
+  crotch_hip_diff: 9.8812
+  head_l: 27.1322
+  height: 178.0
+  hip_back_width: 45.7741
+  hip_inclination: 6.7451
+  hips: 87.321
+  hips_line: 24.3752
+  leg_circ: 59.9882
+  neck_w: 20.3361
+  shoulder_incl: 22.5059
+  shoulder_w: 38.5276
+  underbust: 87.6092
+  vert_bust_line: 21.4743
+  waist: 72.3666
+  waist_back_width: 33.0979
+  waist_line: 38.162
+  waist_over_bust_line: 41.411
+  wrist: 17.4648

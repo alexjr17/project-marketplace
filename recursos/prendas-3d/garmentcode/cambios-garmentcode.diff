@@ -1,0 +1,126 @@
+diff --git a/pygarment/meshgen/garment.py b/pygarment/meshgen/garment.py
+index 2a75f81..4eb9bcf 100644
+--- a/pygarment/meshgen/garment.py
++++ b/pygarment/meshgen/garment.py
+@@ -90,7 +90,7 @@ class Cloth:
+             self.create_graph()
+ 
+         self.last_verts = None
+-        self.current_verts = wp.array.numpy(self.state_0.particle_q)
++        self.current_verts = wp.array.numpy(self.state_0.particle_q).copy()
+ 
+     def build_stage(self, config):
+ 
+@@ -157,7 +157,30 @@ class Cloth:
+         )
+ 
+         # ------------ Add a body -----------      
+-        if self.enable_body_smoothing:
++        import os as _os
++        self.vexa_walk = None
++        if _os.environ.get('VEXA_WALK'):
++            _w = np.load(_os.environ['VEXA_WALK'])
++            def _sc(a):
++                a = a.astype(np.float64) * self.b_scale
++                if self.shift_y: a[..., 1] = a[..., 1] + self.shift_y
++                return a
++            self.vexa_walk = (_sc(_w['ramp']), _sc(_w['loop']))
++        _vend = _os.environ.get('VEXA_BODY_END')
++        if _vend:
++            # Vexa: el cuerpo pasa de la pose inicial a la final durante la simulación (p. ej. bajar los brazos)
++            ev, _, _ = self.load_obj(_vend)
++            ev = ev * self.b_scale
++            if self.shift_y:
++                ev[:, 1] = ev[:, 1] + self.shift_y
++            n = int(_os.environ.get('VEXA_MORPH_STEPS', '120')); f0 = int(_os.environ.get('VEXA_MORPH_FROM', '200')); gap = int(_os.environ.get('VEXA_MORPH_GAP', '1'))
++            self.enable_body_smoothing = True
++            self.body_smoothing_frames = [f0 + gap * i for i in range(n)]
++            self.body_smoothing_vertices_list = [body_vertices + (ev - body_vertices) * t for t in np.linspace(1.0, 1.0 / n, n)]
++            self.body_indices = body_indices
++            self.body_vertices_device_buffer = wp.array(body_vertices, dtype=wp.vec3, device=self.device)
++            self.v_body = body_vertices
++        elif self.enable_body_smoothing:
+             # Starts sim from smoothed-out body and slowly restores original details
+             smoothing_total_smoothing_factor = config.smoothing_total_smoothing_factor
+             smoothing_num_steps = config.smoothing_num_steps
+@@ -382,6 +405,15 @@ class Cloth:
+                 self.update_smooth_body_shape()
+                 if self.sim_use_graph:
+                     self.create_graph()
++            # Vexa: caminar (después de vestir): el cuerpo sigue la secuencia cuadro a cuadro
++            _wf = int(__import__('os').environ.get('VEXA_WALK_FROM', '0') or 0)
++            if self.vexa_walk is not None and frame >= _wf:
++                k = frame - _wf; ramp, loop = self.vexa_walk
++                verts = ramp[k] if k < len(ramp) else loop[(k - len(ramp)) % len(loop)]
++                self.body_smoothing_vertices_list = [verts]
++                self.update_smooth_body_shape()
++                if self.sim_use_graph:
++                    self.create_graph()
+             if (self.model.attachment_constraint 
+                     and frame >= self.config.attachment_frames):  
+                 self.model.attachment_constraint = False
+@@ -397,7 +429,7 @@ class Cloth:
+             # Update vertices of last frame
+             self.last_verts = self.current_verts
+             # NOTE Makes a copy if particle_q device is not CPU
+-            self.current_verts = wp.array.numpy(self.state_0.particle_q)  
++            self.current_verts = wp.array.numpy(self.state_0.particle_q).copy()  
+             
+     def update_smooth_body_shape(self):
+         body_vertices = self.body_smoothing_vertices_list.pop()
+diff --git a/pygarment/meshgen/simulation.py b/pygarment/meshgen/simulation.py
+index 304758f..aa1a05b 100644
+--- a/pygarment/meshgen/simulation.py
++++ b/pygarment/meshgen/simulation.py
+@@ -1,3 +1,5 @@
++import numpy as np
++import os
+ # Copyright (c) 2022 NVIDIA CORPORATION.  All rights reserved.
+ # NVIDIA CORPORATION and its licensors retain all intellectual property
+ # and proprietary rights in and to this software, related documentation
+@@ -146,12 +148,45 @@ def sim_frame_sequence(garment, config, store_usd=False, verbose=False):
+                 frame_num=frame
+             )
+ 
++        # Vexa: respaldo de la prenda justo antes de mover el cuerpo (p. ej. brazos a 45°)
++        if os.environ.get('VEXA_BODY_END') and frame == int(os.environ.get('VEXA_MORPH_FROM', '200')) - 1:
++            import numpy as _np
++            _np.save(os.environ.get('VEXA_SNAPSHOT', 'D:/herramientas/gc-out/antes_de_bajar.npy'), _np.asarray(garment.current_verts))
++            print('respaldo guardado antes de mover el cuerpo')
++        # Vexa: prenda en reposo justo antes de caminar (modelo quieto de la tienda)
++        if os.environ.get('VEXA_WALK') and frame == int(os.environ.get('VEXA_WALK_FROM', '0')) - 1:
++            import numpy as _np
++            _np.save(os.environ.get('VEXA_REST_OUT', 'D:/herramientas/gc-out/reposo.npy'), _np.asarray(garment.current_verts))
++            print('reposo guardado')
++        # Vexa: vista en vivo en Blender cada pocos cuadros
++        if os.environ.get('VEXA_LIVE') and frame % int(os.environ.get('VEXA_LIVE_EVERY', '5')) == 0:
++            try:
++                import vexa_live; vexa_live.push(garment)
++            except Exception as ex:
++                print('vista en vivo:', ex)
++
+         if verbose:
+             num_cloth_cloth_contacts = garment.count_self_intersections()
+             print(f'\nSelf-Intersection: {num_cloth_cloth_contacts}')
+ 
+         if frame >= config.zero_gravity_steps and frame >= config.min_sim_steps:
+             static, _ = garment.is_static()
++        if static and getattr(garment, 'body_smoothing_vertices_list', None) and os.environ.get('VEXA_BODY_END'):
++            static = False   # Vexa: todavía falta llevar el cuerpo a su pose final
++        # Vexa: caminar: no parar por quietud; grabar el último ciclo y terminar
++        if getattr(garment, 'vexa_walk', None) is not None:
++            _wf = int(os.environ.get('VEXA_WALK_FROM', '0')); _ramp, _loop = garment.vexa_walk
++            _cyc = int(os.environ.get('VEXA_WALK_CYCLES', '3'))
++            _rec0 = _wf + len(_ramp) + (_cyc - 1) * len(_loop); _end = _wf + len(_ramp) + _cyc * len(_loop)
++            static = False
++            if frame >= _rec0:
++                if not hasattr(garment, 'vexa_rec'): garment.vexa_rec = []
++                garment.vexa_rec.append(np.asarray(garment.current_verts).copy())
++            if frame >= _end - 1:
++                import numpy as _np
++                _np.save(os.environ.get('VEXA_WALK_OUT', 'D:/herramientas/gc-out/walk_frames.npy'), _np.array(garment.vexa_rec, _np.float32))
++                print('caminar grabado:', len(garment.vexa_rec), 'cuadros')
++                static = True
+         if static:
+             break
+ 
