@@ -30,7 +30,7 @@ for k in range(4):
         side=-1 if k==2 else 1
         # eje de la manga (PCA) apuntando hacia el hombro (hacia el cuerpo)
         X=V-c; _,_,vt=np.linalg.svd(X,full_matrices=False); ax=vt[0]
-        if ax[0]*side>0: ax=-ax
+        if ax[1]<0: ax=-ax          # hacia el hombro = hacia arriba (sirve con brazos en A o colgando)
         up=ax
     h=V@up; g,*_=np.linalg.lstsq(np.c_[UV,np.ones(len(UV))],h,rcond=None)
     rot=-np.pi/2-np.arctan2(g[1],g[0]); R=np.array([[np.cos(rot),-np.sin(rot)],[np.sin(rot),np.cos(rot)]])
@@ -69,8 +69,57 @@ Adj=_coo((np.ones(2*len(ee)),(np.r_[ee[:,0],ee[:,1]],np.r_[ee[:,1],ee[:,0]])),sh
 Nw=np.zeros((nW,3)); Nw[w]=N
 for _ in range(6): Nw=Nw+Adj@Nw; Nw/=np.maximum(np.linalg.norm(Nw,axis=1,keepdims=True),1e-12)
 Noff=Nw[w]
+# Tela doble cosida (DOBLE=1): tira del cuello (rib doblado) y dobladillos de puños y ruedo. Dentro de la
+# banda la tela es el doble de gruesa (la capa de adentro se corre más) y la de afuera sube un poco, con
+# un escalón corto en la línea del pespunte; el canto del borde queda redondeado (doblez).
+thick=np.full(len(Po),THICK); lift=np.zeros(len(Po)); band=np.zeros(len(Po))
+if os.environ.get('DOBLE'):
+    from scipy.sparse.csgraph import dijkstra as _dj
+    xf=np.load(f'{tag}-xf.npz'); cm=float(xf['k'])/100          # unidades del modelo por cm
+    Fw0=w[To]; E0=np.r_[Fw0[:,[0,1]],Fw0[:,[1,2]],Fw0[:,[2,0]]]; Es0=np.sort(E0,1); u0,c0=np.unique(Es0,axis=0,return_counts=True)
+    bd=u0[c0==1]; Pw=np.zeros((nW,3)); Pw[w]=Po
+    L0=np.linalg.norm(Pw[u0[:,0]]-Pw[u0[:,1]],axis=1)
+    G=_coo((np.r_[L0,L0],(np.r_[u0[:,0],u0[:,1]],np.r_[u0[:,1],u0[:,0]])),shape=(nW,nW)).tocsr()
+    # aberturas: lazos del borde; la más alta es el cuello
+    nb={}
+    for a_,b_ in bd: nb.setdefault(a_,[]).append(b_); nb.setdefault(b_,[]).append(a_)
+    seen=set(); loops=[]
+    for st in nb:
+        if st in seen: continue
+        lp=[st]; seen.add(st); pr=None; cu=st
+        while True:
+            nx=[q for q in nb[cu] if q!=pr and q not in seen]
+            if not nx: break
+            pr,cu=cu,nx[0]; lp.append(cu); seen.add(cu)
+        loops.append(np.array(lp))
+    top=max(range(len(loops)),key=lambda i: Pw[loops[i],1].mean())
+    bw=np.zeros(nW); bwN=np.zeros(nW)
+    for i,lp in enumerate(loops):
+        d=_dj(G,indices=lp,min_only=True)
+        W_=(float(os.environ.get('NECK_CM','2.2')) if i==top else float(os.environ.get('HEM_CM','2.8')))*cm
+        t_=np.clip((W_-d)/(0.4*cm),0,1); t_=t_*t_*(3-2*t_)      # escalón corto (2,5 mm) en el pespunte
+        bw=np.maximum(bw,t_)
+        if i==top: bwN=np.maximum(bwN,t_)
+    # Cuello acanalado (rib doblado, más grueso que el dobladillo): NECK_K más grosor y NECK_LIFT cm hacia afuera.
+    band=bw[w]; bandN=bwN[w]
+    thick=THICK*(1+float(os.environ.get('DOBLE_K','0.4'))*band+float(os.environ.get('NECK_K','0'))*bandN)
+    lift=(float(os.environ.get('LIFT','0.02'))*band+float(os.environ.get('NECK_LIFT','0'))*bandN)*cm   # +0,2 mm afuera
+    # Costuras entre piezas (hombro, costados, sisas, bajo la manga): dos capas cosidas -> franja del margen
+    # un poco más alta (SEAM_LIFT cm, ancho SEAM_CM) y un surco fino en la línea (SEAM_GROOVE cm).
+    if float(os.environ.get('SEAM_LIFT','0'))>0:
+        mult=np.bincount(w,minlength=nW); sw=np.nonzero(mult>1)[0]
+        sw=sw[~np.isin(sw,np.concatenate(loops))] if len(loops) else sw   # no los bordes de las aberturas
+        dS=_dj(G,indices=sw,min_only=True)/cm
+        SC=float(os.environ.get('SEAM_CM','1.0'))
+        tS=np.clip((SC-dS)/0.35,0,1); tS=tS*tS*(3-2*tS)
+        gS=np.exp(-(dS/0.09)**2)
+        liftS=(float(os.environ['SEAM_LIFT'])*tS-float(os.environ.get('SEAM_GROOVE','0.03'))*gS)*cm
+        lift=lift+liftS[w]
+        print('costuras: %d puntos de unión, franja %.1f cm, realce %.2f mm'%(len(sw),SC,float(os.environ['SEAM_LIFT'])*10))
+    Po=Po+Noff*lift[:,None]
+    print('tela doble: bandas en %d vértices (cuello %.1f cm, puños y ruedo %.1f cm)'%((band>0.5).sum(),float(os.environ.get('NECK_CM','2.2')),float(os.environ.get('HEM_CM','2.8'))))
 # adentro: la misma tela corrida hacia adentro, caras al revés
-Pi=Po-Noff*THICK; Ti=To[:,[0,2,1]]+len(Po)
+Pi=Po-Noff*thick[:,None]; Ti=To[:,[0,2,1]]+len(Po)
 # borde de las aberturas: une afuera y adentro
 Fw=w[To]; E=np.r_[Fw[:,[0,1]],Fw[:,[1,2]],Fw[:,[2,0]]]; Eo=np.r_[To[:,[0,1]],To[:,[1,2]],To[:,[2,0]]]
 Es=np.sort(E,1); u_,c_=np.unique(Es,axis=0,return_counts=True)
@@ -79,16 +128,48 @@ for (a,b),(oa,ob) in zip(E,Eo):
     if tuple(sorted((a,b))) in bset:
         rim.append([ob,oa,oa+len(Po)]); rim.append([ob,oa+len(Po),ob+len(Po)])
 rim=np.array(rim)
-allP=np.vstack([Po,Pi]); allU=np.vstack([Uo,np.tile(SPARE,(len(Pi),1))]); allN=np.vstack([N,-N])
-# el borde usa los vértices de afuera (uv de pieza): copias con uv sin estampar
-rv=np.unique(rim); remap=-np.ones(len(allP),int); remap[rv]=np.arange(len(rv))+len(allP)
-rimP=allP[rv]; rimU=np.tile(SPARE,(len(rv),1))
-# normal del borde: la de sus propias caras (mira hacia afuera de la abertura)
-fr=np.cross(allP[rim[:,1]]-allP[rim[:,0]],allP[rim[:,2]]-allP[rim[:,0]])
-accr=np.zeros((len(allP),3))
-for j in range(3): np.add.at(accr,rim[:,j],fr)
-rimN=accr[rv]; rimN/=np.maximum(np.linalg.norm(rimN,axis=1,keepdims=True),1e-12)
-allP=np.vstack([allP,rimP]); allU=np.vstack([allU,rimU]); allN=np.vstack([allN,rimN]); rim=remap[rim]
+if os.environ.get('DOBLE') and len(rim):
+    # Canto del doblez (puños, ruedo, cuello): medio tubo de tela de afuera hacia adentro, con RIM_SEG tramos
+    # sobre un semicírculo (normales del círculo: la luz rueda como en tela doblada, sin arista).
+    rv0=np.unique(rim[rim<len(Po)])
+    nbm={}
+    for t3 in To:
+        for a_ in t3:
+            for b_ in t3:
+                if a_!=b_: nbm.setdefault(a_,set()).add(b_)
+    rimset=set(rv0.tolist())
+    out_dir=np.zeros((len(Po),3))
+    for v in rv0:
+        inn=[q for q in nbm.get(v,()) if q not in rimset]
+        dvec=Po[v]-(Po[inn].mean(0) if inn else Po[v]); dvec-=Noff[v]*np.dot(dvec,Noff[v])
+        out_dir[v]=dvec/max(np.linalg.norm(dvec),1e-12)
+    K=int(os.environ.get('RIM_SEG','6')); nR=len(rv0); ri=-np.ones(len(Po),int); ri[rv0]=np.arange(nR)
+    C=(Po[rv0]+Pi[rv0])/2; rr=(thick[rv0]/2)[:,None]; nn0=Noff[rv0]; oo=out_dir[rv0]
+    ringP=[]; ringN=[]
+    for k in range(K+1):
+        th=np.pi*k/K; nk=np.cos(th)*nn0+np.sin(th)*oo
+        ringP.append(C+rr*nk); ringN.append(nk/np.maximum(np.linalg.norm(nk,axis=1,keepdims=True),1e-12))
+    rimP=np.vstack(ringP); rimN=np.vstack(ringN); base_r=len(Po)+len(Pi)
+    rf=[]
+    for (a,b),(oa,ob) in zip(E,Eo):
+        if tuple(sorted((a,b))) in bset:
+            for k in range(K):
+                a0,b0=base_r+k*nR+ri[oa],base_r+k*nR+ri[ob]; a1,b1=a0+nR,b0+nR
+                rf+=[[b0,a0,a1],[b0,a1,b1]]
+    rim=np.array(rf)
+    allP=np.vstack([Po,Pi,rimP]); allU=np.vstack([Uo,np.tile(SPARE,(len(Pi)+len(rimP),1))]); allN=np.vstack([N,-N,rimN])
+    rv=np.arange(base_r,base_r+len(rimP))
+    print('canto redondeado: %d puntos de borde x %d tramos'%(nR,K))
+else:
+    allP=np.vstack([Po,Pi]); allU=np.vstack([Uo,np.tile(SPARE,(len(Pi),1))]); allN=np.vstack([N,-N])
+    # el borde usa los vértices de afuera (uv de pieza): copias con uv sin estampar
+    rv=np.unique(rim); remap=-np.ones(len(allP),int); remap[rv]=np.arange(len(rv))+len(allP)
+    rimP=allP[rv]; rimU=np.tile(SPARE,(len(rv),1))
+    fr=np.cross(allP[rim[:,1]]-allP[rim[:,0]],allP[rim[:,2]]-allP[rim[:,0]])
+    accr=np.zeros((len(allP),3))
+    for j in range(3): np.add.at(accr,rim[:,j],fr)
+    rimN=accr[rv]; rimN/=np.maximum(np.linalg.norm(rimN,axis=1,keepdims=True),1e-12)
+    allP=np.vstack([allP,rimP]); allU=np.vstack([allU,rimU]); allN=np.vstack([allN,rimN]); rim=remap[rim]
 allT=np.vstack([To,Ti,rim])
 print('afuera',len(To),'adentro',len(Ti),'borde',len(rim),'vértices',len(allP))
 np.savez(out.replace('.glb','-map.npz'),src=np.concatenate(SRC),To=To,rv=rv,w=w,flip=np.array(flipped),thick=THICK)

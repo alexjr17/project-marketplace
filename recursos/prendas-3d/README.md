@@ -77,8 +77,15 @@ visor (4 piezas en el patrón) con costuras, tejido de punto y un paso caminando
 - Jersey de algodón 180 g/m² (`vexa_180.yaml`): `garment_edge_ke: 4`, `garment_edge_kd: 20`,
   `body_friction: 0.8`, `global_damping_factor: 0.35`. Con la tela "muy blanda" por defecto todo flameaba.
 - Caminado suave: `WALK_TWIST=1.5` (giro del torso), `WALK_BOB=0.006` (rebote); brazos y piernas igual.
-- En `frames.py`: el movimiento se suaviza en la tela (25 pasadas) y en el tiempo (paso en bucle), y **el
-  pecho, apoyado en el cuerpo, se amortigua al 25%** (`CHEST_DAMP=0.75`): sin eso "brincaba".
+- En `frames.py`: el movimiento se suaviza en la tela (25 pasadas) y en el tiempo (paso en bucle).
+- **No amortiguar todo el movimiento** (así se veía en cámara lenta). Con `CONTACT_BODY=<cuerpo.obj>` se
+  separa el movimiento en *de conjunto* (la tela acompaña al cuerpo: giro, vaivén, brazos; se conserva
+  entero) y *propio* (pliegues, bultitos). Lo propio se apaga donde la tela está apoyada (< 1,2 cm del
+  cuerpo: `CONTACT_MIN=0.12`, así el pecho no "brinca") y se refuerza donde cuelga (> 4 cm:
+  `FREE_GAIN=1.6`), y lo libre se balancea un poco más respecto al torso (`FREE_SWING=0.8`) con algo de
+  inercia (`FREE_DELAY=1.5` cuadros). Medido en la oversize: bultitos del pecho de 0,43 a 0,12 mm con la
+  misma amplitud de paso.
+- Usar el cuerpo con el pecho alisado (`mean_male33s`, sin pezones): con el original la tela marcaba dos puntos.
 
 **Costuras** (`seams.py`, se dibujan por distancia al borde, no por el borde dentado)
 - Hombro, costado y sisa: surco a 0,2 cm y su borde a 0,6 cm.
@@ -97,7 +104,72 @@ visor (4 piezas en el patrón) con costuras, tejido de punto y un paso caminando
 - Caminar sin bajar brazos necesitaba crear el búfer del cuerpo (arreglado en `garment.py`).
 - Blender abierto reproduciendo una animación le quita CPU a la simulación: pausarlo.
 
+## Moldes de oversize v25 (5 modelos de la tienda)
+
+`patrones/oversize-{relaxed,boxy,cropped,extra,largo}/` (spec, SVG, PDF, diseño y tela). Cuerpo `mean_male33s`
+(pecho 103, brazos 33°), jersey 260 g/m² (`tela-260g.yaml`: `garment_edge_ke 11.5`, `kd 34`, densidad 1.45).
+
+| Molde (clave) | Pecho | Largo | Hombro | Sisa | Manga | Axila / boca |
+|---|---|---|---|---|---|---|
+| relaxed (`oversize`) | 125 | 74 | 53,5 | 27 | 25 | 48 / 42 |
+| boxy (`oversize-boxy`) | 132 | 73 | 58,5 | 28 | 24 | 53 / 45 |
+| cropped (`oversize-cropped`) | 136 | 66 | 58,5 | 28 | 24 | 53 / 45 |
+| extra (`oversize-extra`) | 140 | 78 | 64,5 | 31 | 30 | 57 / 48 |
+| largo (`oversize-largo`) | 125 | 82 | 53,5 | 27 | 25 | 48 / 42 |
+
+Lo que se resolvió:
+- **Manga de hombro caído:** `sleeve_angle` 30–35 (no 50) da copa baja y manga ancha; con 50 la copa era alta
+  y la manga angosta (38 cm) y larga (35 cm), y la tela se amontonaba en el puño. Largo de manga ~24 cm desde
+  la costura. `drop_shoulder` (cm, cambio propio en `sleeves.py`) corre la sisa hacia el brazo.
+- Las sisas de cuerpo y manga ya miden lo mismo (medir el largo de la curva, no la cuerda).
+- **Escala real entre moldes:** `FIX_K=1.365 FIX_TOP=1.221` en `gc2store.py` (si no, un cropped se estira al
+  alto de los demás).
+- **Grosor:** cuello acanalado con grosor y relieve propios (`NECK_K=0.8`, `NECK_LIFT=0.12` cm en
+  `finalize.py`), dobladillos de 3,3 cm (`HEM_CM`, `DOBLE_K=0.6`), costuras `SEAM_K=1.1`.
+- **Tejido por gramaje:** `knit.weight` en `models.ts` (260): hilo más grueso y grano más marcado.
+- Simular 5 moldes a la vez en CPU: ~0,5 GB cada uno; reposo en el cuadro 520.
+
+**v26 (los 5 moldes, misma configuración en `conversion`/`inst26.sh` y en el visor):**
+- La prenda instalada se ve igual que la simulación: solo Taubin mínimo (`SM_PASSES=2`), bordes por defecto,
+  sin alisar la sisa ni promediar mangas (promediar con el espejo las dejaba como globos).
+- Tela delgada (`THICK=0.0018` ≈ 1,3 mm). Doble capa SOLO en las bocas: cuello (tira de 3 cm con canalé
+  0,3 cm), puños y ruedo (`DOBLE_K=1.2`, `NECK_K=0.85`). Hombro, costado y sisa: solo la línea fina del mapa.
+- Malla de simulación `resolution_scale` 1.0: con 0.8 la tela se comporta más blanda y la manga se arruga
+  como papel. (Mayor que 1 = malla más gruesa.)
+- Visor: `knit.map` = `jersey-algodon-relieve.png` (mallas en V, 4 × 4 cm, mipmaps) sutil; mechas a lo largo
+  del hilo de lejos; menos brillo especular en algodón pesado.
+
+## Método v27 (básicas `basica`, `basica-slim`, `basica-relaxed`; base para las oversize)
+
+Patrones en `patrones/basica-{regular,slim,relaxed}/` (el anterior quedó en `patrones/basica-v14/`).
+
+| Molde | Pecho | Largo | Hombro | Sisa | Manga | Axila / boca |
+|---|---|---|---|---|---|---|
+| regular | 109 | 72 | 41,5 | 22,7 | 23,6 | 34 / 36 |
+| slim | 103 | 71 | 38,5 | 21,6 | 22,7 | 33 / 34 |
+| relaxed | 116 | 74 | 46,5 | 24,2 | 24,3 | 39 / 39 |
+
+Tela: jersey 180 g/m² más flexible (`tela-180g.yaml`: `edge_ke 3.5`, `kd 18`, contacto 0,5 cm, fricción 0,5).
+
+1. **Cuerpo con brazos a 16°** (`cuerpo/mm_b16.obj`): `maniqui/bajar_brazos.py mean_male33s.obj seg.json mm_b16.obj 16`
+   gira cada brazo desde la articulación del hombro con pesos suaves que se reparten al deltoides y la axila.
+   Se probaron 8–25° y un maniquí sin brazos (`munon.py`): a 8–12° la manga se arruga contra el tronco
+   (1–4 mm de espacio), a 20–25° queda abierto; sin brazos la manga se aplasta y no sirve para caminar.
+2. **Ciclo de paso** con esos brazos: `maniqui/walk16.py 66 2` (`WALK_BODY=body-b16.npz WALK_FIT=fit-b16.json
+   WALK_TWIST=1.5 WALK_BOB=0.006`). Solo el brazo bracea (sin la franja del pecho, que dejaba un quiebre).
+3. **Simular** (`maniqui/run27w.sh`): cose con los brazos en A, `VEXA_BODY_END` baja a 16° entre los cuadros 220 y
+   400, asienta, guarda el reposo en el 639 y camina 2 ciclos grabando el último (`walk-<nombre>.npy`).
+4. **Instalar** (`conversion/instw27.sh <sim> <tag> <nombre>`): quieto (`inst26.sh`) + paso (`frames26.py`: cada
+   vértice de la tienda se mueve como su punto de la simulación; solo se quita ruido y se cierra el bucle) +
+   `morphs.mjs` + foto (`rpost.py`) + hoja de cuadros.
+5. **Bordes de doblez** (puños, ruedo, cuello) en `finalize.py`: medio tubo de tela con `RIM_SEG=6` tramos y normales
+   del círculo (antes una arista: parecía plástico); dos capas ≈ 2,9 mm; pespunte único a 2 cm (`HEM_STITCH`).
+   El canto y la cara de adentro no llevan el tejido dibujado (se veía como una red).
+6. `models.ts`: `garmentMold(...)` con `knit: { weight: 180, map }` y `walk: { model, fps: 30 }`; piezas medidas con
+   la guía de piezas (`shotsgrabN.mjs` + `pzmeas.py`) y aplicadas a las plantillas 4, 39 y 40.
+
 ## Pendiente
 
-- Oversize y buzo con este método (GarmentCode trae capucha `Hood2Panels`, puños y pretina).
+- Oversize: rediseño con las referencias de Marvelous/CLO (brazos 16°, manga con cuerpo) y su paso.
+- Buzo con este método (GarmentCode trae capucha `Hood2Panels`, puños y pretina). La oversize ya está (ver `patrones/oversize`).
 - Paso con avance real (hoy camina en el lugar, el ruedo casi no se balancea).

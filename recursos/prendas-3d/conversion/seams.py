@@ -31,28 +31,49 @@ for a,b in E:
     k='seam' if wc[key(w[a],w[b])]==2 else ('neck' if (y>ymin+0.75*(ymax-ymin) and Uo[a,1]<0.5) else 'hem')
     draw[k].line([(Uo[a,0]*S,Uo[a,1]*S),(Uo[b,0]*S,Uo[b,1]*S)],fill=255,width=3)
 dist={k:ndimage.distance_transform_edt(np.array(v)==0)/cm for k,v in layers.items()}   # cm al borde de cada tipo
+# bordes del patrón con dientecitos: la distancia se suaviza para que las líneas corran parejas
+dist={k:ndimage.gaussian_filter(d,float(__import__('os').environ.get('SEAM_SOFT','3'))) for k,d in dist.items()}
 yy,xx=np.mgrid[0:S,0:S]
-val=np.full((S,S),255.0)
-def band(d,c,hw): return np.abs(d-c)<hw
-# costuras entre piezas: surco y su borde
-val=np.where(M&band(dist['seam'],0.2,0.12),np.minimum(val,145),val)
-val=np.where(M&band(dist['seam'],0.6,0.08),np.minimum(val,200),val)
-# ruedo y puños: puntadas a lo largo (las piezas van derechas en el patrón: el borde es casi horizontal)
-dash=((xx/cm)%0.43)<0.30
-for c in (2.0,2.6):
-    val=np.where(M&band(dist['hem'],c,0.05)&dash,np.minimum(val,160),val)
-val=np.where(M&band(dist['hem'],3.0,0.17),np.minimum(val,232),val)
-# cuello: acanalado (rayas perpendiculares al borde, por ángulo alrededor del escote), costura de la tira y pespunte
+import os
+K=float(os.environ.get('SEAM_K','1.0'))          # escala de márgenes (oversize ~1.25)
+BASE=235.0                                         # tela lisa; más claro = más alto (doble capa)
+val=np.full((S,S),BASE)
+def ramp(d,a,b):                                   # 1 dentro de [0,a], baja suave hasta 0 en b
+    return np.clip((b-d)/max(b-a,1e-6),0,1)**1.5
+px=1.0/cm
+def band(d,c,hw):   # cobertura 0..1 con borde suave de ~1 px (sin escalones)
+    return np.clip((hw+px*0.75-np.abs(d-c))/(1.5*px),0,1)
+def put(val,cov,v):  # mezcla hacia el valor v según la cobertura
+    return val+(np.minimum(val,v)-val)*cov
+# doble capa (el margen de costura doblado por dentro, el dobladillo y la tira): franjas elevadas
+raise_=np.zeros((S,S))
+SA=float(os.environ.get('SEAM_SA','0.9'))*K; SR=float(os.environ.get('SEAM_RAISE','6'))   # margen de costura (cm) y su realce
+raise_=np.maximum(raise_,np.where(M,ramp(dist['seam'],SA,SA+0.5*K),0)*SR)
+raise_=np.maximum(raise_,np.where(M,ramp(dist['hem'],3.0*K,3.4*K),0)*float(os.environ.get('HEM_RAISE','6')))
+NK=float(os.environ.get('NECK_CM',str(2.2*K)))   # alto de la tira del cuello (cm)
+raise_=np.maximum(raise_,np.where(M,ramp(dist['neck'],NK,NK+0.3),0)*float(os.environ.get('NECK_RAISE','5')))
+val=np.minimum(255,val+raise_)
+# costuras entre piezas: surco junto a la unión y el borde del margen
+val=put(val,M*band(dist['seam'],0.2*K,0.12),float(os.environ.get('SEAM_LINE','192')))
+if os.environ.get('SEAM_EDGE','1')!='0': val=put(val,M*band(dist['seam'],SA+0.5*K,0.08),226)   # borde del margen
+# ruedo y puños: puntadas a lo largo
+dash=np.clip((0.15-np.abs(((xx/cm)%0.43)-0.15))/(1.5/cm),0,1)
+for c in ([float(x) for x in os.environ['HEM_STITCH'].split(',')] if os.environ.get('HEM_STITCH') else (2.0*K,2.6*K)):   # pespuntes (cm al borde)
+    val=put(val,M*band(dist['hem'],c,0.05)*dash,200)
+val=put(val,M*band(dist['hem'],3.4*K,0.12),226)
+# cuello: acanalado, costura de la tira y pespunte
 nk=np.array(layers['neck'])>0
 for q in ((xx<S/2)&(yy<S/2),(xx>=S/2)&(yy<S/2)):
     pts=np.argwhere(nk&q)
     if not len(pts): continue
-    cy,cx=pts[:,0].mean(),pts[:,1].mean()-0
+    cy,cx=pts[:,0].mean(),pts[:,1].mean()
     ang=np.arctan2(yy-cy,xx-cx); r=np.hypot(yy-cy,xx-cx)/cm
-    sel=q&M&(dist['neck']<2.2)
-    rib=((ang*r)%0.18)<0.07
-    val=np.where(sel&rib,np.minimum(val,228),val)
-    val=np.where(q&M&band(dist['neck'],2.2,0.1),np.minimum(val,140),val)
-    val=np.where(q&M&band(dist['neck'],3.0,0.05)&(((ang*r)%0.42)<0.28),np.minimum(val,165),val)
-img=Image.fromarray(val.astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.6))
+    sel=q&M&(dist['neck']<NK)
+    RP=float(os.environ.get('RIB_P','0.18'))   # paso del canalé (cm)
+    RW=float(os.environ.get('RIB_W','0.2'))   # ancho del surco del canalé (fracción del paso)
+    rib=np.clip((RP*RW-np.abs(((ang*r)%RP)-RP*RW))/(1.0/cm),0,1)
+    val=put(val,sel*rib,float(os.environ.get('RIB_V','236')))
+    val=put(val,(q&M)*band(dist['neck'],NK,0.1),190)
+    val=put(val,(q&M)*band(dist['neck'],NK+0.8*K,0.05)*np.clip((0.14-np.abs(((ang*r)%0.42)-0.14))/(1.5/cm),0,1),202)
+img=Image.fromarray(np.clip(val,0,255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
 img.save(out); print('listo',out)
