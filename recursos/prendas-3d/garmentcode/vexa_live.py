@@ -16,5 +16,5 @@ def push(garment):
     P = np.asarray(garment.current_verts, float) / 100; F = np.asarray(garment.f_cloth).reshape(-1, 3)
     BV = np.asarray(garment.v_body, float) / 100; BF = np.asarray(garment.f_body).reshape(-1, 3)
     U = np.c_[P[:, 0], P[:, 1]] * 1.0
-    write(VIVO, [{'name': 'maniqui', 'pos': BV, 'nor': _n(BV, BF), 'uv': np.zeros((len(BV), 2)), 'idx': BF, 'color': [0.5, 0.5, 0.5, 1]},
+    write(os.environ.get('VEXA_VIVO_PATH', VIVO), [{'name': 'maniqui', 'pos': BV, 'nor': _n(BV, BF), 'uv': np.zeros((len(BV), 2)), 'idx': BF, 'color': [0.5, 0.5, 0.5, 1]},
                  {'name': 'camiseta', 'pos': P, 'nor': _n(P, F), 'uv': U, 'idx': F, 'color': [1, 1, 1, 1]}])

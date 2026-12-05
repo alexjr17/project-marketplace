@@ -168,8 +168,49 @@ Tela: jersey 180 g/m² más flexible (`tela-180g.yaml`: `edge_ke 3.5`, `kd 18`, 
 6. `models.ts`: `garmentMold(...)` con `knit: { weight: 180, map }` y `walk: { model, fps: 30 }`; piezas medidas con
    la guía de piezas (`shotsgrabN.mjs` + `pzmeas.py`) y aplicadas a las plantillas 4, 39 y 40.
 
+## Oversize v28 (los 5 moldes)
+
+Método v27 (brazos a 16°, paso) con jersey 260 g/m² con cuerpo (`garmentcode/vexa_v28.yaml`: `edge_ke 14`, `kd 38`,
+tope de simulación 4 h). Diseños `maniqui/w28{r,b,c,e,l}.yaml`; instalar con `conversion/inst28.sh <sim> <tag> <nombre>
+<carpeta-patrón>` (quieto + paso + patrón copiado) y controlar la UV con `conversion/uvcheck.py <tag> <segmentación>`.
+Máximo 2-3 simulaciones a la vez (≈0,7 GB cada una; ~45 min sola, ~90 min con otras dos).
+
+## Buzo con capucha v1 (`buzo-capucha*`, 3 variantes × regular/oversize)
+
+| Molde | Pecho | Largo + pretina | Hombro | Manga + puño | Bíceps / boca / puño | Pretina |
+|---|---|---|---|---|---|---|
+| regular (`buzo/hr3.yaml`) | 115 | 68 + 6 | 46 | 55 + 7 | 40 / 31 / 23 | 98 |
+| oversize (`buzo/ho3.yaml`) | 130 | 70 + 6 | 56 (caído 9) | 50 + 7 | 50 / 31 / 23 | 107 |
+
+- Medir el patrón sin simular: `buzo/var.sh <base.yaml> <salida.yaml> clave=valor ...` (usa `buzo/medir.py`); ver la
+  colocación inicial: `buzo/caja.py`.
+- Tela: felpa perchada (frisa) 330 g/m², `garmentcode/vexa_h330p.yaml` (`edge_ke 34`, `kd 64`, densidad 1,84, grosor
+  0,18). Sin `lower_interface` en las sujeciones: llevaría la pretina a la cintura.
+- **Capucha**: `hood_tilt` (cambio propio en `collars.py`, `garmentcode/cambios-capucha.diff`) la gira en su plano
+  alrededor de la nuca. Se cose sobre el cuerpo con la cabeza encogida (`buzo/sincabeza.py` → `mean_male33s_nh`) y
+  la capucha a 120° cae por gravedad sobre la espalda; la cabeza vuelve con la bajada de brazos (`mm_b16`). Con la
+  cabeza puesta y 35-50° queda erguida detrás de la nuca (no es lo que se pidió); sin cabeza y 40° queda parada
+  como un cono; con felpa blanda (`edge_ke 24`) se aplasta.
+- Simular: `PROPS=vexa_h330p.yaml BODY=mean_male33s_nh buzo/runh.sh hr3 .../hr3.yaml` (VIVO_PATH elige el archivo en vivo).
+- Instalar: `conversion/insth.sh <sim> <tag> <nombre> <carpeta> <bolsillo|->` y `ZIP_CM=1.6` para la de cierre.
+  Canguro: `36,22,20,6` (regular) y `40,26,21,6` (oversize) = ancho abajo, ancho arriba, alto, alto del costado (cm).
+  - UV: capucha sin estampar en la esquina u,v > 0,975; puños en el cuadrante de su manga; pretina en el de su torso.
+  - `finalize.py`: puños 7 cm y pretina 6 cm de canalé doble (`HEM_CM`, `WB_CM`), orilla de la capucha 2,5 cm,
+    bolsillo con 3,5 mm de realce (`POCKET_LIFT`) y franja del cierre (`ZIP_CM`, `ZIP_LIFT`).
+  - `seams_buzo.py`: canalé vertical con su costura de unión, bolsillo canguro (`bolsillo.py`: contorno, pespunte a
+    0,6 cm, bocas con doble pespunte) y cierre (cinta, dientes alternados, pespunte doble).
+  - La de cierre sale de la misma simulación: con el cierre cerrado, el frente son dos piezas unidas al centro.
+
+**Base instalada (`buzo-capucha-v1`, simulación `hr6`, sin paso caminando):**
+- **Capucha como la v6** (rodea el cuello y se cruza en V): coser **con la cabeza puesta** (`BODY=mean_male33s`, no `_nh`) y
+  `hood_tilt: 60` (`buzo/hr6.yaml`). La felpa la deja apoyada contra la nuca, con los costados subiendo por el cuello. A 80°
+  ya cae sobre los hombros y de frente casi no rodea; a 95-120° sin cabeza queda como un saco tirado atrás (hr3-hr5).
+- `system.json` de GarmentCode debe apuntar a `gc-bodies-v25` y estar **sin BOM** (con BOM falla `json.load` al empezar).
+- Instalar solo el quieto: `conversion/insthq.sh hr6 thr6 buzo-capucha-v1 buzo-capucha 36,22,20,6`. Revisión con cuadrícula
+  de 2 cm en blanco y negro (frente, espalda, lado, 3/4, axilas): `conversion/rgrid.py` (en Blender la v del glTF va
+  invertida: la esquina sin estampar es u > 0,975 y v_blender < 0,025).
+- `npx gltf-transform` dejó de resolver: `build_static.sh` llama a `node node_modules/@gltf-transform/cli/bin/cli.js`.
+
 ## Pendiente
 
-- Oversize: rediseño con las referencias de Marvelous/CLO (brazos 16°, manga con cuerpo) y su paso.
-- Buzo con este método (GarmentCode trae capucha `Hood2Panels`, puños y pretina). La oversize ya está (ver `patrones/oversize`).
 - Paso con avance real (hoy camina en el lugar, el ruedo casi no se balancea).

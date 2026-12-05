@@ -1,0 +1,32 @@
+--- collars.py.bak28	2026-11-30 12:39:59.166108700 -0500
++++ collars.py	2026-11-30 12:43:33.677450600 -0500
+@@ -275,7 +275,7 @@
+ 
+ class HoodPanel(pyg.Panel):
+     """A panel for the side of the hood"""
+-    def __init__(self, name, f_depth, b_depth, f_length, b_length, width, in_length, depth) -> None:
++    def __init__(self, name, f_depth, b_depth, f_length, b_length, width, in_length, depth, tilt=0) -> None:
+         super().__init__(name)
+ 
+         width = width / 2  # Panel covers one half only
+@@ -332,6 +332,10 @@
+             'to_bodice': pyg.Interface(self, self.edges[0:2]).reverse()
+         }
+ 
++        # Vexa: capucha caída hacia atrás al empezar (giro en su plano alrededor de la nuca, en grados)
++        if tilt:
++            self.edges.rotate(np.deg2rad(tilt))
++
+         self.rotate_by(R.from_euler('XYZ', [0, -90, 0], degrees=True))
+         self.translate_by([-width, 0, 0])
+ 
+@@ -363,7 +367,8 @@
+             b_length=b_collar.length(),
+             width=width,
+             in_length=body['head_l'] * design['collar']['component']['hood_length']['v'],
+-            depth=width / 2 * design['collar']['component']['hood_depth']['v']
++            depth=width / 2 * design['collar']['component']['hood_depth']['v'],
++            tilt=design['collar']['component'].get('hood_tilt', {'v': 0})['v']
+         ).translate_by(
+             [0, body['height'] - body['head_l'] + 10, 0])
+ 

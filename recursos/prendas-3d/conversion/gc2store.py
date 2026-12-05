@@ -58,6 +58,8 @@ mn,mx=V.min(0),V.max(0); k=FR['height']/(mx[1]-mn[1])
 off=np.array([(mn[0]+mx[0])/2,mn[1],(mn[2]+mx[2])/2])
 # Escala fija (FIX_K, unidades por m) y cuello arriba en FIX_TOP: varios moldes a la misma escala real
 # (un cropped se ve más corto que un largo, no estirado al mismo alto).
+if os.environ.get('FIX_TORSO'):   # buzo: referencia = lo más alto del torso (la capucha caída no cuenta)
+    _t=np.array(['torso' in l_ for l_ in lab]); mx=mx.copy(); mx[1]=V[_t,1].max()
 if os.environ.get('FIX_K'):
     k=float(os.environ['FIX_K']); off[1]=mx[1]-(float(os.environ.get('FIX_TOP','1.221'))-FR['y0'])/k
 V=(V-off)*k+[0,FR['y0'],0]

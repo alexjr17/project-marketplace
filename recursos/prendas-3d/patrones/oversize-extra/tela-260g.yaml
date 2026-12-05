@@ -5,7 +5,7 @@ sim:
     max_sim_steps: 2400
     max_frame_time: 60
     max_meshgen_time: 60
-    max_sim_time: 3600
+    max_sim_time: 14400
     static_threshold: 0.03
     non_static_percent: 1.5
 
@@ -13,14 +13,14 @@ sim:
     max_self_collisions: 300 
 
     zero_gravity_steps: 10
-    resolution_scale: 1.0
+    resolution_scale: 1.0   # misma malla que o25b: con 0.8 la manga se arrugaba como papel (Vexa v26)
     ground: false
     material:
       garment_tri_ka: 10000.0
-      garment_edge_ke: 11.5   # jersey peinado 260 g/m2 (Vexa v25): más cuerpo, pliegues más anchos   # 250 g/m2: cae fluida sin amoldarse al cuerpo
+      garment_edge_ke: 14.0   # jersey 260 g/m2 con cuerpo (Vexa v28, como las referencias de Marvelous/CLO)
       garment_tri_ke: 10000.0
       spring_ke: 50000.0
-      garment_edge_kd: 34.0
+      garment_edge_kd: 38.0
       garment_tri_kd: 1.0
       spring_kd: 10.0
       fabric_density: 1.45
@@ -62,8 +62,8 @@ sim:
       smoothing_recover_start_frame: 150
       smoothing_num_steps: 100
       smoothing_frame_gap_between_steps: 1
-      body_collision_thickness: 1.0
-      body_friction: 0.2
+      body_collision_thickness: 0.8
+      body_friction: 0.3
   stats:
     fails: {}
     sim_time: {}

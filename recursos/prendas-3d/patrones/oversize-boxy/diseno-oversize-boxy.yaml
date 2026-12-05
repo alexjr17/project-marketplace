@@ -702,7 +702,7 @@ design:
       - 0.5
       - 3.5
       type: float
-      v: 1.65
+      v: 1.6
     strapless:
       default_prob: 0.8
       range:
@@ -823,7 +823,7 @@ design:
       - 0.2
       - 2
       type: float
-      v: 0.85
+      v: 0.9
     length:
       range:
       - 0.1

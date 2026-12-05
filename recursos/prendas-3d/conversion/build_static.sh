@@ -8,7 +8,8 @@ T=$1; G=$2; REST=$3; NAME=$4; OUT=D:/herramientas/gc-out; W=/d/laragon/www/proje
 FACES=$T-faces.npy POS=$REST python gc2store.py $OUT/$G/$G $T ${SM_PASSES:-6} | tail -1
 "/d/Blender/blender-4.5.17-windows-x64/blender.exe" -b --factory-startup --python unwrap.py -- $T ANGLE_BASED 0 2>&1 | grep -E "^costuras|Error" || true
 python finalize.py $T $T-B.glb | grep -E "AVISO|afuera"
+[ -n "$TRIMS" ] && python accesorios.py $T | tail -1
 python ../ov/distort.py $T-B.glb | cut -c1-120
 python seams.py $T $T-costuras.png 4096
-cd ../glb-tool && npx gltf-transform meshopt ../bl/$T-B.glb ../bl/$T-web.glb 2>&1 | tail -1
+cd ../glb-tool && node node_modules/@gltf-transform/cli/bin/cli.js meshopt ../bl/$T-B.glb ../bl/$T-web.glb 2>&1 | tail -1
 cp ../bl/$T-web.glb $W/$NAME.glb; cp ../bl/$T-costuras.png $W/$NAME-costuras.png

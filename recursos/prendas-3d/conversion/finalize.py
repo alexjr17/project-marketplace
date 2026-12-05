@@ -93,10 +93,11 @@ if os.environ.get('DOBLE'):
             pr,cu=cu,nx[0]; lp.append(cu); seen.add(cu)
         loops.append(np.array(lp))
     top=max(range(len(loops)),key=lambda i: Pw[loops[i],1].mean())
+    low=min(range(len(loops)),key=lambda i: Pw[loops[i],1].mean())   # ruedo (pretina del buzo: WB_CM)
     bw=np.zeros(nW); bwN=np.zeros(nW)
     for i,lp in enumerate(loops):
         d=_dj(G,indices=lp,min_only=True)
-        W_=(float(os.environ.get('NECK_CM','2.2')) if i==top else float(os.environ.get('HEM_CM','2.8')))*cm
+        W_=(float(os.environ.get('NECK_CM','2.2')) if i==top else float(os.environ.get('WB_CM',os.environ.get('HEM_CM','2.8'))) if i==low else float(os.environ.get('HEM_CM','2.8')))*cm
         t_=np.clip((W_-d)/(0.4*cm),0,1); t_=t_*t_*(3-2*t_)      # escalón corto (2,5 mm) en el pespunte
         bw=np.maximum(bw,t_)
         if i==top: bwN=np.maximum(bwN,t_)
@@ -116,6 +117,38 @@ if os.environ.get('DOBLE'):
         liftS=(float(os.environ['SEAM_LIFT'])*tS-float(os.environ.get('SEAM_GROOVE','0.03'))*gS)*cm
         lift=lift+liftS[w]
         print('costuras: %d puntos de unión, franja %.1f cm, realce %.2f mm'%(len(sw),SC,float(os.environ['SEAM_LIFT'])*10))
+    if os.environ.get('POCKET') and os.environ.get('RIB_SEG'):
+        # Buzo: bolsillo canguro (doble capa) un poco más alto que el frente, con el canto suave
+        from bolsillo import contorno, dentro
+        labs=np.array([l.strip() for l in open(os.environ['RIB_SEG'])])[np.concatenate(SRC)]
+        rib_=np.char.find(labs,'wb_front')>=0
+        fr_=(Uo[:,0]<0.5)&(Uo[:,1]<0.5)
+        e_=np.r_[To[:,[0,1]],To[:,[1,2]]]; l3_=np.linalg.norm(Po[e_[:,0]]-Po[e_[:,1]],axis=1); l2_=np.linalg.norm(Uo[e_[:,0]]-Uo[e_[:,1]],axis=1)
+        uvcm=float(np.median(l2_[l3_>1e-6]/l3_[l3_>1e-6]))*cm     # uv por cm de tela
+        from bolsillo import centro_frente
+        cfu_=np.median(Uo[centro_frente(To,labs),0]); near_=rib_&(np.abs(Uo[:,0]-cfu_)<3*uvcm)
+        vbot_=Uo[near_,1].min()
+        X_=(Uo[:,0]-cfu_)/uvcm; Y_=(vbot_-Uo[:,1])/uvcm
+        ins_,d_=dentro(X_,Y_,contorno(*[float(x) for x in os.environ['POCKET'].split(',')]))
+        if os.environ.get('ZIP_CM'): ins_&=np.abs(X_)>float(os.environ['ZIP_CM'])/2+0.9
+        tp=np.clip(d_/0.35,0,1)*ins_*fr_; tp=tp*tp*(3-2*tp)
+        lift=lift+float(os.environ.get('POCKET_LIFT','0.35'))*cm*tp
+        thick=thick*(1+0.6*tp)
+        print('bolsillo: %d vértices realzados'%((tp>0.5).sum()))
+    if os.environ.get('ZIP_CM'):
+        # Buzo con cierre: franja del centro del frente (cinta + dientes) un poco más alta y gruesa
+        from bolsillo import centro_frente
+        from scipy.spatial import cKDTree as _kd
+        labs=np.array([l.strip() for l in open(os.environ['RIB_SEG'])])[np.concatenate(SRC)]
+        fr_=(Uo[:,0]<0.5)&(Uo[:,1]<0.5)
+        cfi=centro_frente(To,labs); cfp=Po[cfi]
+        # la pretina (una sola pieza) sigue la línea del centro hasta el ruedo
+        lo=cfp[np.argmin(cfp[:,1])]; ext=np.array([lo+np.array([0,-k*0.5*cm,0]) for k in range(1,20)])
+        hw=float(os.environ['ZIP_CM'])/2*cm; d_=_kd(np.r_[cfp,ext]).query(Po)[0]
+        tz=np.clip((hw-d_)/(0.25*cm),0,1); tz=tz*tz*(3-2*tz)*fr_
+        lift=lift+float(os.environ.get('ZIP_LIFT','0.22'))*cm*tz
+        thick=thick*(1+0.8*tz)
+        print('cierre: %d vértices en la franja de %.1f cm'%((tz>0.5).sum(),float(os.environ['ZIP_CM'])))
     Po=Po+Noff*lift[:,None]
     print('tela doble: bandas en %d vértices (cuello %.1f cm, puños y ruedo %.1f cm)'%((band>0.5).sum(),float(os.environ.get('NECK_CM','2.2')),float(os.environ.get('HEM_CM','2.8'))))
 # adentro: la misma tela corrida hacia adentro, caras al revés
