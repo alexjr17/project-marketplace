@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 03. THE WATCHER
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si el generador dibuja un ojo, iris, búho o silueta humana dentro de la puerta, regenera insistiendo: 'strictly empty inanimate architectural space — NO eyes, NO owls, NO faces, NO people, NO shadows of figures'.
+2. Si el haz de luz sale borroso o brillante tipo neón, exige: 'hard-edged crisp solid polygon light beam in opaque #F4F3EE — zero blur, zero fog, zero glow'.
+3. Asegura contraste limpio entre los tres planos interiores y la fachada exterior para que se lea la profundidad.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "03 / 12", "THE WATCHER" y "PERCEPTION BEYOND THE SURFACE" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

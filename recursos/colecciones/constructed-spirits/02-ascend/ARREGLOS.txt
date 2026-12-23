@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 02. ASCEND
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si aparecen personas subiendo escaleras, pájaros o nubes, repite: 'austere uninhabited architectural courtyard only — zero people, zero silhouettes, zero birds, zero clouds'.
+2. Evita flechas cliché o montañas genéricas; todo debe ser arquitectura escalonada brutalista limpia.
+3. Exige sombras 100% planas opacas; nada de degradado en los muros ni ruido tipo concreto.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "02 / 12", "ASCEND" y "ELEVATION THROUGH DISCIPLINE" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

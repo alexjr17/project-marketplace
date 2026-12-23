@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 04. THE GUARDIAN
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si aparecen espadas, escudos medievales, alas, leones o armaduras, regenera con: 'pure calm architectural stone arch sculpture only — zero weapons, zero armor, zero heraldry, zero animals, zero wings'.
+2. Separa las 7 dovelas con cortes limpios de espacio negativo grueso para que cada bloque respire en DTF.
+3. Elimina grietas pequeñas, musgo o texturas de ruina desgastada; debe verse monumental e íntegro.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "04 / 12", "THE GUARDIAN" y "QUIET STRENGTH & EQUILIBRIUM" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

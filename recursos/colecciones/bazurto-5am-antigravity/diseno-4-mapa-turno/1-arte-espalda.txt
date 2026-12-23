@@ -1,0 +1,48 @@
+Create ONE image: the final artwork file for the BACK print of a sand beige oversized heavyweight t-shirt, made by an independent streetwear design studio — not a generic AI illustration. It will be printed by DTF transfer at 36 x 48 cm. Flat artwork only, seen straight on.
+
+BRIEF — design "Mapa Turno", collection "Turno Bajamar" by TOCLEX
+Idea (the tension this design is about): The chaotic organic arrangement of vendors in the map vs. the orderly, editorial structure of the serif type.
+Subject: Maxi back print. Hero cropped by the top edge, occupying two thirds, asymmetric. Bird's-eye map or plan view of the market floor with stalls and people as simple shapes. Lettering is bookish serif italic, editorial. One ink only, dark brown. Coarse visible halftone dots (20-30 lpi) for shading. The text 'TURNO 5 AM' sits in the bottom right corner, medium size, italic serif.
+STUDIO RECIPE (follow it literally; it is what makes this design different from the rest of the series):
+- Craft: letterpress wood-type poster: mixed type sizes, worn wood texture inside the letters
+- Period reference: 1950s public safety poster (the feel of the period, never a copy of a real piece)
+- Composition: hero cropped by one edge of the print area, occupying two thirds, asymmetric
+- Viewpoint: bird's-eye map or plan view
+- Lettering: bookish serif italic, editorial
+- Colour: one ink only: Gris Humo #2E4053
+- Print texture: coarse visible halftone dots (20-30 lpi)
+- Series signature (the same in every design of the collection): Hand-drawn '5AM' in the bottom right corner of every print
+- Hierarchy: one hero (Bird's-eye map view of the market floor), one secondary element (Editorial serif italic lettering), one small detail (Coarse halftone dots). The hero is not centred unless the composition says so.
+Series rules: Flat spot inks with visible misregistration and halftone breakup. No gradients, no vector smoothness. Constant roughness of hand-pulled screens and letterpress teeth on sand beige cotton.
+INKS: #1A2B3C (Azul Petróleo Oscuro), #C0392B (Rojo Lata Oxidada), #2E4053 (Gris Humo), #8B4513 (Marrón Ladrillo), #5D4037 (Café Moka) (only these). #D8C7A6 (sand beige) is the fabric, not an ink: wherever the fabric should show, leave background.
+Avoid very pale inks that vanish on sand beige fabric; never fill empty areas with white.
+TEXT: "TURNO 5 AM" — 3 words, spelled T-U-R-N-O / 5 / A-M. Written exactly once. No other letters, numbers, symbols, "®" or signatures anywhere.
+BRAND: The brand name "TOCLEX" may appear as hand-drawn lettering only if it is in TEXT. Never draw the brand logo (it is added later from its file), and never draw crowns, emblems, monograms or any invented brand icon.
+
+PRINT RULES (they override everything above)
+- Solid opaque inks with real edges. Tone only with visible halftone dots, hatching or texture of the inks; never soft blur or a gradient into a dark colour.
+- No line thinner than 1 mm, no dot smaller than 0.5 mm at print size. Only the INKS.
+- Original work: no existing characters, logos, brands or real artworks.
+
+REFERENCES (only if images are attached; if you cannot see them, follow this text alone):
+- PALETTE: the attached swatch image shows the only inks; the swatch marked as the garment is the fabric, not an ink.
+- TEXTURE: the attached texture sheet shows the printing texture of this collection; copy only the texture, never its shapes.
+
+STUDIO RULES — these read as AI-made merch and are rejected: glowing or neon light; lens flare and light rays; chrome or beveled letters; galaxies, nebulae and floating shards; a giant moon behind a figure; a faceless hooded figure in the centre; crowns, wings and halos; lightning bolts; skulls with roses, snakes, butterflies; the all-seeing eye and sacred geometry; astronauts; katakana or fake foreign script; fake coordinates, "EST." dates, barcodes and serial numbers; a circular badge with arched text; a thick white sticker outline; cyberpunk or vaporwave cityscapes and skyline strips; perfect mirror symmetry and epic centred poster composition; smooth vector gradients and airbrushed shading; micro text and ornamental filigree. Instead: matte opaque inks like ink on paper, imperfect hand-made edges, an asymmetric layout, lettering drawn by hand or set like a printed page.
+Before drawing, silently consider the three most obvious ways to draw this subject and use none of them. Do not show options.
+
+DELIVERABLE
+Reply with the image only: no explanations, no questions, no alternatives. If something is unclear, decide yourself and deliver.
+- Exactly 1 image.
+- PNG with real transparency; if your tool cannot, one perfectly flat #D8C7A6 background (no texture, no checkerboard).
+- 3:4 canvas (if your tool does not offer 3:4, use 2:3 and keep the artwork inside a centered 3:4 area).
+- At least 2835 px on the long side, or the largest your tool allows.
+- Visible: only the artwork, complete, with a ~3% margin. Not visible: garment, fabric, person, mockup, frame, shadow, perspective, watermark, signature.
+ACCEPTANCE CHECK (apply it before answering; redo the image if any item fails):
+[ ] one single artwork, not a collage or a sheet of options
+[ ] the text reads exactly "TURNO 5 AM" and nothing else is written
+[ ] only these inks: #1A2B3C, #C0392B, #2E4053, #8B4513, #5D4037; no sand beige paint
+[ ] the background is transparent or one flat #D8C7A6
+[ ] the recipe is visible: it looks like cartel de tipos de madera (letterpress wood-type poster: mixed type sizes, worn wood texture inside the letters)
+[ ] none of the rejected clichés appear
+[ ] no line under 1 mm at print size

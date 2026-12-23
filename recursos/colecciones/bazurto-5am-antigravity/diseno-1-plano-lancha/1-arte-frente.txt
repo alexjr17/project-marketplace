@@ -1,0 +1,48 @@
+Create ONE image: the final artwork file for the FRONT print of a sand beige oversized heavyweight t-shirt, made by an independent streetwear design studio — not a generic AI illustration. It will be printed by DTF transfer at 30 x 38 cm. Flat artwork only, seen straight on.
+
+BRIEF — design "Plano Lancha", collection "Turno Bajamar" by TOCLEX
+Idea (the tension this design is about): The mechanical breakdown of the arrival vessel vs. the organic flow of the harbor water.
+Subject: Asymmetric composition on the front chest, the text block slightly left of centre. An exploded diagram style of a wooden fishing boat, parts separated vertically. The lettering is the hero: mixed wood-type sizes stacked vertically in the center, 'LLEGÓ' at top, 'LA LANCHA' below. The boat parts are small secondary details around the text. Craft is rubber stamp impression with uneven ink coverage and small voids. One ink only, deep blue. Clean crisp print with sharp edges. The text 'LLEGÓ LA LANCHA' sits left of centre, large size.
+STUDIO RECIPE (follow it literally; it is what makes this design different from the rest of the series):
+- Craft: rubber stamp impression: uneven ink coverage, small voids, one ink
+- Period reference: 1950s public safety poster (the feel of the period, never a copy of a real piece)
+- Composition: the lettering is the hero; the image is a small secondary detail
+- Viewpoint: exploded diagram of parts
+- Lettering: mixed wood-type sizes stacked
+- Colour: one ink only: Azul Petróleo Oscuro #1A2B3C
+- Print texture: clean crisp print with sharp edges
+- Series signature (the same in every design of the collection): Hand-drawn '5AM' in the bottom right corner of every print
+- Hierarchy: one hero (Exploded diagram of a wooden boat hull), one secondary element (Stacked wood-type lettering), one small detail (Small voids in the ink coverage). The hero is not centred unless the composition says so.
+Series rules: Flat spot inks with visible misregistration and halftone breakup. No gradients, no vector smoothness. Constant roughness of hand-pulled screens and letterpress teeth on sand beige cotton.
+INKS: #1A2B3C (Azul Petróleo Oscuro), #C0392B (Rojo Lata Oxidada), #2E4053 (Gris Humo), #8B4513 (Marrón Ladrillo), #5D4037 (Café Moka) (only these). #D8C7A6 (sand beige) is the fabric, not an ink: wherever the fabric should show, leave background.
+Avoid very pale inks that vanish on sand beige fabric; never fill empty areas with white.
+TEXT: "LLEGÓ LA LANCHA" — 3 words, spelled L-L-E-G-Ó / L-A / L-A-N-C-H-A. Written exactly once. No other letters, numbers, symbols, "®" or signatures anywhere.
+BRAND: The brand name "TOCLEX" may appear as hand-drawn lettering only if it is in TEXT. Never draw the brand logo (it is added later from its file), and never draw crowns, emblems, monograms or any invented brand icon.
+
+PRINT RULES (they override everything above)
+- Solid opaque inks with real edges. Tone only with visible halftone dots, hatching or texture of the inks; never soft blur or a gradient into a dark colour.
+- No line thinner than 1 mm, no dot smaller than 0.5 mm at print size. Only the INKS.
+- Original work: no existing characters, logos, brands or real artworks.
+
+REFERENCES (only if images are attached; if you cannot see them, follow this text alone):
+- PALETTE: the attached swatch image shows the only inks; the swatch marked as the garment is the fabric, not an ink.
+- TEXTURE: the attached texture sheet shows the printing texture of this collection; copy only the texture, never its shapes.
+
+STUDIO RULES — these read as AI-made merch and are rejected: glowing or neon light; lens flare and light rays; chrome or beveled letters; galaxies, nebulae and floating shards; a giant moon behind a figure; a faceless hooded figure in the centre; crowns, wings and halos; lightning bolts; skulls with roses, snakes, butterflies; the all-seeing eye and sacred geometry; astronauts; katakana or fake foreign script; fake coordinates, "EST." dates, barcodes and serial numbers; a circular badge with arched text; a thick white sticker outline; cyberpunk or vaporwave cityscapes and skyline strips; perfect mirror symmetry and epic centred poster composition; smooth vector gradients and airbrushed shading; micro text and ornamental filigree. Instead: matte opaque inks like ink on paper, imperfect hand-made edges, an asymmetric layout, lettering drawn by hand or set like a printed page.
+Before drawing, silently consider the three most obvious ways to draw this subject and use none of them. Do not show options.
+
+DELIVERABLE
+Reply with the image only: no explanations, no questions, no alternatives. If something is unclear, decide yourself and deliver.
+- Exactly 1 image.
+- PNG with real transparency; if your tool cannot, one perfectly flat #D8C7A6 background (no texture, no checkerboard).
+- 4:5 canvas (if your tool does not offer 4:5, use 2:3 and keep the artwork inside a centered 4:5 area).
+- At least 2245 px on the long side, or the largest your tool allows.
+- Visible: only the artwork, complete, with a ~3% margin. Not visible: garment, fabric, person, mockup, frame, shadow, perspective, watermark, signature.
+ACCEPTANCE CHECK (apply it before answering; redo the image if any item fails):
+[ ] one single artwork, not a collage or a sheet of options
+[ ] the text reads exactly "LLEGÓ LA LANCHA" and nothing else is written
+[ ] only these inks: #1A2B3C, #C0392B, #2E4053, #8B4513, #5D4037; no sand beige paint
+[ ] the background is transparent or one flat #D8C7A6
+[ ] the recipe is visible: it looks like sello de caucho (rubber stamp impression: uneven ink coverage, small voids, one ink)
+[ ] none of the rejected clichés appear
+[ ] no line under 1 mm at print size

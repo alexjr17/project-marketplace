@@ -1,0 +1,35 @@
+Aspect ratio: 3:4 vertical portrait (closest supported portrait to 4:5). Generate ONE image only (no collage, no mockups, no multiple options).
+
+Creative vision & target audience:
+Museum-grade editorial streetwear t-shirt back-print poster for TOCLEX's debut collection "CONSTRUCTED SPIRITS", targeting design-conscious unisex adults aged 25-40 (aesthetic caliber: Studio Nicholson, Aimé Leon Dore, Kith Classics, COS Atelier, ARKET, Represent Atelier, Monocle, Aesop exhibition prints, contemporary Japanese/Swiss gallery posters). Must feel like a coveted wearable art print with real narrative depth and layered symbolism that rewards a second look — NOT a plain lone logo icon or simple geometric blob.
+
+Composition ("THE WATCHER" — Cine arquitectónico / Umbral, profundidad y haz de luz):
+Isolated cleanly on a completely flat matte Charcoal Black (#1D1D1D) background with generous empty black margins on all four sides.
+- Top micro editorial header spanning the exact width of the artwork frame: tiny crisp wide-tracked geometric grotesk uppercase left-aligned reading "CONSTRUCTED SPIRITS" and right-aligned reading "03 / 12", separated from the art panel by one clean thin horizontal rule.
+- Main framed artwork panel (crisp single-line rectangular border, zero clutter outside it): a cinematic, deeply atmospheric flat-ink architectural study of perception and quiet insight: a towering austere vertical stone monolith facade spans the frame, parted slightly off-center by a tall narrow threshold slit. Inside the slit, three distinct layered architectural corridor planes recede in measured perspective, subtly revealing hidden spatial depth. Through this narrow gap pierces ONE razor-sharp, solid, hard-edged angular beam of Off White light that sweeps cleanly across calm stepped courtyard floor tiles in the foreground and lands directly upon one small solitary quiet stone plinth sitting in the open space (symbolizing the overlooked truth revealed by careful observation). Monumental silence and intelligence — strictly ZERO eyes, ZERO owls, ZERO birds, ZERO human faces, ZERO silhouettes, ZERO soft blurred light beams or volumetric fog.
+- Bottom editorial typography block aligned cleanly to the exact width of the header and frame:
+  - One clean thin horizontal rule above the title.
+  - Large, commanding, refined clean wide architectural geometric grotesk uppercase title matching TOCLEX's official brand typeface: "THE WATCHER" in Off White (#F4F3EE).
+  - Directly underneath, clean small widely-tracked uppercase caption: "PERCEPTION BEYOND THE SURFACE" in the muted secondary ink.
+
+Strict color palette & DTF print rules:
+Strictly ONLY 3 flat opaque solid spot inks on solid flat Charcoal Black (#1D1D1D) background (or pure transparent PNG) (the black garment acts as the darkest shadow/background):
+1. Off White (#F4F3EE) for the razor-sharp solid diagonal beam of light crossing the courtyard, the illuminated inner plinth, threshold rim, and title.
+2. Graphite Gray (#737373) for the towering austere exterior monolith facade walls and cool shadowed side chambers.
+3. Graphite Gray (#737373) for the three receding inner corridor depth planes, stepped courtyard tiles, thin editorial frame, header, and caption.
+- Crisp hard vector/screenprint edges ONLY.
+- Line thickness readable at print scale (equivalent to >=1.2-1.5 mm at 30 cm wide; no hairline dust or microscopic texture).
+- ZERO halftones, ZERO gradients, ZERO airbrush, ZERO grunge/distressed texture, ZERO grain, ZERO neon/glow, ZERO soft blurred drop-shadows, ZERO mockups or fabric folds.
+- Strictly DO NOT invent or draw the TOCLEX logo or Icon Mark (that is applied separately from the official file on the left sleeve).
+
+
+OFFICIAL TOCLEX BRAND SYSTEM RULE (MANDATORY — matches uploaded Brand Identity System board):
+- Official palette: Charcoal Black `#1D1D1D` (garment/background), Off White `#F4F3EE`, Graphite Gray `#737373`, Elegant Lime `#ACCF4D`.
+- SURGICAL LIME RESTRAINT: Use Elegant Lime (`#ACCF4D`) sparingly (approx. 5-15% of the printed ink area, echoing the single lime arc inside TOCLEX's official Icon Mark), dedicated strictly to: the ONE narrow inner vertical depth line / edge slice inside the slit revealing the overlooked focal plinth (keeping the wide light beam clean Off White #F4F3EE). Do NOT flood large background walls with lime.
+- Typography: Clean wide architectural geometric sans-serif echoing TOCLEX's official wordmark & hairline grid boxes. Always spell 'MADE WITH INTENTION' correctly if used (never 'INTENTIOM').
+
+ACCEPTANCE CHECK:
+1. Exact spelling: "CONSTRUCTED SPIRITS", "03 / 12", "THE WATCHER", "PERCEPTION BEYOND THE SURFACE".
+2. Only 3 flat opaque spot inks on solid Charcoal Black (#1D1D1D) — no gradients, no halftones, no extra colors.
+3. Rich layered editorial poster with real foreground/midground/background storytelling matching the garment description 1-to-1.
+4. Zero clichés (no skulls, wings, owls, eyes, literal faces, graffiti, manga, barcodes, fake "EST." dates).

@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 06. UNFINISHED
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si el generador dibuja grietas doradas (kintsugi), pedazos rotos volando o pinceles decorativos, pide: 'clean sculptural contrast between smooth matte vessel curve and intact stacked raw rectangular blocks — zero cracks, zero gold, zero shattering'.
+2. Evita sombreados redondos tipo render 3D; todo en planos sólidos limpios.
+3. Mantén la herramienta minimalista discreta para que no robe foco a la vasija.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "06 / 12", "UNFINISHED" y "IDENTITY IN PROGRESS" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

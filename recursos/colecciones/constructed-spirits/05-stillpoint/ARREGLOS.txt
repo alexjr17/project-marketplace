@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 05. STILLPOINT
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si las curvas se multiplican como arte psicodélico u op-art, pide: 'strictly 6 thick calm broad ribbon contours with generous black gaps — tranquil museum woodblock restraint, NOT op-art'.
+2. Evita reflejos fotorrealistas de agua, gotas o degradados; todo son bandas sólidas opacas.
+3. Mantén la piedra central protagonista, grande y limpia.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "05 / 12", "STILLPOINT" y "STILLNESS INSIDE MOTION" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

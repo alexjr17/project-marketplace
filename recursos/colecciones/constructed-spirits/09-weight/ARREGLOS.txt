@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 09. WEIGHT
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si el generador escribe números falsos de regla o cotas tipo plano ilegible, pide: 'clean silent geometric tick marks only — ZERO numbers, ZERO text, ZERO millimeter labels inside the frame'.
+2. Evita brillo metálico o reflejos cromados; modela la plomada con máximo 2–3 planos opacos.
+3. Mantén el cordel vertical con grosor suficiente (~1.5 mm reales) para que transfiera sólido en DTF.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "09 / 12", "WEIGHT" y "TRUE VERTICAL ALIGNMENT" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

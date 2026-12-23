@@ -1,0 +1,18 @@
+QA simetria: espejo de 87038 vertices (sin la correa), desvio max 0.000 mm, p99 0.000 mm
+QA costuras al boton: la fila final (t=0,985) queda a 2.4-3.0 mm del centro y el abanico cierra en el centro exacto (0 mm); boton radio 9,5 mm
+QA angulos de llegada de las costuras al boton: -150.0, -30.0, 30.0, 90.0, 150.0
+QA huecos en la corona (aristas abiertas fuera del borde, el arco y la malla): 0
+QA caras degeneradas (area < 1e-10 m2): 0 de 65817; aristas con orientacion incoherente: 0
+QA caras de fuera de la corona con normal hacia fuera: 1434 / 1434
+QA vertices de la gorra dentro de la cabeza: 1 (max 0.01 mm)
+QA visera: ancho base 17.0 cm, frente de la corona (hasta las sienes) 17.0 cm, corona max 17.4 cm; lados rectos x=-0.0850/0.0850 m (desvio 0)
+QA UV frente: escala local p5-p95 0.82-1.21 (1 = sin estirar), centro u=0,25 en la costura/eje x=0
+QA circunferencia: cabeza en la linea de la gorra 58.7 cm | interior de la gorra (tafilete) 60.1 cm (+1.4) | exterior 62.1 cm
+QA separacion cabeza-tafilete en el borde: min 1.65 / media 2.20 / max 2.75 mm
+QA separacion cabeza-interior t=0.00-0.25: min 1.7 / media 4.0 / max 14.0 mm
+QA separacion cabeza-interior t=0.25-0.60: min 5.2 / media 9.9 / max 19.1 mm
+QA separacion cabeza-interior t=0.60-1.00: min 6.2 / media 9.3 / max 18.2 mm
+QA visera desde arriba: radio de curvatura esquinas 6.1 cm -> centro del frente 10.0 cm (sin tramos rectos ni angulos); lados rectos 9.3 cm desde la raiz
+QA visera perfil: caida centro->esquinas (x=+-8.5 cm) 2.4 cm; asimetria max 0.000 mm; segunda diferencia del borde min/max -0.0125/0.0185 mm (suave, sin quiebres)
+QA union visera-corona: el borde de la corona sigue la curva de la visera, desvio max 0.321 mm (la corona entra 1,5 mm en la visera, parejo)
+OK gorra-trucker-v2.glb

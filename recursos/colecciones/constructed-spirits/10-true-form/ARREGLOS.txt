@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 10. TRUE FORM
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si se cuelan máscaras de teatro, rostros divididos o siluetas humanas, regenera exigiendo: 'pure abstract folded architectural sheet sculpture casting a simple straight rectangular shadow — NO masks, NO faces, NO silhouettes'.
+2. Evita sombras difuminadas o grises suaves; la sombra debe ser un plano sólido `#737373` con bordes de cuchilla.
+3. Cuida el contraste: pliegues expresivos adelante, sombra recta e íntegra atrás.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "10 / 12", "TRUE FORM" y "ESSENCE BENEATH APPEARANCE" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

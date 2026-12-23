@@ -1,0 +1,15 @@
+Aspect ratio: 1:1 square. Generate ONE compact front-chest emblem image only (no collage, no mockups, no t-shirt fabric, no multiple options).
+
+Attach reference image: `salida/1-arte-espalda.png` (or `.jpg`) so the front emblem clearly belongs to the exact same visual language, stroke confidence, and ink palette as the back poster.
+
+Subject ("TRUE FORM" — Front Chest / Cap Emblem):
+Isolated cleanly on a completely flat pure solid black (#1D1D1D) background with generous empty margins around it.
+Design a compact refined sculptural emblem: a crisp folded vertical rectangle in Off White resting cleanly in front of a calm slightly offset solid straight rectangular shadow in Graphite Gray.
+- Text: NONE (pure iconic mark — no title, no slogans, no numbers, no invented TOCLEX logo).
+- Must clearly echo the hero story of the back poster so front and back feel like ONE cohesive garment.
+- Should work cleanly both at ~20 cm centered high chest (or compact ~9-11 cm left chest depending on garment) and compacted for future cap embroidery/DTF adaptation.
+
+Strict color palette & DTF print rules:
+- Use 2 flat opaque solid spot inks from the back poster: Off White (#F4F3EE) and Graphite Gray (#737373) (optional tiny detail from Graphite Gray (#737373) only if essential — max 3 inks).
+- Crisp thick bold vector/screenprint edges, zero thin hairline details, generous negative space.
+- ZERO halftones, ZERO gradients, ZERO airbrush, ZERO grain/distressed texture, ZERO glow, ZERO shadows, ZERO mockup.

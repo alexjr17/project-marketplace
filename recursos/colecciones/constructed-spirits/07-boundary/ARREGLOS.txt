@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 07. BOUNDARY
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si el generador añade brújulas, coordenadas falsas, rosa de los vientos o nombres de islas, exige: 'silent graphic relief atlas with ZERO text, ZERO numbers, ZERO compass, ZERO grid labels inside the frame'.
+2. Elimina islotes diminutos que puedan perderse en DTF; deja solo las dos grandes masas y los dos marcadores limpios.
+3. Mantén las curvas de nivel amplias y bien separadas.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "07 / 12", "BOUNDARY" y "DEFINED BY SEPARATION" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 11. SIGNAL
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si parece un código de barras, código QR, ecualizador de música o arte glitch cyberpunk, regenera pidiendo: 'calm Swiss International Typographic Style architectural blocks with wide spacing — NO barcodes, NO QR, NO glitch, NO neon, NO equalizer'.
+2. Debe existir EXACTAMENTE una barra lima elegante (`#ACCF4D`); si salen dos o más, se rompe el significado de 'signal'.
+3. Mantén separación amplia entre bloques para impresión DTF nítida.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "11 / 12", "SIGNAL" y "CLARITY INSIDE NOISE" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

@@ -1,0 +1,11 @@
+FICHA DE ESTAMPADO — Bazurto 5AM · Vista Gato
+Prenda: camiseta oversize beige (#D8C7A6), medidas de referencia en talla L.
+Método: DTF.
+
+- Frente: 30 x 38 cm, centrado, borde superior a 9 cm del cuello. Archivo mínimo 1772 x 2244 px (150 ppp), ideal 3543 x 4488 px (300 ppp). Texto: "JUGO DE MANGO".
+- Manga derecha: 8 x 8 cm, centrado en la cara exterior de la manga derecha, a mitad del largo. Archivo mínimo 472 x 472 px (150 ppp), ideal 945 x 945 px (300 ppp). Texto: "5AM".
+
+Notas:
+- Fondo transparente. Si un archivo llega con un fondo liso del color de la prenda, ese fondo NO se imprime.
+- Si el archivo no alcanza la resolución mínima, escalarlo (Upscayl, Krea) o vectorizarlo (Recraft) antes de imprimir.
+- Bordes sin semitransparencias (en DTF dejan halo). Aprobar una prueba antes de producir.

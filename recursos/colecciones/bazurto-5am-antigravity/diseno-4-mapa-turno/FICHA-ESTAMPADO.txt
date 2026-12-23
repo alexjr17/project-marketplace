@@ -1,0 +1,11 @@
+FICHA DE ESTAMPADO — Bazurto 5AM · Mapa Turno
+Prenda: camiseta oversize beige (#D8C7A6), medidas de referencia en talla L.
+Método: DTF.
+
+- Espalda: 36 x 48 cm, centrado, borde superior a 8 cm del cuello. Archivo mínimo 2126 x 2835 px (150 ppp), ideal 4252 x 5669 px (300 ppp). Texto: "TURNO 5 AM".
+- Frente: 10 x 10 cm, pecho izquierdo, borde superior a 10 cm del cuello. Archivo mínimo 591 x 591 px (150 ppp), ideal 1181 x 1181 px (300 ppp).
+
+Notas:
+- Fondo transparente. Si un archivo llega con un fondo liso del color de la prenda, ese fondo NO se imprime.
+- Si el archivo no alcanza la resolución mínima, escalarlo (Upscayl, Krea) o vectorizarlo (Recraft) antes de imprimir.
+- Bordes sin semitransparencias (en DTF dejan halo). Aprobar una prueba antes de producir.

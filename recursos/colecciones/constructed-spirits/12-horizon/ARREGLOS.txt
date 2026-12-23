@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 12. HORIZON
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si aparece un sol gigante, luna, estrellas, pinos o excursionistas, regenera insistiendo: 'completely empty black sky — zero sun, zero moon, zero stars, zero trees, zero people — only 3 quiet solid flat curved ridge bands in the lower third'.
+2. Evita degradados atmosféricos tipo atardecer; cada plano montañoso es 100% opaco y sólido.
+3. Conserva al menos 60% de espacio vacío superior para que funcione como verdadero cierre monumental.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "12 / 12", "HORIZON" y "LONG-TERM PERSPECTIVE" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

@@ -774,7 +774,7 @@ design:
       - 0
       - 2
       type: float
-      v: 0.8
+      v: 1.0
     cuff:
       cuff_len:
         default_prob: 0.7
@@ -823,13 +823,13 @@ design:
       - 0.2
       - 2
       type: float
-      v: 0.9
+      v: 0.92
     length:
       range:
       - 0.1
       - 1.15
       type: float
-      v: 0.2
+      v: 0.12
     opening_dir_mix:
       default_prob: 1.0
       range:
@@ -842,7 +842,7 @@ design:
       - 10
       - 50
       type: int
-      v: 30
+      v: 40
     sleeveless:
       default_prob: 0.7
       range:
@@ -872,6 +872,12 @@ design:
       v: 5.0
     drop_shoulder:
       v: 11
+      range:
+      - 0
+      - 15
+      type: float
+    cap_top_tilt:
+      v: -10
       range:
       - 0
       - 15

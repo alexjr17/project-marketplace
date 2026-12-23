@@ -1,0 +1,38 @@
+MENSAJES PARA ARREGLAR. Pégalos en la misma conversación; si abres una nueva, adjunta la última imagen buena.
+Si después de 2 intentos sigue mal: chat temporal nuevo, adjunta la última imagen buena y repite solo ese paso.
+
+• Escribió explicaciones u ofreció opciones:
+Only the image, please: one single image, no text, no options.
+
+• Se ve "hecho con IA" (centrado, brillos, demasiado limpio):
+This looks like generic AI art. Redo it following the STUDIO RECIPE literally: the craft, the composition and the viewpoint must be obvious. Matte inks, hand-made imperfect edges, asymmetric layout. Same subject and text. Reply with the image only.
+
+• Se parece a otro diseño de la colección:
+This repeats the look of another design. Keep the inks, the text and the craft, but change the composition and the viewpoint completely. Reply with the image only.
+
+• Cambió el diseño:
+Use only the artwork file I attached as the source: copy it exactly — same drawing, letters and colours. Change only: ____. Reply with the image only.
+
+• Hizo un collage o varias vistas:
+That is a collage. I need ONE single image with only this one view. Same design, nothing else. Reply with the image only.
+
+• Un estampado quedó del tamaño equivocado:
+The print is the wrong size. BACK: 36 x 48 cm, about 60% of the back's width, centered, from just below the collar down to the lower back. FRONT: 10 x 10 cm, palm-sized, on the wearer's left chest (it appears on the RIGHT side of a front view), top edge about a hand's width below the collar. Keep everything else identical. Reply with the image only.
+
+• El texto "TURNO 5 AM" quedó mal escrito:
+The text is wrong. It must read exactly "TURNO 5 AM" — 3 words, spelled T-U-R-N-O / 5 / A-M. Written exactly once. No other letters, numbers, symbols, "®" or signatures anywhere. Fix only the letters; keep the drawing identical. Reply with the image only.
+
+• Inventó texto, logos o una corona:
+Remove every word, logo or emblem that is not in this list: "TURNO 5 AM". No taglines, "®", numbers or crowns. Everything else identical. Reply with the image only.
+
+• Cambió los colores:
+Use only these inks: #1A2B3C, #C0392B, #2E4053, #8B4513, #5D4037. Recolour anything else to the nearest of them; keep the drawing identical. Reply with the image only.
+
+• El fondo no quedó limpio:
+Same artwork, identical, on a real transparent background (alpha PNG, not a drawn checkerboard). If you cannot, one perfectly flat #D8C7A6: no texture, gradient, glow, shadow or t-shirt. Reply with the image only.
+
+• El arte todavía parece tela o foto:
+Make it flat artwork seen straight on: no folds, no fabric texture, no perspective, no lighting. Reply with the image only.
+
+• Demasiado detalle para imprimir:
+Simplify it for printing: thicken lines to at least 1 mm at print size, remove isolated specks, merge tiny shapes. Same drawing. Reply with the image only.

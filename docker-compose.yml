@@ -5,12 +5,15 @@ services:
     container_name: vexa-db
     restart: unless-stopped
     environment:
-      MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: marketplace
-      MYSQL_USER: marketplace
-      MYSQL_PASSWORD: marketplace123
+      # Las claves se leen del .env de esta carpeta (no versionado); los valores por defecto son
+      # solo para desarrollo local.
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root}
+      MYSQL_DATABASE: ${DB_DATABASE:-marketplace}
+      MYSQL_USER: ${DB_USERNAME:-marketplace}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-marketplace123}
     ports:
-      - "3307:3306"
+      # Solo este equipo llega a la base (no la red Wi-Fi).
+      - "127.0.0.1:3307:3306"
     volumes:
       - mariadb_data:/var/lib/mysql
     networks:

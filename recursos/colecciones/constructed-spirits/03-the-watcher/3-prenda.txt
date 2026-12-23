@@ -1,0 +1,8 @@
+Aspect ratio: 4:5 (or 3:4) studio product photograph. Use `salida/1-arte-espalda-transparente.png` and `salida/2-arte-frente-transparente.png` as the ONLY print graphics.
+
+Studio editorial flat-lay / ghost-mannequin product mockup for TOCLEX (aesthetic caliber: COS, ARKET, Studio Nicholson, Represent Atelier):
+- Garment: heavyweight matte Charcoal Black (#1D1D1D) unisex basic cotton t-shirt (~180 GSM, clean structured crewneck collar, classic regular fit like Gildan G5000), laid cleanly flat or softly shaped on a calm neutral studio stone-gray backdrop (#E6E4DF), soft natural diffused daylight from one side, subtle crisp fabric drape (no harsh wrinkles, no glossy sheen).
+- Show BOTH sides cleanly side-by-side in a calm minimalist studio presentation (left: front view with compact centered high-chest graphic from `2-arte-frente-transparente.png` at ~20 cm scale; right: back view with full hero poster graphic from `1-arte-espalda-transparente.png` centered cleanly at ~30 cm width).
+- Reproduce BOTH artworks faithfully pixel-for-pixel in their exact flat matte spot inks — do NOT alter typography, colors, proportions, or invent new shapes.
+- Do NOT draw, invent, or hallucinate any logo or Icon Mark on the sleeve (leave the left sleeve blank matte black — the official TOCLEX Icon Mark file is overlaid in post-production at ~6-7 cm).
+- Clean gallery lookbook lighting, zero props, zero models, zero watermarks, zero floating text labels.

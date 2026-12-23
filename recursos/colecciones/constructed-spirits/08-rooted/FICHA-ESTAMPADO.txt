@@ -1,0 +1,39 @@
+FICHA DE ESTAMPADO — 08. ROOTED
+Colección: COLLECTION 01 — CONSTRUCTED SPIRITS · TOCLEX
+Estado: Propuesta conceptual (pendiente de aprobación final)
+Lenguaje visual: Botánica nórdica / Lámina de herbario y corte subterráneo
+Concepto: Origen, fundamentos sólidos y resiliencia silenciosa.
+Significado: Crecemos hacia arriba en la misma proporción en la que nos atrevemos a echar raíz hacia lo profundo.
+Caption editorial: "UNSEEN FOUNDATION"
+
+TINTAS PLANAS DTF (máx. 3 — la tela actúa como 4º tono en los espacios vacíos)
+- Prenda oscura (negro #1D1D1D / carbón):
+  - Off White: #F4F3EE
+  - Elegant Lime: #ACCF4D
+  - Graphite Gray: #737373
+- Adaptación prenda clara (blanco #FFFFFF / off-white):
+  - Charcoal Black: #1D1D1D
+  - Elegant Lime: #ACCF4D (solo formas sólidas; texto pequeño en #1D1D1D / #737373)
+  - Graphite Gray: #737373
+
+Nota: para versión sobre prenda clara, sustituye los hex en el prompt por la adaptación anterior y pide fondo sólido #FFFFFF.
+
+REGLA DE ACENTO OFICIAL TOCLEX
+- Acento quirúrgico Elegant Lime (#ACCF4D): el **brote superior de tres hojas en lima elegante (`#ACCF4D`)**.
+- Referencia oficial: Brand Identity System (Charcoal Black #1D1D1D, Off White #F4F3EE, Graphite Gray #737373, Elegant Lime #ACCF4D).
+
+APLICACIÓN EN PRENDA (referencia inicial ~180 GSM, tipo Gildan G5000)
+- Espalda (protagonista):
+  - Adulto talla M: ~30 cm de ancho (alto proporcional ~34-40 cm según lámina).
+  - Infantil talla 12: ~22 cm de ancho.
+  - Infantil talla 14: ~25 cm de ancho.
+- Frente (secundaria, conectada conceptualmente):
+  - Adulto talla M: ~20 cm (centrado pecho alto; opción compacta pecho izquierdo según diseño).
+  - Adaptación futura a gorra: solo emblema frontal compactado.
+- Manga izquierda: Icon Mark OFICIAL de TOCLEX (~6-7 cm aprox., SIEMPRE desde archivo original aprobado — NUNCA generado por IA).
+- Etiqueta tejida / hang tag: hang tag 55 × 90 mm (frente Icon Mark + TOCLEX, reverso "Hecho en Colombia").
+
+ENTREGA TÉCNICA FINAL PARA IMPRESIÓN DTF
+- Formato: PNG RGBA con transparencia real, bordes sólidos sin semitransparencia (0 px semitransparentes para evitar halo blanco en DTF).
+- Resolución objetivo: mínimo 300 ppp a tamaño final (Adulto M 30 cm ≈ 3543 px de ancho; mínimo aceptable 150 ppp ≈ 1772 px).
+- Recomendación de flujo: si se genera en Recraft, descargar SVG vectorial nativo y exportar PNG a 300 ppp. Si se genera en Ideogram / ChatGPT / Gemini / Nano Banana, limpiar con `tools/make_dtf_png.py` y luego vectorizar o escalar limpiamente antes de enviar al proveedor DTF.

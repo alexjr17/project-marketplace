@@ -1,0 +1,14 @@
+ARREGLOS RÁPIDOS — 01. THE SIGNATURE
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si el trazo se corta entre la curva superior y el lazo inferior, añade: 'one single unbroken continuous calligraphic ribbon physically connected to the fountain pen nib tip and flowing smoothly to the bottom'.
+2. Si el cilindro sello o los plintos pierden peso arquitectónico o aparecen con degradados metálicos, exige: 'strictly solid flat opaque planes on every block, cylinder, and nib facet — zero metallic gradients, zero airbrush'.
+3. Elimina cualquier parche de sombra intermedia usando `tools/make_dtf_png.py` con `--inks "#F4F3EE" "#737373" "#ACCF4D"`.
+4. No permitas huellas dactilares finas, firmas con nombres inventados, manos ni el Icon Mark de TOCLEX.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "01 / 12", "THE SIGNATURE" y "IDENTITY BUILT WITH INTENTION" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.

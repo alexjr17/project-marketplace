@@ -1,0 +1,13 @@
+ARREGLOS RÁPIDOS — 08. ROOTED
+
+Si el generador se desvía, aplica el ajuste exacto que corresponda:
+
+1. Si las raíces salen enredadas, peludas o tipo 'árbol de la vida' circular, regenera con: '6 thick bold Matisse-cutout sculptural roots descending vertically with wide clean negative space — strictly NOT a tree of life'.
+2. Evita textura de tierra, granitos o ramas diminutas; cada estrato es una banda limpia horizontal.
+3. Conserva la proporción clave: brote pequeño y sereno arriba, raíz monumental y protagonista abajo.
+
+Reglas generales si aparecen problemas técnicos:
+- Texto mal escrito o ilegible -> quitar la línea de texto del prompt, generar solo la ilustración y montar "CONSTRUCTED SPIRITS", "08 / 12", "ROOTED" y "UNSEEN FOUNDATION" en Illustrator / Figma / Canva con control tipográfico exacto.
+- Demasiados tonos / degradados -> ejecutar:
+  python tools/make_dtf_png.py salida/1-arte-espalda.jpg salida/1-arte-espalda-transparente.png --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Fondo no del todo negro -> ajustar `--alpha-cutoff` (entre `0.40` y `0.55`) hasta eliminar el ruido sin cortar líneas finas.
