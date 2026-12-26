@@ -51,7 +51,8 @@ En la app, cada paso tiene su agente de IA con dos caminos: **Aquí mismo** y **
 
    Siempre es una pareja, hombre y mujer, y la misma pareja en toda la colección.
 2. ElevenLabs genera a los modelos con la camiseta lisa en el set de la colección (frente y espalda). Se pide la cuota antes de cada paso.
-3. El arte aprobado se estampa en local con perspectiva, pliegues y sombra. El agente mide el cuello, las costuras, la columna y el giro de cada modelo, y valida el resultado antes de mostrarlo.
+3. El arte aprobado se estampa en local siguiendo la tela: brazo levantado, giro del torso, profundidad del busto, pliegues, luz y grano. El agente marca los puntos de la camiseta de cada modelo y valida el resultado con zoom antes de mostrarlo.
+   - Si una ubicación no queda bien, el dueño la ajusta a mano en el **editor de ubicación** (`recursos/colecciones/herramientas-fotos/editor-tela`, http://127.0.0.1:8766). Ahí mueve y escala el diseño encima de cada modelo, el sistema lo ajusta a la tela en vivo y las fotos se generan con lo que él guardó. Método completo y cómo agregar una colección: `editor-tela/README.md`.
 4. **Si un modelo queda delante del otro:**
    - En la pose se dejan libres las zonas del estampado.
    - Si se tapan, el arte va detrás de quien está adelante, recortado con una máscara.

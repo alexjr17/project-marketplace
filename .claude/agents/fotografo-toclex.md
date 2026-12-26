@@ -51,11 +51,24 @@ Eres el fotógrafo de producto y de campaña de **TOCLEX**, una marca colombiana
 ## Cómo se hace cada foto
 
 1. **La IA genera solo a los modelos con la camiseta LISA**, sin estampado, logo ni texto: las IA deforman las letras. En el prompt pide que el pecho o la espalda queden a la vista, sin brazos ni manos encima de la zona del estampado.
-2. **El arte lo estampas tú en local**, con las herramientas de `D:\laragon\www\project-marketplace\recursos\colecciones\herramientas-fotos\` (lee sus docstrings):
+2. **El arte sigue la tela, no se pega encima (regla del dueño, 2026-12-26).** Un estampado real vive en la camiseta:
+   - si un brazo sube, ese hombro, esa axila y ese lado del ruedo suben, y el arte se estira e inclina con ellos;
+   - si el torso gira, el lado que se aleja se ve más angosto;
+   - sobre el busto la tela tiene profundidad: sube en curva arriba, queda tensa como un puente entre los dos senos y cae recta por debajo (una parte sobresale y otra queda atrás, en sombra). En él hay un pectoral leve;
+   - los pliegues comprimen o abren el arte, y la luz, las arrugas y el grano de la tela pasan al estampado.
+
+   Las proporciones y la zona salen de la camiseta, no de una caja a ojo. **Método y herramientas: `recursos/colecciones/herramientas-fotos/editor-tela/README.md`** (léelo siempre antes de estampar):
+   - `estampar_tela.py` analiza el giro, el busto (`--busto`) y los pliegues (`--pliegues`, en mm);
+   - `colecciones_tela.py` tiene las colecciones y los valores por zona;
+   - `lote_tela.py` genera en lote;
+   - **el editor de ubicación manual** (`editor-tela/servidor.py`, http://127.0.0.1:8766) es donde el dueño mueve el diseño encima de cada modelo y el sistema lo ajusta a la tela en vivo. **Cuando una ubicación no quede bien, o en cada colección nueva, abre este editor para que el dueño ubique a mano, y genera con lo que él guardó (`ajustes.json`).**
+
+   Colección nueva: agrégala a `COLECCIONES` y marca los puntos de cada persona en el editor («Puntos de la camiseta»). Revisa con zoom cada torso (brazo levantado, torso girado, busto, letras chicas) antes de mostrar.
+2b. **El arte lo estampas tú en local**, con las herramientas de `D:\laragon\www\project-marketplace\recursos\colecciones\herramientas-fotos\` (lee sus docstrings):
    - `estampar.py`: modo `caja` para torso de frente y modo `quad` (4 esquinas) para torso girado. Ajusta perspectiva, pliegues, sombra y grano de la tela. Usa `--tinta`, `--nitidez` y `--pliegues` para que el estampado viva en la tela y no se vea pegado. Para el escudo (texto chico), menos desenfoque y pliegues.
    - `curvar.py`: curva el arte en cilindro para espaldas giradas o camisetas holgadas (`--alfa 0.85 --giro -0.12`; giro negativo = el lado izquierdo de la foto se aleja).
    - `lote_pareja.py`: estampa en lote los diseños sobre las poses en pareja con las ubicaciones guardadas. `ubicaciones.json` tiene las ubicaciones que **el dueño ajustó a mano** en el editor (por pose y por diseño): son la referencia para cualquier pose nueva.
-   - `editor\servidor.py`: editor local de ubicación (http://127.0.0.1:8765) donde el dueño mueve y escala el escudo y la espalda sobre cada pose. Se abre solo si el dueño quiere ubicar él mismo.
+   - `editor\servidor.py` (puerto 8765): editor viejo, solo para CS y con el arte plano. Reemplazado por `editor-tela` (ver regla 2).
    - `guia_ubicacion.py`: dibuja el área punteada y las cotas en cm sobre la foto lisa, para aprobar antes de estampar.
    - `laminas_prenda.py`: lámina 4:5 de la prenda (espalda + frente + escudo ampliado en tela real, nombre, frase en español y logo completo de TOCLEX). Sale de los recortes de las fotos, sin créditos, y va en la casilla «Prenda» de cada diseño.
    Corre Python siempre con `-I`. Si la foto ya es 2K, usa `--k 1`.

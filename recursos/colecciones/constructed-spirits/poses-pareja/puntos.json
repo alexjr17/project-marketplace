@@ -1,0 +1,27 @@
+{
+ "_nota": "Puntos de la camiseta en cada foto 2K (px). m = Mateo, v = Valentina. _i/_d = lado izquierdo/derecho DE LA FOTO. \"giro\" (grados, opcional): giro del torso medido a mano; si no está, se mide solo. Los usa herramientas-fotos/estampar_tela.py y se ajustan en editor-tela.",
+ "frente-a": {
+  "m": {"cuello": [629, 598], "hombro_i": [409, 584], "hombro_d": [834, 602], "axila_i": [452, 803], "axila_d": [776, 818], "ruedo_i": [442, 1163], "ruedo_d": [791, 1167]},
+  "v": {"cuello": [1147, 686], "hombro_i": [946, 699], "hombro_d": [1325, 679], "axila_i": [992, 880], "axila_d": [1289, 880], "ruedo_i": [956, 1200], "ruedo_d": [1296, 1174]}
+ },
+ "frente-b": {
+  "m": {"cuello": [679, 947], "hombro_i": [429, 912], "hombro_d": [853, 921], "axila_i": [492, 1118], "axila_d": [793, 1124], "ruedo_i": [530, 1301], "ruedo_d": [783, 1282]},
+  "v": {"cuello": [1136, 596], "hombro_i": [955, 600], "hombro_d": [1321, 573], "axila_i": [998, 793], "axila_d": [1298, 793], "ruedo_i": [963, 1093], "ruedo_d": [1283, 1054]}
+ },
+ "frente-c": {
+  "m": {"cuello": [710, 738], "hombro_i": [349, 699], "hombro_d": [913, 728], "axila_i": [423, 1016], "axila_d": [859, 1026], "ruedo_i": [413, 1501], "ruedo_d": [844, 1496]},
+  "v": {"cuello": [1146, 858], "hombro_i": [941, 858], "hombro_d": [1415, 848], "axila_i": [950, 1151], "axila_d": [1350, 1141], "ruedo_i": [899, 1616], "ruedo_d": [1383, 1620]}
+ },
+ "espalda-a": {
+  "m": {"cuello": [594, 575], "hombro_i": [356, 654], "hombro_d": [862, 672], "axila_i": [405, 941], "axila_d": [805, 945], "ruedo_i": [374, 1385], "ruedo_d": [818, 1372]},
+  "v": {"cuello": [1186, 697], "hombro_i": [1022, 758], "hombro_d": [1424, 803], "axila_i": [1096, 1013], "axila_d": [1387, 1045], "ruedo_i": [997, 1414], "ruedo_d": [1399, 1423]}
+ },
+ "espalda-b": {
+  "m": {"cuello": [1183, 552], "hombro_i": [989, 614], "hombro_d": [1399, 632], "axila_i": [1028, 837], "axila_d": [1352, 840], "ruedo_i": [1003, 1193], "ruedo_d": [1349, 1186]},
+  "v": {"cuello": [604, 633], "hombro_i": [409, 683], "hombro_d": [791, 687], "axila_i": [452, 896], "axila_d": [744, 896], "ruedo_i": [427, 1212], "ruedo_d": [784, 1209]}
+ },
+ "espalda-c": {
+  "m": {"cuello": [605, 893], "hombro_i": [396, 958], "hombro_d": [828, 965], "axila_i": [443, 1185], "axila_d": [782, 1188], "ruedo_i": [447, 1520], "ruedo_d": [807, 1512]},
+  "v": {"cuello": [1150, 929], "hombro_i": [964, 973], "hombro_d": [1346, 983], "axila_i": [1002, 1195], "axila_d": [1302, 1195], "ruedo_i": [981, 1520], "ruedo_d": [1326, 1526]}
+ }
+}

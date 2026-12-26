@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estampado sobre la tela · TOCLEX</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --bg:#16171a; --panel:#1f2125; --line:#30333a; --txt:#e8e6e1; --mut:#9a9ca3; --m:#ff9a3c; --v:#3cd6ff; --ok:#5fd38d; --err:#ff6b6b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; height:100vh; display:grid; grid-template-rows:auto 1fr; }
+  header { display:flex; gap:16px; align-items:center; padding:10px 16px; border-bottom:1px solid var(--line); background:var(--panel); }
+  header h1 { font-size:15px; margin:0; font-weight:600; letter-spacing:.02em; }
+  select, button, input { font:inherit; color:var(--txt); background:#2a2d33; border:1px solid var(--line); border-radius:8px; padding:6px 10px; }
+  button { cursor:pointer; } button:hover { border-color:#4a4e57; } button:focus-visible, select:focus-visible, input:focus-visible { outline:2px solid var(--v); outline-offset:1px; }
+  button.pri { background:#e8e6e1; color:#16171a; border-color:#e8e6e1; font-weight:600; }
+  #estado { margin-left:auto; color:var(--mut); font-size:13px; min-width:220px; text-align:right; }
+  #estado.ok { color:var(--ok); } #estado.err { color:var(--err); }
+  .app { display:grid; grid-template-columns:260px 1fr 290px; min-height:0; }
+  aside, .lado { background:var(--panel); border-right:1px solid var(--line); overflow:auto; padding:12px; }
+  .lado { border-right:0; border-left:1px solid var(--line); }
+  .dis { display:grid; grid-template-columns:1fr auto auto; gap:6px; align-items:center; padding:7px 8px; border-radius:8px; cursor:pointer; }
+  .dis:hover { background:#272a30; } .dis.sel { background:#30343c; }
+  .dis b { font-weight:600; font-size:13px; } .dis select { padding:2px 4px; font-size:12px; }
+  .dis small { color:var(--mut); font-size:11px; }
+  main { display:flex; flex-direction:column; min-width:0; min-height:0; }
+  .barra { display:flex; gap:10px; align-items:center; padding:10px 14px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:9px; overflow:hidden; }
+  .seg button { border:0; border-radius:0; background:transparent; }
+  .seg button[aria-pressed="true"], #marcos[aria-pressed="true"] { background:#e8e6e1; color:#16171a; font-weight:600; }
+  .ayuda { color:var(--mut); font-size:12.5px; }
+  .escena { flex:1; min-height:0; padding:12px; overflow:auto; display:grid; place-items:center; }
+  .lienzo { position:relative; height: calc((100vh - 140px) * var(--zoom, 1)); aspect-ratio: var(--ar, 0.8); }
+  .lienzo img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; user-select:none; -webkit-user-drag:none; }
+  .lienzo #capas { position:absolute; inset:0; pointer-events:none; }
+  .lienzo img.capa-arte { inset:auto; width:auto; height:auto; object-fit:fill; will-change:transform; }
+  .lienzo svg { position:absolute; inset:0; width:100%; height:100%; touch-action:none; }
+  .cargando::after { content:"Aplicando la tela…"; position:absolute; top:10px; left:50%; transform:translateX(-50%); background:#000a; padding:4px 10px; border-radius:20px; font-size:12px; }
+  /* el recuadro no tapa el diseño: invisible pero se puede agarrar; se ve solo con «Recuadros» */
+  polygon.arte { fill:transparent; stroke:none; pointer-events:all; cursor:move; }
+  .ver-marcos polygon.arte { stroke-width:1.5; stroke-dasharray:6 4; }
+  .ver-marcos polygon.arte.m { stroke:var(--m); } .ver-marcos polygon.arte.v { stroke:var(--v); }
+  .ver-marcos polygon.arte.act { stroke-dasharray:none; }
+  .pt { cursor:grab; } .pt circle { stroke:#000; stroke-width:1.5; } .pt text { font-size:12px; paint-order:stroke; stroke:#000; stroke-width:3px; fill:#fff; pointer-events:none; }
+  .marco { fill:none; stroke-width:1.5; stroke-dasharray:4 4; pointer-events:none; }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--mut); margin:14px 0 8px; font-weight:600; }
+  .persona { border:1px solid var(--line); border-radius:10px; padding:10px; margin-bottom:10px; }
+  .persona .nom { display:flex; align-items:center; gap:8px; font-weight:600; margin-bottom:8px; }
+  .dot { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .fila { display:flex; gap:6px; align-items:center; margin:6px 0; flex-wrap:wrap; }
+  .fila label { color:var(--mut); font-size:12.5px; min-width:64px; }
+  .fila input[type=range] { flex:1; padding:0; accent-color:#e8e6e1; }
+  .flechas { display:grid; grid-template-columns:repeat(3, 34px); gap:4px; }
+  .flechas button { padding:4px 0; }
+  .nota { color:var(--mut); font-size:12px; margin-top:6px; }
+  .acciones { display:flex; flex-direction:column; gap:8px; margin-top:16px; }
+  @media (prefers-reduced-motion: no-preference) { button { transition: border-color .15s; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Estampado sobre la tela</h1>
+  <label class="ayuda" for="col">Colección</label>
+  <select id="col"></select>
+  <div id="estado" role="status" aria-live="polite"></div>
+</header>
+<div class="app">
+  <aside aria-label="Diseños">
+    <h2>Diseños</h2>
+    <p class="nota">F y E: la pose de la foto de frente y la de espalda.</p>
+    <div id="lista"></div>
+  </aside>
+  <main>
+    <div class="barra">
+      <div class="seg" role="group" aria-label="Lado">
+        <button data-lado="frente" aria-pressed="true">Frente</button><button data-lado="espalda" aria-pressed="false">Espalda</button>
+      </div>
+      <div class="seg" role="group" aria-label="Qué ajustar">
+        <button data-modo="diseno" aria-pressed="true">Ubicar el diseño</button><button data-modo="puntos" aria-pressed="false">Puntos de la camiseta</button>
+      </div>
+      <div class="seg" role="group" aria-label="Zoom">
+        <button data-zoom="1" aria-pressed="true">1×</button><button data-zoom="2" aria-pressed="false">2×</button><button data-zoom="3" aria-pressed="false">3×</button>
+      </div>
+      <button id="marcos" aria-pressed="false" title="Mostrar u ocultar el contorno de cada diseño">Recuadros</button>
+      <span class="ayuda" id="ayuda"></span>
+    </div>
+    <div class="escena"><div class="lienzo" id="lienzo"><img id="foto" alt=""><div id="capas"></div><svg id="capa"></svg></div></div>
+  </main>
+  <div class="lado" id="panel"></div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const S = { col: null, d: null, n: 1, lado: 'frente', modo: 'diseno', cont: {}, obj: {}, sel: 'm', juntos: false, req: 0, vuelo: false };
+const BASES = new Map();
+const NOM = { cuello: 'Cuello', hombro_i: 'Hombro', hombro_d: 'Hombro', axila_i: 'Axila', axila_d: 'Axila', ruedo_i: 'Ruedo', ruedo_d: 'Ruedo' };
+const MARCO = ['hombro_i', 'cuello', 'hombro_d', 'axila_d', 'ruedo_d', 'ruedo_i', 'axila_i', 'hombro_i'];
+const NS = 'http://www.w3.org/2000/svg';
+
+function estado(t, cls = '') { const e = $('#estado'); e.textContent = t; e.className = cls; }
+async function api(url, body) {
+  const r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || 'Error');
+  return j;
+}
+const nn = n => String(n).padStart(2, '0');
+const dis = () => S.d.disenos.find(x => x.n === S.n);
+const pose = () => `${S.lado}-${dis().combo[S.lado === 'frente' ? 0 : 1]}`;
+const aj = m => ((S.d.ajustes[nn(S.n)] || {})[S.lado] || {})[m] || [0, 0, 1];
+const escala = () => $('#foto').clientWidth / S.d.tam[0];   // px en pantalla por px de la foto
+
+async function cargarCol(col) {
+  S.col = col; estado('Cargando…');
+  S.d = await api('/api/col/' + col);
+  $('#lienzo').style.setProperty('--ar', S.d.tam[0] / S.d.tam[1]);
+  pintarLista(); await refrescar();
+}
+
+function pintarLista() {
+  const l = $('#lista'); l.innerHTML = '';
+  for (const x of S.d.disenos) {
+    const row = document.createElement('div');
+    row.className = 'dis' + (x.n === S.n ? ' sel' : ''); row.tabIndex = 0;
+    row.innerHTML = `<div><b>${nn(x.n)}</b> <small>${x.nombre}</small></div>`;
+    for (const [i, lab] of [[0, 'F'], [1, 'E']]) {
+      const s = document.createElement('select'); s.title = (i ? 'Pose de espalda' : 'Pose de frente') + ' de ' + x.nombre;
+      s.setAttribute('aria-label', s.title);
+      for (const p of 'abc') s.add(new Option(`${lab} ${p.toUpperCase()}`, p));
+      s.value = x.combo[i];
+      s.onclick = e => e.stopPropagation();
+      s.onchange = async () => {
+        x.combo = i ? x.combo[0] + s.value : s.value + x.combo[1];
+        await api('/api/ajustes', { col: S.col, cambios: { combo: { [nn(x.n)]: x.combo } } });
+        if (x.n === S.n) refrescar(); estado('Pose guardada', 'ok');
+      };
+      row.appendChild(s);
+    }
+    row.onclick = () => { S.n = x.n; pintarLista(); refrescar(); };
+    row.onkeydown = e => { if (e.key === 'Enter') row.onclick(); };
+    l.appendChild(row);
+  }
+}
+
+async function refrescar() {
+  guardarYa();
+  const id = ++S.req;
+  $('#lienzo').classList.add('cargando');
+  $('#ayuda').textContent = S.modo === 'diseno'
+    ? 'Arrastra el diseño de cada persona (se agarra encima del diseño): se ajusta a la tela mientras lo mueves. Flechas: 0,5 cm (Shift: 2 cm). + y −: tamaño.'
+    : 'Arrastra cada punto al borde real de la camiseta. Se guarda solo.';
+  try {
+    const ps = pose(), key = S.col + '/' + ps;
+    if (!BASES.has(key)) BASES.set(key, api(`/api/base/${S.col}/${ps}`));
+    let cont = {};
+    if (S.modo === 'diseno') {
+      S.obj = { m: aj('m').slice(), v: aj('v').slice() };
+      const r = await api('/api/preview', { col: S.col, n: S.n, lado: S.lado, ajustes: S.obj });
+      cont = r.contornos || {};
+      for (const m in cont) cont[m].aj = S.obj[m].slice();
+    }
+    const b = await BASES.get(key);
+    if (id !== S.req) return;
+    const img = $('#foto');
+    if (img.src !== b.img) await new Promise(ok => { img.onload = ok; img.src = b.img; });
+    S.cont = cont;
+    pintarCapa(); pintarPanel(); estado(`${nn(S.n)} ${dis().nombre} · ${S.lado} · pose ${ps.slice(-1).toUpperCase()}`);
+  } catch (e) { estado(e.message, 'err'); }
+  finally { if (id === S.req && !S.vuelo) $('#lienzo').classList.remove('cargando'); }
+}
+
+// ---- el diseño en vivo: la capa del arte se mueve al instante y el servidor la vuelve a ajustar a la tela ----
+const igual = (a, b) => a && b && a.every((x, i) => Math.abs(x - b[i]) < 1e-6);
+
+function pintarCapa() {
+  const svg = $('#capa'), capas = $('#capas'), k = escala();
+  svg.innerHTML = ''; capas.innerHTML = '';
+  svg.setAttribute('viewBox', `0 0 ${$('#foto').clientWidth} ${$('#foto').clientHeight}`);
+  if (S.modo === 'diseno') {
+    for (const m of ['m', 'v']) {
+      if (!S.cont[m]) continue;
+      const im = document.createElement('img'); im.className = 'capa-arte'; im.id = 'arte-' + m; im.alt = ''; capas.appendChild(im);
+      const p = document.createElementNS(NS, 'polygon');
+      p.id = 'poli-' + m; p.dataset.m = m;
+      p.onpointerdown = e => arrastrarArte(e, p, m);
+      svg.appendChild(p);
+      actualizar(m);
+    }
+  } else {
+    const pts = (S.d.puntos[pose()] || {});
+    for (const m of ['m', 'v']) {
+      const P = pts[m]; if (!P) continue;
+      const col = getComputedStyle(document.documentElement).getPropertyValue('--' + m);
+      const l = document.createElementNS(NS, 'polyline');
+      l.setAttribute('points', MARCO.filter(q => P[q]).map(q => `${P[q][0] * k},${P[q][1] * k}`).join(' '));
+      l.setAttribute('class', 'marco'); l.setAttribute('stroke', col); svg.appendChild(l);
+      for (const q of Object.keys(NOM)) {
+        if (!P[q]) continue;
+        const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'pt');
+        g.setAttribute('transform', `translate(${P[q][0] * k},${P[q][1] * k})`);
+        g.innerHTML = `<circle r="7" fill="${col}"></circle><text x="10" y="4">${NOM[q]}</text>`;
+        g.onpointerdown = e => arrastrarPunto(e, g, m, q, l);
+        svg.appendChild(g);
+      }
+    }
+  }
+}
+
+// pone la capa y el recuadro del último ajuste que hizo el servidor, y le suma lo que falta hasta lo pedido
+function actualizar(m) {
+  const c = S.cont[m], im = $('#arte-' + m), p = $('#poli-' + m);
+  if (!c || !im || !p) return;
+  const k = escala();
+  if (im.getAttribute('src') !== c.src) im.src = c.src;
+  Object.assign(im.style, { left: c.capa[0] * k + 'px', top: c.capa[1] * k + 'px', width: c.capa[2] * k + 'px', height: c.capa[3] * k + 'px' });
+  p.setAttribute('points', c.borde.map(([x, y]) => `${x * k},${y * k}`).join(' '));
+  p.setAttribute('class', `arte ${m}` + (S.sel === m ? ' act' : ''));
+  const o = S.obj[m], r = c.aj, pc = c.px_cm * k;
+  const dx = (o[0] - r[0]) * pc, dy = (o[1] - r[1]) * pc, e = o[2] / r[2];
+  const tx = (c.borde[5][0] + c.borde[6][0]) / 2 * k, ty = (c.borde[5][1] + c.borde[6][1]) / 2 * k;  // centro de arriba del arte
+  im.style.transformOrigin = `${tx - c.capa[0] * k}px ${ty - c.capa[1] * k}px`;
+  im.style.transform = `translate(${dx}px, ${dy}px) scale(${e})`;
+  p.setAttribute('transform', `translate(${tx + dx},${ty + dy}) scale(${e}) translate(${-tx},${-ty})`);
+}
+
+function fijar(cambios) {
+  const N = nn(S.n);
+  S.d.ajustes[N] = S.d.ajustes[N] || {}; S.d.ajustes[N][S.lado] = S.d.ajustes[N][S.lado] || {};
+  for (const [m, v] of Object.entries(cambios)) {
+    if (!S.cont[m]) continue;
+    S.obj[m] = [+v[0].toFixed(2), +v[1].toFixed(2), +Math.min(1.5, Math.max(0.5, v[2])).toFixed(3)];
+    S.d.ajustes[N][S.lado][m] = S.obj[m].slice();
+    actualizar(m);
+  }
+  pintarNotas(); pedir(); guardarLuego();
+}
+
+async function pedir() {
+  if (S.vuelo || S.modo !== 'diseno') return;
+  const quien = ['m', 'v'].filter(m => S.cont[m] && !igual(S.obj[m], S.cont[m].aj));
+  if (!quien.length) { $('#lienzo').classList.remove('cargando'); return; }
+  S.vuelo = true; $('#lienzo').classList.add('cargando');
+  const id = S.req, env = {};
+  for (const m of quien) env[m] = S.obj[m].slice();
+  try {
+    const r = await api('/api/preview', { col: S.col, n: S.n, lado: S.lado, ajustes: env, solo: quien });
+    await Promise.all(quien.filter(m => r.contornos[m]).map(m => { const i = new Image(); i.src = r.contornos[m].src; return i.decode().catch(() => {}); }));
+    if (id === S.req) for (const m of quien) if (r.contornos[m]) { r.contornos[m].aj = env[m]; S.cont[m] = r.contornos[m]; actualizar(m); }
+    if (id === S.req) pintarNotas();
+  } catch (e) { estado(e.message, 'err'); }
+  finally { S.vuelo = false; pedir(); }
+}
+
+let _guardar = null, _pend = null;
+function guardarLuego() {
+  _pend = { col: S.col, N: nn(S.n), lado: S.lado, v: { ...S.d.ajustes[nn(S.n)][S.lado] } };
+  clearTimeout(_guardar); _guardar = setTimeout(guardarYa, 500);
+}
+async function guardarYa() {
+  clearTimeout(_guardar);
+  const p = _pend; _pend = null; if (!p) return;
+  try { await api('/api/ajustes', { col: p.col, cambios: { [p.N]: { [p.lado]: p.v } } }); estado('Guardado', 'ok'); }
+  catch (e) { estado(e.message, 'err'); }
+}
+
+function arrastrarArte(e, p, m) {
+  e.preventDefault(); S.sel = m; p.setPointerCapture(e.pointerId);
+  const x0 = e.clientX, y0 = e.clientY, k = escala();
+  const quien = (S.juntos ? ['m', 'v'] : [m]).filter(q => S.cont[q]);
+  const ini = Object.fromEntries(quien.map(q => [q, [S.obj[q].slice(), S.cont[q].px_cm]]));
+  ['m', 'v'].forEach(q => { const z = $('#poli-' + q); if (z) z.setAttribute('class', `arte ${q}` + (q === m ? ' act' : '')); });
+  p.onpointermove = ev => {
+    const dx = (ev.clientX - x0) / k, dy = (ev.clientY - y0) / k, c = {};
+    for (const q of quien) { const [o, pc] = ini[q]; c[q] = [o[0] + dx / pc, o[1] + dy / pc, o[2]]; }
+    fijar(c);
+  };
+  p.onpointerup = () => { p.onpointermove = p.onpointerup = null; guardarYa(); };
+}
+
+function arrastrarPunto(e, g, m, q, linea) {
+  e.preventDefault(); g.setPointerCapture(e.pointerId);
+  const svg = $('#capa'), k = escala(), P = S.d.puntos[pose()][m];
+  const pos = ev => { const r = svg.getBoundingClientRect(); return [(ev.clientX - r.left) / k, (ev.clientY - r.top) / k]; };
+  g.onpointermove = ev => {
+    const [x, y] = pos(ev); P[q] = [Math.round(x), Math.round(y)];
+    g.setAttribute('transform', `translate(${x * k},${y * k})`);
+    linea.setAttribute('points', MARCO.filter(z => P[z]).map(z => `${P[z][0] * k},${P[z][1] * k}`).join(' '));
+  };
+  g.onpointerup = async () => {
+    g.onpointermove = g.onpointerup = null;
+    await guardarPuntos(m);
+  };
+}
+
+async function guardarPuntos(m) {
+  try { await api('/api/puntos', { col: S.col, pose: pose(), modelo: m, pts: S.d.puntos[pose()][m] }); estado('Puntos guardados', 'ok'); }
+  catch (e) { estado(e.message, 'err'); }
+}
+
+function mover(m, dx, dy, desc = 1) {
+  const quien = S.juntos ? ['m', 'v'] : [m], c = {};
+  for (const q of quien) { const a = S.obj[q]; if (a) c[q] = [a[0] + dx, a[1] + dy, a[2] * desc]; }
+  fijar(c);
+}
+
+function pintarNotas() {
+  for (const m of ['m', 'v']) {
+    const a = S.obj[m], c = S.cont[m], n = $('#nota-' + m), r = $('#esc-' + m), t = $('#pct-' + m);
+    if (!a || !n) continue;
+    n.textContent = `${c ? `Arte ${c.cm[0]} × ${c.cm[1]} cm · giro del torso ${c.giro}°` : 'Sin puntos en esta pose'} · corrido ${a[0]}, ${a[1]} cm`;
+    if (r && document.activeElement !== r) r.value = Math.round(a[2] * 100);
+    if (t) t.textContent = Math.round(a[2] * 100) + ' %';
+  }
+}
+
+function pintarPanel() {
+  const p = $('#panel'); p.innerHTML = '';
+  const h = document.createElement('h2'); h.textContent = S.modo === 'diseno' ? 'Ubicación del diseño' : 'Puntos de la camiseta'; p.appendChild(h);
+  for (const m of ['m', 'v']) {
+    const box = document.createElement('div'); box.className = 'persona';
+    box.innerHTML = `<div class="nom"><span class="dot" style="background:var(--${m})"></span>${S.d.modelos[m]}</div>`;
+    if (S.modo === 'diseno') {
+      const a = S.obj[m] || aj(m), c = S.cont[m];
+      box.innerHTML += `
+        <div class="fila"><label for="esc-${m}">Tamaño</label><input id="esc-${m}" type="range" min="50" max="150" step="1" value="${Math.round(a[2] * 100)}"><span id="pct-${m}">${Math.round(a[2] * 100)} %</span></div>
+        <div class="fila"><label>Mover</label><div class="flechas">
+          <span></span><button aria-label="Subir" data-d="0,-0.5">↑</button><span></span>
+          <button aria-label="Izquierda" data-d="-0.5,0">←</button><button aria-label="Volver a la ubicación calibrada" data-r>⟲</button><button aria-label="Derecha" data-d="0.5,0">→</button>
+          <span></span><button aria-label="Bajar" data-d="0,0.5">↓</button><span></span></div></div>
+        <div class="nota" id="nota-${m}">${c ? `Arte ${c.cm[0]} × ${c.cm[1]} cm · giro del torso ${c.giro}°` : 'Sin puntos en esta pose'} · corrido ${a[0]}, ${a[1]} cm</div>`;
+      box.querySelector('input').oninput = ev => { S.sel = m; const c2 = {}; for (const q of (S.juntos ? ['m', 'v'] : [m])) { const x = S.obj[q]; if (x) c2[q] = [x[0], x[1], ev.target.value / 100]; } fijar(c2); };
+      box.querySelector('input').onchange = () => guardarYa();
+      box.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { S.sel = m; const [dx, dy] = b.dataset.d.split(',').map(Number); mover(m, dx, dy); });
+      box.querySelector('[data-r]').onclick = () => { const c2 = {}; for (const q of (S.juntos ? ['m', 'v'] : [m])) c2[q] = [0, 0, 1]; fijar(c2); };
+    } else {
+      const P = (S.d.puntos[pose()] || {})[m];
+      if (!P) { box.innerHTML += '<div class="nota">Sin puntos en esta pose.</div>'; }
+      else {
+        const auto = P.giro === undefined;
+        box.innerHTML += `<div class="fila"><label for="g-${m}">Giro</label>
+          <input id="g-${m}" type="number" min="-40" max="40" step="1" value="${auto ? 0 : P.giro}" ${auto ? 'disabled' : ''} style="width:70px"> °
+          <label><input type="checkbox" ${auto ? 'checked' : ''}> automático</label></div>
+          <div class="nota">El giro se mide solo con el cuello y la silueta. Ponlo a mano si un brazo levantado o algo engaña la silueta (+ = el lado derecho de la foto se aleja).</div>`;
+        const num = box.querySelector('input[type=number]'), chk = box.querySelector('input[type=checkbox]');
+        chk.onchange = () => { num.disabled = chk.checked; if (chk.checked) delete P.giro; else P.giro = +num.value; guardarPuntos(m); };
+        num.onchange = () => { P.giro = +num.value; guardarPuntos(m); };
+      }
+    }
+    p.appendChild(box);
+  }
+  if (S.modo === 'diseno') {
+    const f = document.createElement('label'); f.className = 'fila';
+    f.innerHTML = `<input type="checkbox" ${S.juntos ? 'checked' : ''}> Mover y escalar los dos juntos`;
+    f.querySelector('input').onchange = e => S.juntos = e.target.checked; p.appendChild(f);
+  }
+  if (S.modo === 'diseno') {
+    const usan = S.d.disenos.filter(x => x.combo[S.lado === 'frente' ? 0 : 1] === pose().slice(-1) && x.n !== S.n);
+    const b = document.createElement('button'); b.style.width = '100%';
+    b.textContent = `Usar esta ubicación en todos los diseños con esta pose (${usan.length + 1})`;
+    b.disabled = !usan.length;
+    b.onclick = async () => {
+      if (!confirm(`La ubicación de ${S.lado} pose ${pose().slice(-1).toUpperCase()} se copia a los diseños ${usan.map(x => nn(x.n)).join(', ')}. ¿Seguir?`)) return;
+      const cambios = {};
+      for (const x of usan) cambios[nn(x.n)] = { [S.lado]: { m: aj('m'), v: aj('v') } };
+      for (const [N, v] of Object.entries(cambios)) { S.d.ajustes[N] = S.d.ajustes[N] || {}; S.d.ajustes[N][S.lado] = Object.assign(S.d.ajustes[N][S.lado] || {}, v[S.lado]); }
+      try { await api('/api/ajustes', { col: S.col, cambios }); estado(`Copiada a ${usan.length} diseño(s)`, 'ok'); } catch (e) { estado(e.message, 'err'); }
+    };
+    p.appendChild(b);
+    const n2 = document.createElement('div'); n2.className = 'nota';
+    n2.textContent = 'El corrido y el tamaño se copian en cm sobre la camiseta: en cada diseño el arte sigue la tela de esa misma pose.';
+    p.appendChild(n2);
+  }
+  const acc = document.createElement('div'); acc.className = 'acciones';
+  acc.innerHTML = `<button class="pri" id="gen1">Generar fotos de este diseño</button><button id="gen12">Generar los 12</button>
+    <div class="nota">Las fotos salen en la carpeta fotos-pareja de la colección. No cambian las fotos aprobadas de la tienda hasta que se suban.</div>`;
+  acc.querySelector('#gen1').onclick = () => generar(S.n);
+  acc.querySelector('#gen12').onclick = () => generar(null);
+  p.appendChild(acc);
+}
+
+async function generar(n) {
+  estado(n ? 'Generando las fotos…' : 'Generando los 12 (puede tardar un minuto)…');
+  try { const r = await api('/api/generar', { col: S.col, n }); estado(`Listo: ${r.hechas.length} diseño(s)`, 'ok'); }
+  catch (e) { estado(e.message, 'err'); }
+}
+
+document.querySelectorAll('[data-lado]').forEach(b => b.onclick = () => {
+  S.lado = b.dataset.lado; document.querySelectorAll('[data-lado]').forEach(x => x.setAttribute('aria-pressed', x === b)); refrescar();
+});
+document.querySelectorAll('[data-zoom]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('[data-zoom]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  $('#lienzo').style.setProperty('--zoom', b.dataset.zoom);
+  requestAnimationFrame(() => {
+    pintarCapa();
+    const objetivo = document.querySelector('polygon.arte.act') || document.querySelector('polygon.arte') || document.querySelector('.pt');
+    if (objetivo) {
+      const r = objetivo.getBoundingClientRect(), e = $('.escena'), er = e.getBoundingClientRect();
+      e.scrollBy({ left: r.left + r.width / 2 - er.left - er.width / 2, top: r.top + r.height / 2 - er.top - er.height / 2 });
+    }
+  });
+});
+document.querySelectorAll('[data-modo]').forEach(b => b.onclick = () => {
+  S.modo = b.dataset.modo; document.querySelectorAll('[data-modo]').forEach(x => x.setAttribute('aria-pressed', x === b)); refrescar();
+});
+document.addEventListener('keydown', e => {
+  if (S.modo !== 'diseno' || ['INPUT', 'SELECT'].includes(document.activeElement.tagName)) return;
+  const p = e.shiftKey ? 2 : 0.5;
+  const mapa = { ArrowUp: [0, -p], ArrowDown: [0, p], ArrowLeft: [-p, 0], ArrowRight: [p, 0] };
+  if (mapa[e.key]) { e.preventDefault(); mover(S.sel, ...mapa[e.key]); }
+  if (e.key === '+' || e.key === '=') mover(S.sel, 0, 0, 1.03);
+  if (e.key === '-') mover(S.sel, 0, 0, 1 / 1.03);
+});
+window.addEventListener('resize', () => pintarCapa());
+$('#marcos').onclick = e => { const on = $('#lienzo').classList.toggle('ver-marcos'); e.currentTarget.setAttribute('aria-pressed', on); };
+window.addEventListener('pagehide', () => {
+  if (!_pend) return;
+  const p = _pend; _pend = null;
+  navigator.sendBeacon('/api/ajustes', new Blob([JSON.stringify({ col: p.col, cambios: { [p.N]: { [p.lado]: p.v } } })], { type: 'application/json' }));
+});
+(async () => {
+  const cols = await api('/api/colecciones');
+  for (const c of cols) $('#col').add(new Option(c.titulo, c.col));
+  $('#col').onchange = e => { S.n = 1; cargarCol(e.target.value); };
+  cargarCol(cols[0].col);
+})();
+</script>
+</body>
+</html>
