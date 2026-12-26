@@ -1,0 +1,293 @@
+{
+  "versions": [
+    {
+      "id": "v1",
+      "number": 1,
+      "name": "Económica",
+      "inUse": true,
+      "folder": "v1-economica",
+      "summary": "Bolsa y cajas genéricas de proveedor con la marca en stickers, papel seda blanco, 1 tarjeta y 3 stickers en CMYK digital.",
+      "pieces": [
+        {
+          "kind": "empaque",
+          "name": "Bolsa de mensajería negra",
+          "size": "30 × 40 cm",
+          "products": [
+            "Suéter básico",
+            "Suéter oversize",
+            "Camiseta",
+            "Blusón",
+            "Tote bag"
+          ],
+          "print": null,
+          "buy": "Bolsa de seguridad coextruida negra (interior opaco) con adhesivo y portaguía, 30 × 40 cm, calibre 2,5 o más",
+          "preview": "previas/bolsa-mensajeria-con-sticker.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Bolsa de mensajería negra",
+          "size": "40 × 50 cm",
+          "products": [
+            "Hoodie",
+            "Buso"
+          ],
+          "print": null,
+          "buy": "Bolsa de seguridad coextruida negra (interior opaco) con adhesivo y portaguía, 40 × 50 cm, calibre 2,5 o más",
+          "preview": "previas/bolsa-mensajeria-con-sticker.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja kraft",
+          "size": "30 × 20 × 15 cm",
+          "products": [
+            "Gorra"
+          ],
+          "print": null,
+          "buy": "Caja de cartón corrugado kraft, pared sencilla, 30 × 20 × 15 cm + papel kraft para rellenar la copa",
+          "preview": "previas/cajas-kraft-con-sello.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja kraft",
+          "size": "15 × 15 × 15 cm",
+          "products": [
+            "Mug"
+          ],
+          "print": null,
+          "buy": "Caja de cartón corrugado kraft, pared sencilla, 15 × 15 × 15 cm + plástico de burbujas o papel de relleno",
+          "preview": "previas/cajas-kraft-con-sello.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja plana kraft",
+          "size": "a medida del cuadro (ejemplo 50 × 40 × 8 cm, pendiente)",
+          "products": [
+            "Cuadro"
+          ],
+          "print": null,
+          "buy": "Caja plana de corrugado kraft 5 cm más grande que el cuadro por lado + 4 esquineros de cartón genéricos",
+          "preview": "previas/cajas-kraft-con-sello.png"
+        },
+        {
+          "kind": "papel-seda",
+          "name": "Papel seda blanco",
+          "size": "pliego 50 × 70 cm",
+          "print": null,
+          "buy": "Papel seda blanco sin imprimir, pliego 50 × 70 cm",
+          "preview": "previas/papel-seda-y-tarjeta.png"
+        },
+        {
+          "kind": "tarjeta",
+          "name": "Tarjeta gracias + cuidados",
+          "size": "10 × 15 cm, 2 caras",
+          "print": "tarjeta/tarjeta-10x15cm-gracias-y-cuidados.pdf",
+          "buy": null,
+          "preview": "previas/tarjeta.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Sello redondo",
+          "size": "Ø 5 cm",
+          "print": "stickers/sticker-sello-redondo-50mm.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Logo para la bolsa",
+          "size": "10 × 10 cm",
+          "print": "stickers/sticker-logo-100x100.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Frágil",
+          "size": "7 × 3 cm",
+          "print": "stickers/sticker-fragil-70x30.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        }
+      ],
+      "sheet": "previas/kit-empaque-v1.jpg"
+    },
+    {
+      "id": "v2",
+      "number": 2,
+      "name": "Caja premium",
+      "inUse": false,
+      "folder": "v2-caja-premium",
+      "summary": "La misma caja mailer troquelada en 6 tamaños, impresa a 2 tintas por ambas caras, con papel seda impreso, 2 tarjetas y 5 stickers.",
+      "pieces": [
+        {
+          "kind": "empaque",
+          "name": "Caja mailer 01",
+          "size": "30 × 23 × 6 cm",
+          "products": [
+            "Suéter básico",
+            "Suéter oversize",
+            "Camiseta",
+            "Blusón"
+          ],
+          "print": "cajas/01-prendas/caja-prendas-mailer-30x23x6cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-01-prendas.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja mailer 02",
+          "size": "35 × 27 × 10 cm",
+          "products": [
+            "Hoodie",
+            "Buso"
+          ],
+          "print": "cajas/02-abrigo/caja-abrigo-mailer-35x27x10cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-02-abrigo.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja mailer 03",
+          "size": "28 × 21 × 14 cm",
+          "products": [
+            "Gorra"
+          ],
+          "print": "cajas/03-gorra/caja-gorra-mailer-28x21x14cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-03-gorra.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja mailer 04",
+          "size": "13,5 × 10 × 12 cm",
+          "products": [
+            "Mug"
+          ],
+          "print": "cajas/04-mug/caja-mug-mailer-13_5x10x12cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-04-mug.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja mailer 05",
+          "size": "42 × 32 × 5,2 cm (ejemplo, pendiente)",
+          "products": [
+            "Cuadro"
+          ],
+          "print": "cajas/05-cuadro/caja-cuadro-mailer-42x32x5_2cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-05-cuadro.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Caja mailer 06",
+          "size": "32 × 26 × 3 cm",
+          "products": [
+            "Tote bag"
+          ],
+          "print": "cajas/06-tote/caja-tote-mailer-32x26x3cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-06-tote.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Inserto mug plataforma",
+          "size": "para su caja",
+          "products": [
+            "Mug"
+          ],
+          "print": "cajas/04-mug/inserto-mug-plataforma.pdf",
+          "buy": null,
+          "preview": "previas/caja-04-mug.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Inserto gorra base y puente",
+          "size": "para su caja",
+          "products": [
+            "Gorra"
+          ],
+          "print": "cajas/03-gorra/inserto-gorra-base-y-puente.pdf",
+          "buy": null,
+          "preview": "previas/caja-03-gorra.png"
+        },
+        {
+          "kind": "empaque",
+          "name": "Esquinero del cuadro (4 por caja)",
+          "size": "según el grosor del cuadro",
+          "products": [
+            "Cuadro"
+          ],
+          "print": "cajas/05-cuadro/esquinero-cuadro-grosor-4cm.pdf",
+          "buy": null,
+          "preview": "previas/caja-05-cuadro.png"
+        },
+        {
+          "kind": "papel-seda",
+          "name": "Papel seda impreso",
+          "size": "pliego 50 × 70 cm, 1 tinta",
+          "print": "papel-seda/papel-seda-50x70-tinta-charcoal-sobre-seda-blanca.pdf",
+          "buy": null,
+          "preview": "previas/papel-seda.png"
+        },
+        {
+          "kind": "tarjeta",
+          "name": "Tarjeta de agradecimiento",
+          "size": "10 × 15 cm",
+          "print": "tarjetas/tarjeta-agradecimiento-10x15cm.pdf",
+          "buy": null,
+          "preview": "previas/tarjetas.png"
+        },
+        {
+          "kind": "tarjeta",
+          "name": "Tarjeta de cuidados",
+          "size": "9 × 5,5 cm",
+          "print": "tarjetas/tarjeta-cuidados-9x5_5cm.pdf",
+          "buy": null,
+          "preview": "previas/tarjetas.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Sello redondo",
+          "size": "Ø 5 cm",
+          "print": "stickers/sticker-sello-redondo-50mm.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Ícono troquelado",
+          "size": "4,6 × 3,8 cm",
+          "print": "stickers/sticker-icono-troquelado.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Hecho para ti",
+          "size": "7 × 3 cm",
+          "print": "stickers/sticker-hecho-para-ti-70x30.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Sello de caja",
+          "size": "3 × 8 cm",
+          "print": "stickers/sticker-sello-de-caja-30x80.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "sticker",
+          "name": "Frágil",
+          "size": "7 × 3 cm",
+          "print": "stickers/sticker-fragil-70x30.pdf",
+          "buy": null,
+          "preview": "previas/stickers.png"
+        }
+      ],
+      "sheet": "previas/kit-empaque-v2.jpg"
+    }
+  ]
+}

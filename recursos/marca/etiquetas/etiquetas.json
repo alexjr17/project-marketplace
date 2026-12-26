@@ -1,0 +1,78 @@
+{
+  "versions": [
+    {
+      "number": 1,
+      "name": "Económica",
+      "summary": "Etiqueta de cuello estampada en DTF con la talla (va en la misma lámina del diseño), etiqueta colgante 5 × 9 cm en cartulina y 2 stickers de vinilo para el mug y el cuadro. Todo CMYK digital o DTF, sin tela ni tintas directas.",
+      "inUse": true,
+      "folder": "v1-economica",
+      "pieces": [
+        {
+          "kind": "etiqueta",
+          "name": "Etiqueta de cuello estampada",
+          "size": "7 × 5 cm · tallas XS a XXL · tinta clara y tinta oscura",
+          "products": [
+            "Suéter Básico",
+            "Suéter Oversize",
+            "Camiseta",
+            "Blusón",
+            "Buso",
+            "Hoodie"
+          ],
+          "buy": null,
+          "production": "a-medida",
+          "material": "Estampado DTF sin tela (tagless), en la misma lámina DTF del diseño; PDF con fondo transparente",
+          "preview": "previas/etiqueta-cuello.png",
+          "print": "cuello/etiqueta-cuello-dtf-70x50-6-tallas-2-tintas.pdf"
+        },
+        {
+          "kind": "etiqueta",
+          "name": "Etiqueta colgante",
+          "size": "5 × 9 cm · 2 caras",
+          "products": [
+            "Suéter Básico",
+            "Suéter Oversize",
+            "Camiseta",
+            "Blusón",
+            "Buso",
+            "Hoodie",
+            "Gorra",
+            "Tote Bag"
+          ],
+          "buy": "Cordón encerado o pin plástico genérico (tag pin) para colgarla",
+          "production": "a-medida",
+          "material": "Cartulina 300–350 g, CMYK digital, esquinas redondeadas r 3 mm y perforación Ø 5 mm (troquel en capa aparte)",
+          "preview": "previas/etiqueta-colgante.png",
+          "print": "colgante/etiqueta-colgante-5x9cm.pdf"
+        },
+        {
+          "kind": "etiqueta",
+          "name": "Sticker de base del mug",
+          "size": "Ø 4 cm",
+          "products": [
+            "Mug"
+          ],
+          "buy": null,
+          "production": "a-medida",
+          "material": "Vinilo blanco, CMYK digital, medio corte redondo por CutContour",
+          "preview": "previas/sticker-base-mug.png",
+          "print": "stickers/sticker-base-mug-40mm.pdf"
+        },
+        {
+          "kind": "etiqueta",
+          "name": "Contraetiqueta del cuadro",
+          "size": "6 × 6 cm",
+          "products": [
+            "Cuadro"
+          ],
+          "buy": null,
+          "production": "a-medida",
+          "material": "Vinilo blanco, CMYK digital, medio corte por CutContour (esquinas r 4 mm)",
+          "preview": "previas/contraetiqueta-cuadro.png",
+          "print": "stickers/contraetiqueta-cuadro-60x60.pdf"
+        }
+      ],
+      "sheet": "previas/kit-etiquetas-v1.jpg"
+    }
+  ]
+}
