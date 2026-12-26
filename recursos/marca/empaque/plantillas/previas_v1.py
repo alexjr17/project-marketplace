@@ -191,7 +191,7 @@ def sheet(outs, out_jpg):
     line = "background:#C9C9C2"
     y1 = 300; hb = int(2240 * 1100 / 1800)
     y2 = y1 + 50 + hb + 60
-    cw = 1110; ch = int(cw * 1000 / 1800)
+    cw = 1110; c3 = 733; ch = int(c3 * 1000 / 1600)
     y3 = y2 + 50 + ch + 60
     ch3 = int(cw * 1100 / 1800)
     Hh = y3 + 50 + ch3 + 130
@@ -211,9 +211,10 @@ def sheet(outs, out_jpg):
       <i style="flex:1;background:#1F1D1E"></i><i style="flex:1;background:#747474"></i><i style="flex:1;background:#ABD04C"></i></div>
     <div style="position:absolute;left:80px;top:272px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">AL ABRIR · PAPEL SEDA GENÉRICO CON EL SELLO Y LA TARJETA</div>
     <img src="{u('unboxing')}" style="position:absolute;left:80px;top:{y1 + 20}px;width:2240px;height:{hb}px;">
-    <div style="position:absolute;left:80px;top:{y2 + 22}px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">SE COMPRA GENÉRICO · LA MARCA LA PONE EL STICKER</div>
-    <img src="{u('bolsas')}" style="position:absolute;left:80px;top:{y2 + 60}px;width:{cw}px;height:{ch}px;object-fit:cover;">
-    <img src="{u('cajas')}" style="position:absolute;left:{80 + cw + 20}px;top:{y2 + 60}px;width:{cw}px;height:{ch}px;object-fit:cover;">
+    <div style="position:absolute;left:80px;top:{y2 + 22}px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">SE COMPRA GENÉRICO · LA MARCA LA PONE EL STICKER &nbsp;·&nbsp; LA GORRA LLEVA SU CARTÓN DE FORMA</div>
+    <img src="{u('bolsas')}" style="position:absolute;left:80px;top:{y2 + 60}px;width:{c3}px;height:{ch}px;object-fit:contain;background:#E9E8E3;">
+    <img src="{u('cajas')}" style="position:absolute;left:{80 + c3 + 20}px;top:{y2 + 60}px;width:{c3}px;height:{ch}px;object-fit:contain;background:#E9E8E3;">
+    <img src="{u('carton')}" style="position:absolute;left:{80 + 2 * (c3 + 20)}px;top:{y2 + 60}px;width:{c3}px;height:{ch}px;object-fit:contain;background:#E9E8E3;">
     <div style="position:absolute;left:80px;top:{y3 + 22}px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">LO ÚNICO QUE SE IMPRIME · 1 TARJETA Y 3 STICKERS · CMYK DIGITAL</div>
     <img src="{u('tarjeta')}" style="position:absolute;left:80px;top:{y3 + 60}px;width:{cw}px;height:{ch3}px;object-fit:cover;">
     <img src="{u('stickers')}" style="position:absolute;left:{80 + cw + 20}px;top:{y3 + 60}px;width:{cw}px;height:{ch3}px;object-fit:cover;">
@@ -233,6 +234,8 @@ def build_all():
                 unboxing=unboxing(PREV / "papel-seda-y-tarjeta.png"),
                 tarjeta=card_prev(PREV / "tarjeta.png"),
                 stickers=stickers_prev(PREV / "stickers.png"))
+    import gorra_forma
+    outs["carton"] = gorra_forma.prev(PREV / "carton-forma-gorra.png", False)
     hoja = sheet(outs, PREV / "kit-empaque-v1.jpg")
     shutil.copy(hoja, SCRATCH / "kit-empaque.jpg")
     for f in PREV.glob("*.*"):

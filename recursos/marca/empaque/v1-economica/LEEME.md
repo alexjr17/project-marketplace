@@ -18,7 +18,7 @@ Mantiene el sistema de la marca:
 |---|---|---|
 | Suéter básico, suéter oversize, camiseta, blusón, tote bag | **Bolsa de mensajería de 30 × 40 cm**, coextruida negra con el interior opaco, adhesivo y portaguía, calibre 2,5 o más | Sticker logo de 10 × 10 cm |
 | Hoodie, buso | **Bolsa de mensajería de 40 × 50 cm**, igual | Sticker logo de 10 × 10 cm |
-| Gorra | **Caja de corrugado kraft de 30 × 20 × 15 cm** + papel kraft arrugado **dentro de la copa** para que no se aplaste | Sello redondo cruzando la cinta |
+| Gorra | **Caja de corrugado kraft de 30 × 20 × 15 cm** + **cartón de forma** en la copa delantera + papel kraft arrugado dentro de la copa para que no se aplaste | Sello redondo cruzando la cinta |
 | Mug 11 oz | **Caja de corrugado kraft de 15 × 15 × 15 cm** + plástico de burbujas (2 vueltas) o papel de relleno alrededor | Sello redondo + «Frágil» |
 | Cuadro | **Caja plana de corrugado** 5 cm más grande que el cuadro por lado + **4 esquineros de cartón genéricos**. Ejemplo: 50 × 40 × 8 cm para un cuadro de 30 × 40 cm. **Medida pendiente** | Sello redondo + «Frágil» |
 | Todos | **Papel seda blanco sin imprimir**, pliego de 50 × 70 cm (medio pliego en pedidos pequeños) | Cerrado con el sello redondo |
@@ -27,6 +27,15 @@ Notas sobre lo genérico:
 - **Medidas de las bolsas:** en Colombia las bolsas de seguridad para mensajería se venden por paquetes de 50, 100 o 500, en 25 × 35, 30 × 40 y 40 × 50 cm. Elegí 30 × 40 y 40 × 50 porque la de 25 × 35 queda justa para una camiseta doblada con papel seda. Confirma la medida útil sin la solapa con el proveedor.
 - **Color de la bolsa:** la negra hace juego con el sticker Charcoal. Si el proveedor solo tiene gris o blanca, el sticker funciona igual.
 - **Cajas:** las tres son medidas de catálogo de cualquier distribuidor de cajas de cartón. Se cierran con cinta kraft, no con cinta transparente, para que se vean más cuidadas.
+
+## Cartón de forma de la gorra
+- Es la pieza que va por dentro de la copa delantera y mantiene la gorra armada en el envío.
+- **Si la gorra trae su cartón de forma del proveedor, se reutiliza.** Si no, se corta en **cartulina blanca de 300 g, sin impresión**, con el molde que genera la app: Marca → Empaque, pieza «Cartón de forma de la gorra».
+- Medidas del molde: 230 × 110 mm.
+  - El borde de abajo hace un arco con 18 mm de flecha.
+  - La cumbre es una media elipse.
+  - Lleva un doblez al centro y 2 ranuras de alivio de 1 × 8 mm.
+- Previa: `previas/carton-forma-gorra.png`.
 
 ## Qué se imprime (CMYK digital, sin tintas directas)
 

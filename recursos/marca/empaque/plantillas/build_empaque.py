@@ -45,6 +45,8 @@ def build_all(cuadro="30x40x4", previews=True):
         print(pdf)
     print(troqueles.inserto_mug(CAJAS / "04-mug" / "inserto-mug-plataforma.pdf")[0])
     print(troqueles.inserto_gorra(CAJAS / "03-gorra" / "inserto-gorra-base-y-puente.pdf")[0])
+    import gorra_forma
+    print(gorra_forma.pdf(CAJAS / "03-gorra" / "carton-forma-gorra-23x11cm.pdf"))
     print(troqueles.esquinero(CAJAS / "05-cuadro" / f"esquinero-cuadro-grosor-{cm(g)}cm.pdf".replace(",", "_"), grosor_mm=g)[0])
     # papel seda
     sd = OUT2 / "papel-seda"; sd.mkdir(exist_ok=True)

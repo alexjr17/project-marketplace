@@ -285,6 +285,8 @@ def build_all(res):
     outs["tarjetas"] = flat_cards(PREV / "tarjetas.png")
     outs["stickers"] = stickers_prev(PREV / "stickers.png")
     outs["seda"] = seda_prev(PREV / "papel-seda.png")
+    import gorra_forma
+    outs["carton"] = gorra_forma.prev(PREV / "carton-forma-gorra.png", True)
     hoja = kit_sheet(outs, PREV / "kit-empaque-v2.jpg")
     dst = SCRATCH / "kit-empaque-v2.jpg"
     shutil.copy(hoja, dst)
@@ -308,10 +310,11 @@ def kit_sheet(outs, out_jpg):
         x = 80 + (i % 3) * (cw + 20); y = y_g + 50 + (i // 3) * (chh + 20)
         cells += f'<img src="{u(k)}" style="position:absolute;left:{x}px;top:{y}px;width:{cw}px;height:{chh}px;object-fit:cover;">'
     y_c = y_g + 50 + 2 * (chh + 20) + 80
-    for i, k in enumerate(["seda", "tarjetas", "stickers"]):
-        x = 80 + i * (cw + 20)
-        cells += f'<img src="{u(k)}" style="position:absolute;left:{x}px;top:{y_c + 50}px;width:{cw}px;height:440px;object-fit:cover;">'
-    H = y_c + 50 + 440 + 110
+    c4 = (2240 - 60) // 4
+    for i, k in enumerate(["seda", "tarjetas", "stickers", "carton"]):
+        x = 80 + i * (c4 + 20)
+        cells += f'<img src="{u(k)}" style="position:absolute;left:{x}px;top:{y_c + 50}px;width:{c4}px;height:{int(c4 * 1000 / 1600)}px;object-fit:contain;background:#E9E8E3;">'
+    H = y_c + 50 + int(c4 * 1000 / 1600) + 110
     line = "background:#C9C9C2"
     body = f"""
     <div style="position:absolute;left:0;right:0;top:250px;height:2px;{line}"></div>
@@ -329,7 +332,7 @@ def kit_sheet(outs, out_jpg):
     <div style="position:absolute;left:80px;top:272px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">UNA SOLA CAJA · EL MISMO MOLDE Y EL MISMO DISEÑO EN SEIS TAMAÑOS</div>
     <img src="{u('familia')}" style="position:absolute;left:80px;top:{y_f + 20}px;width:2240px;height:{FAM_H}px;">
     <div style="position:absolute;left:80px;top:{y_g + 22}px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">AL ABRIR · LO QUE CAMBIA ES EL TAMAÑO Y EL INSERTO</div>
-    <div style="position:absolute;left:80px;top:{y_c + 22}px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">COMUNES A TODOS · PAPEL SEDA · TARJETAS · STICKERS</div>
+    <div style="position:absolute;left:80px;top:{y_c + 22}px;font-family:I;font-size:20px;letter-spacing:.3em;color:#747474">COMUNES A TODOS · PAPEL SEDA · TARJETAS · STICKERS &nbsp;·&nbsp; Y PARA LA GORRA · CARTÓN DE FORMA</div>
     {cells}
     <div style="position:absolute;left:80px;top:{H - 70}px;font-family:IR;font-size:20px;color:#747474">TOCLEX · toclex.com · toclex.com/redes · #madewithintention</div>
     """

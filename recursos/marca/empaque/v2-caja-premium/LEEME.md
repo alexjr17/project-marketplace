@@ -15,7 +15,7 @@ Todos los productos van en **la misma caja**: un mailer autoarmable tipo FEFCO 0
 |---|---|---|---|
 | `cajas/01-prendas` | 30 × 23 × 6 cm | Suéter básico, camiseta, blusón, suéter oversize (1 o 2 doblados) | — |
 | `cajas/02-abrigo` | 35 × 27 × 10 cm | Hoodie, buso | — |
-| `cajas/03-gorra` | 28 × 21 × 14 cm | Gorra | `inserto-gorra-base-y-puente.pdf` |
+| `cajas/03-gorra` | 28 × 21 × 14 cm | Gorra | `inserto-gorra-base-y-puente.pdf` + `carton-forma-gorra-23x11cm.pdf` |
 | `cajas/04-mug` | 13,5 × 10 × 12 cm | Mug de 11 oz | `inserto-mug-plataforma.pdf` + sticker Frágil |
 | `cajas/05-cuadro` | 42 × 32 × 5,2 cm (**ejemplo** para un cuadro de 30 × 40 × 4 cm) | Cuadro vertical u horizontal: es la misma caja y el cuadro va girado | `esquinero-…pdf` (4 por caja) + sticker Frágil |
 | `cajas/06-tote` | 32 × 26 × 3 cm | Tote bag doblada | — (es la misma caja con poca altura) |
@@ -70,6 +70,12 @@ Las líneas del troquel van en sobreimpresión. El sangrado es de 3 mm alrededor
 ## 2. Insertos (sin impresión, del mismo microcorrugado)
 - `inserto-mug-plataforma.pdf`: una plataforma con un agujero de Ø 86 mm y una ranura para el asa. Tiene 4 patas de 45 mm que se doblan hacia abajo. El mug queda de pie y sujeto, sin tocar las paredes. **Confirma el diámetro con el mug real antes de pedir el troquel.**
 - `inserto-gorra-base-y-puente.pdf`: una base con 2 ranuras y un puente de 34 × 300 mm. El puente se curva en arco y entra en las ranuras. Queda dentro de la copa y la sostiene para que no se aplaste. La visera va hacia el frente.
+- `carton-forma-gorra-23x11cm.pdf`: el **cartón de forma de la gorra**, que va por dentro de la copa delantera.
+  - Material: cartulina de 300–350 g, impresa en CMYK por la cara visible. Lleva fondo Charcoal, el logo en la mitad izquierda, y «HAZLO TUYO» con la regla lima y «MADE WITH INTENTION» en la mitad derecha. No hay nada sobre el doblez.
+  - Medidas: 230 × 110 mm, con 3 mm de sangrado. El borde de abajo hace un arco con 18 mm de flecha y la cumbre es una media elipse de 115 × 80.
+  - Corte: lleva un doblez al centro y 2 ranuras de alivio de 1 × 8 mm.
+  - Capas: «Arte» y «Troquel y doblez», en las tintas Troquel-Corte y Troquel-Doblez, que no se imprimen.
+  - Es el mismo contorno que genera la app con el dieline `carton-gorra`. Previa: `previas/carton-forma-gorra.png`.
 - `esquinero-cuadro-grosor-4cm.pdf`: un esquinero tipo bolsillo. Se piden 4 por caja.
 
 ## 3. Papel seda (común a todos)

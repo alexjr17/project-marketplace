@@ -107,6 +107,28 @@
           "print": "stickers/sticker-fragil-70x30.pdf",
           "buy": null,
           "preview": "previas/stickers.png"
+        },
+        {
+          "kind": "inserto",
+          "name": "Cartón de forma de la gorra",
+          "size": "23 × 11 cm (molde de la app)",
+          "products": [
+            "Gorra"
+          ],
+          "production": "a-medida",
+          "material": "Cartulina blanca 300 g, sin impresión",
+          "buy": "Si la gorra trae su cartón de forma, se reutiliza; si no, se corta con este molde.",
+          "dieline": {
+            "style": "carton-gorra",
+            "length": 230,
+            "width": 110,
+            "height": 110,
+            "extra": {
+              "curve": 18
+            }
+          },
+          "print": null,
+          "preview": "previas/carton-forma-gorra.png"
         }
       ],
       "sheet": "previas/kit-empaque-v1.jpg"
@@ -210,6 +232,28 @@
           "print": "cajas/03-gorra/inserto-gorra-base-y-puente.pdf",
           "buy": null,
           "preview": "previas/caja-03-gorra.png"
+        },
+        {
+          "kind": "inserto",
+          "name": "Cartón de forma de la gorra",
+          "size": "23 × 11 cm",
+          "products": [
+            "Gorra"
+          ],
+          "production": "a-medida",
+          "material": "Cartulina 300–350 g, CMYK por la cara visible, troquel y doblez en capa aparte",
+          "dieline": {
+            "style": "carton-gorra",
+            "length": 230,
+            "width": 110,
+            "height": 110,
+            "extra": {
+              "curve": 18
+            }
+          },
+          "print": "cajas/03-gorra/carton-forma-gorra-23x11cm.pdf",
+          "buy": null,
+          "preview": "previas/carton-forma-gorra.png"
         },
         {
           "kind": "empaque",

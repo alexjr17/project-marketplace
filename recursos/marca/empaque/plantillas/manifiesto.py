@@ -3,6 +3,7 @@ Verifica que cada ruta exista."""
 import json
 from comun import *
 
+GORRA_DIE = {"style": "carton-gorra", "length": 230, "width": 110, "height": 110, "extra": {"curve": 18}}
 PRENDAS = ["Suéter básico", "Suéter oversize", "Camiseta", "Blusón"]
 
 
@@ -30,6 +31,10 @@ def v1():
         p("sticker", "Logo para la bolsa", "10 × 10 cm", "previas/stickers.png", print_="stickers/sticker-logo-100x100.pdf"),
         p("sticker", "Frágil", "7 × 3 cm", "previas/stickers.png", print_="stickers/sticker-fragil-70x30.pdf"),
     ]
+    pieces.append(dict(kind="inserto", name="Cartón de forma de la gorra", size="23 × 11 cm (molde de la app)", products=["Gorra"],
+                       production="a-medida", material="Cartulina blanca 300 g, sin impresión",
+                       buy="Si la gorra trae su cartón de forma, se reutiliza; si no, se corta con este molde.",
+                       dieline=GORRA_DIE, print=None, preview="previas/carton-forma-gorra.png"))
     return dict(id="v1", number=1, name="Económica", inUse=True, folder="v1-economica",
                 summary="Bolsa y cajas genéricas de proveedor con la marca en stickers, papel seda blanco, 1 tarjeta y 3 stickers en CMYK digital.",
                 pieces=pieces, sheet="previas/kit-empaque-v1.jpg")
@@ -50,6 +55,9 @@ def v2():
         f = sorted((OUT2 / "cajas").glob(f"*/{ins}.pdf"))[0]
         pieces.append(dict(kind="empaque", name=ins.replace("-", " ").capitalize(), size="para su caja", products=prod[tipo],
                            print=f.relative_to(OUT2).as_posix(), buy=None, preview=f"previas/caja-{num[tipo]}-{tipo}.png"))
+    pieces.append(dict(kind="inserto", name="Cartón de forma de la gorra", size="23 × 11 cm", products=["Gorra"], production="a-medida",
+                       material="Cartulina 300–350 g, CMYK por la cara visible, troquel y doblez en capa aparte", dieline=GORRA_DIE,
+                       print="cajas/03-gorra/carton-forma-gorra-23x11cm.pdf", buy=None, preview="previas/carton-forma-gorra.png"))
     f = sorted((OUT2 / "cajas").glob("*/esquinero-*.pdf"))[0]
     pieces.append(dict(kind="empaque", name="Esquinero del cuadro (4 por caja)", size="según el grosor del cuadro", products=["Cuadro"],
                        print=f.relative_to(OUT2).as_posix(), buy=None, preview="previas/caja-05-cuadro.png"))
