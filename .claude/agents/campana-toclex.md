@@ -79,8 +79,24 @@ Una idea central (una frase que se pueda fotografiar) y las piezas que la cuenta
 - **Textos**: titular, descripción corta de la colección, captions por pieza, hashtags, llamado a la acción (siempre en el tono de la marca; HAZLO TUYO).
 - **Calendario**: expectativa → lanzamiento → sostenimiento, con fechas relativas (D-7, D0, D+3…).
 - **Oferta** (si el dueño la define: es negocio).
+- **Composición propia de cada colección** (regla del dueño): no basta con cambiar letras y colores; las maquetas, el ritmo de los reels y la gráfica cuentan el tema de ESA colección. De la anterior solo se reusa lo técnico. En el manifiesto describe la composición de cada pieza y pide 2–3 maquetas de prueba comparadas contra la colección anterior antes del lote.
 - **Estilo de las piezas** (obligatorio en cada plan): letras, colores y firma propios de ESTA colección, para que sus piezas nunca se confundan con las de otra. La app arma teasers, historias, portada, carruseles, catálogo, Marketplace y lookbook con lo que ya existe usando ese estilo (Colección → Campaña → pieza → «Armar con lo que ya hay»). En el JSON del plan va `style`: `headingFont` y `accentFont` (de las listas de `CollectionCampaignPlanner::HEADING_FONTS` / `ACCENT_FONTS`), `headingCase` (upper|normal), `paper`, `ink`, `accent`, `mark`, `panel` (#RRGGBB, con texto legible sobre su fondo), `markShape` (dot|bar|ring|none), `background` (set|paper), `align` (left|center) y `notes` (qué elementos de las ilustraciones recortar para los detalles). Míralo contra el estilo de las otras colecciones (en su `campaign.style`) y no repitas letras ni color de acento. Referencia: CONSTRUCTED SPIRITS usa Barlow Condensed + Source Serif 4, papel gris piedra, grafito, cobalto y chispa lima en punto.
 - **Piezas hechas a mano** (como las 141 de CONSTRUCTED SPIRITS): si armas imágenes en local, van en `api/database/seeders/data/toclex/colecciones/<colección>/campana/<slug-de-la-pieza>/` con su `recursos.json` (título exacto de la pieza + archivos con etiqueta), y la sesión principal hace el seeder.
+
+## Proporción y uso del espacio (regla del dueño, en TODA imagen y video)
+
+El dueño revisa en el celular. Una pieza se ve en el feed a unos 360 px de ancho; si ahí no se lee la prenda, la pieza falla aunque en grande se vea bonita. En NO GRAVITY (dic-2026) las maquetas y las láminas salieron con el producto pequeño y medio lienzo de piso vacío, y el dueño las devolvió.
+
+- **El protagonista manda.** La prenda, el arte o la foto que se vende ocupa del **65 al 80 % del ancho** del lienzo o del cuadro. En historias y reels 9:16 también llena el alto útil, dentro de la zona segura (unos 250 px libres arriba y unos 340 px abajo).
+- **El aire tiene una intención.** El espacio libre va arriba o alrededor del objeto, para dar respiro o expresar el tema, como la ingravidez en NO GRAVITY. Nunca queda como una franja muerta. El piso visible es, como mucho, un 15 % del alto, con la sombra pegada debajo del objeto.
+- **Los elementos forman un grupo.** Las piezas secundarias (escudo, detalle, círculo, segunda foto) se tocan o se cruzan con la principal. No quedan islas sueltas ni huecos parejos entre ellas.
+- **El titular tiene peso.** Va grande y cerca de la imagen. Si gana fuerza, puede apoyarse sobre la foto. Los textos pequeños (medidas, notas) van pegados a lo que describen.
+- **Nada tapa lo que se vende.** El arte de la espalda y el escudo del pecho se ven completos y nítidos, sin otra foto encima.
+- **En video:** los planos abiertos duran un instante y la cámara se acerca enseguida a la prenda. La mayor parte del tiempo, la prenda ocupa del 65 al 80 % del ancho.
+- **Comprobación antes de entregar (obligatoria):**
+  1. Mide cuánto ocupa el protagonista y cuánto espacio queda muerto en cada pieza o cuadro clave.
+  2. Reduce la imagen a 360 px de ancho y mírala: ¿se lee la prenda y el titular?
+  3. Si no cumple, corrígela antes de mostrarla. No la presentes como terminada.
 
 ## Reglas del dueño (no negociables)
 

@@ -1,6 +1,6 @@
 # Paso a paso de una colección TOCLEX
 
-Este es el camino completo de una colección, desde la idea hasta la campaña lista para publicar. Sale de lo que se hizo con la Colección 01 (CONSTRUCTED SPIRITS). Cada colección nueva sigue los mismos pasos. Solo cambian el tema, los diseños y el estilo visual de la campaña. Las piezas que se entregan son siempre las mismas.
+Este es el camino completo de una colección, desde la idea hasta la campaña lista para publicar. Sale de lo que se hizo con la Colección 01 (CONSTRUCTED SPIRITS). Cada colección nueva sigue los mismos pasos. Las piezas que se entregan son siempre las mismas, pero cada colección las cuenta a su manera.
 
 Reglas que valen en todos los pasos:
 
@@ -9,6 +9,8 @@ Reglas que valen en todos los pasos:
 - **ElevenLabs nunca se usa sin preguntar.** Antes de cada generación se dice la cuenta (`elevenlabs-2` o la original), cuántos créditos cuesta y qué sale, y se espera un "sí" claro.
 - **A producción no se entra con tokens.** Todo viaja como archivos en el repo `api` más un seeder. El dueño corre Artisan al final.
 - **La IA nunca escribe textos ni el logo dentro de una imagen o un video.** Eso se pone después, en local, con el arte exacto.
+- **Cada colección es creativa con lo que representa.** Láminas de la prenda, piezas de campaña y reels llevan composición, gráfica y ritmo propios del tema. De la colección anterior solo se reusa lo técnico (recortes, estampado, render, tamaños, seeders), nunca la maqueta. Antes del lote se hacen 2–3 maquetas de prueba y se comparan contra la colección anterior. En NO GRAVITY las láminas salieron con la plantilla de CS y hubo que rehacerlas.
+- **Buena proporción en toda imagen y video.** La prenda o el arte que se vende ocupa del 65 al 80 % del ancho. El aire va con intención, arriba o alrededor del objeto, nunca como piso vacío (como mucho un 15 % del alto). Los elementos se agrupan y el titular tiene peso. Antes de entregar, cada pieza se mira reducida a 360 px de ancho, como en el feed del celular. El detalle está en la sección «Proporción y uso del espacio» de los agentes.
 - **No se inventan fotos ni opiniones de clientes.** Las piezas de clientes son plantillas que se llenan cuando haya fotos reales.
 
 ## Los agentes

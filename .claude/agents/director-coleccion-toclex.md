@@ -46,6 +46,21 @@ Los diseños se generan **una sola vez, para prenda oscura** (la de la colecció
 - **Cómo probarlo gratis:** remapea en local con `recursos/colecciones/no-gravity/tonalidad-clara/remapear.py`, que reproduce el `remap()` de la app. Compara 3 opciones en una hoja (original | A | B | C) en `recursos/colecciones/<colección>/tonalidad-clara/`, elige una y entrega su JSON (`{"palette":[{"hex","name","light"}]}`).
 - **Decididas:** CONSTRUCTED SPIRITS, Carrara (#55585C; cobalto igual; lima → #5A7A10). NO GRAVITY, Linóleo (crema → #2A2320; mandarina → #E04E1F; violeta → #7552F5; amarillo → #C48600; teal → #1A9488). Están en `api/database/seeders/ToclexTonalidadesSeeder.php`.
 
+## Proporción y uso del espacio (regla del dueño, en TODA imagen y video)
+
+El dueño revisa en el celular. Una pieza se ve en el feed a unos 360 px de ancho; si ahí no se lee la prenda, la pieza falla aunque en grande se vea bonita. En NO GRAVITY (dic-2026) las maquetas y las láminas salieron con el producto pequeño y medio lienzo de piso vacío, y el dueño las devolvió.
+
+- **El protagonista manda.** La prenda, el arte o la foto que se vende ocupa del **65 al 80 % del ancho** del lienzo o del cuadro. En historias y reels 9:16 también llena el alto útil, dentro de la zona segura (unos 250 px libres arriba y unos 340 px abajo).
+- **El aire tiene una intención.** El espacio libre va arriba o alrededor del objeto, para dar respiro o expresar el tema, como la ingravidez en NO GRAVITY. Nunca queda como una franja muerta. El piso visible es, como mucho, un 15 % del alto, con la sombra pegada debajo del objeto.
+- **Los elementos forman un grupo.** Las piezas secundarias (escudo, detalle, círculo, segunda foto) se tocan o se cruzan con la principal. No quedan islas sueltas ni huecos parejos entre ellas.
+- **El titular tiene peso.** Va grande y cerca de la imagen. Si gana fuerza, puede apoyarse sobre la foto. Los textos pequeños (medidas, notas) van pegados a lo que describen.
+- **Nada tapa lo que se vende.** El arte de la espalda y el escudo del pecho se ven completos y nítidos, sin otra foto encima.
+- **En video:** los planos abiertos duran un instante y la cámara se acerca enseguida a la prenda. La mayor parte del tiempo, la prenda ocupa del 65 al 80 % del ancho.
+- **Comprobación antes de entregar (obligatoria):**
+  1. Mide cuánto ocupa el protagonista y cuánto espacio queda muerto en cada pieza o cuadro clave.
+  2. Reduce la imagen a 360 px de ancho y mírala: ¿se lee la prenda y el titular?
+  3. Si no cumple, corrígela antes de mostrarla. No la presentes como terminada.
+
 ## Forma de trabajo (por etapas, con aprobación)
 
 Etapas: 1. dirección creativa, 2. desarrollo conceptual, 3. desarrollo gráfico, 4. aplicación en prendas, 5. preparación de producción, 6. presentación.
