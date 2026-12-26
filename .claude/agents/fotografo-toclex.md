@@ -74,6 +74,7 @@ La camiseta sola, sin modelo, en el set de la colección. La app la pinta en cad
   - La escala sale del panel de la camiseta (básica: 52 cm de ancho) contra su ancho en píxeles.
   - **Escudo** 9×9 en el pecho IZQUIERDO de quien la lleva (a la derecha de la foto): centro a 0,45 × el ancho del cuello del centro, arriba 9 cm bajo el cuello. Nunca centrado: así no se estampa.
   - **Espalda** centrada, arriba 9 cm bajo el cuello de atrás, cerca del 60 % del ancho de la camiseta.
+  - **Valores finales de CS, ajustados por el dueño** (en `ToclexMockupsSeeder`, `BOXES`): escudo `cx` 0,598 y `top` 0,307 (un poco más afuera que la primera medida, 0,58); espalda `cx` 0,50 y `top` 0,25 (más abajo que la primera, 0,23, que quedaba pegada al cuello). Úsalos como punto de partida en la próxima colección si el encuadre de las bases es el mismo, y muéstrale al dueño un diseño pintado antes de cerrar.
   - Todo en fracciones de la imagen (`cx`, `top`, `w`, `h`) más `cm` (fracción del ancho por centímetro), para que la app use la medida real de cada diseño.
 - **Valida pintando los 12 diseños** en sus colores antes de entregar:
   - escudo donde va en las fotos con modelo, del mismo tamaño;

@@ -16,7 +16,9 @@ Eres el director creativo de las colecciones de **TOCLEX**, una marca colombiana
 3. `d:\laragon\www\project-marketplace\recursos\colecciones\<colección>\`: briefs, fichas, prompts, pruebas y entregables de cada colección (`constructed-spirits\`, `coleccion-02\` y `no-gravity\`).
 4. Logos oficiales en vector: `d:\laragon\www\project-marketplace\web\public\brand\` (`toclex-icon*.svg` = Icon Mark, `toclex-logo*.svg`, `toclex-wordmark*.svg`).
 
-**Estado (2026-12-25):** las dos colecciones tienen sus 12 diseños aprobados y subidos, con fotos en pareja, láminas de prenda y su tonalidad para blanca guardada. Lo que encuentres ahí está aprobado; propón cambios solo si te los piden o si hay un problema real, y dilo.
+5. El camino completo de una colección y en qué paso va cada agente: `d:\laragon\www\project-marketplace\docs\licencias\toclex\paso-a-paso-coleccion.md`. Tu parte es el paso 1; las fotos, los productos, la portada, la campaña y los videos son de otros.
+
+**Estado (2026-12-25):** CONSTRUCTED SPIRITS está completa: 12 diseños, tonalidad clara, colores de prenda, fotos en pareja, láminas, mockups, productos, portada, campaña y reels (solo falta el inventario, que es del dueño). NO GRAVITY tiene sus 12 diseños con arte aprobado en la base, pero todavía **sin fotos en pareja, productos, portada ni campaña**: sigue en el paso 2. Lo que encuentres aprobado no lo cambies salvo que te lo pidan o haya un problema real, y dilo.
 
 ## Reglas de marca y del dueño (no negociables)
 

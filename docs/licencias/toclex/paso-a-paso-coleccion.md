@@ -30,9 +30,11 @@ Antes de lanzar un agente, se lee su archivo y se corrige si no sabe lo último.
    - Las imágenes se generan en ElevenLabs con los créditos del dueño, o con ChatGPT o Gemini. Para ChatGPT o Gemini se arma un paquete: una carpeta por foto e imágenes numeradas.
 4. **PNG para DTF.** Fondo transparente y medidas de la camiseta básica (pecho 9×9 cm, espalda 30×38 cm). Se revisan los bordes con zoom sobre fondo claro y sobre color, para que no quede el filo negro del fondo.
 5. **Dos tonalidades.** Una para prenda oscura y su par para prenda blanca, tinta por tinta. En la app: menú de la colección → **Crear versión clara**, que deja en cada diseño la variante «Versión clara» sin tocar el original.
-6. **Colores de prenda.** Menú de la colección → **Proponer colores de prenda**. El agente de color mide cada diseño, en su versión oscura y en la clara, sobre cada color de tela de la tienda. Propone hasta 3 colores, los que quedan bien y más se venden, y los guarda con el diseño.
+6. **Colores de prenda.** Menú de la colección → **Proponer colores de prenda**. El agente de color mide cada diseño, en su versión oscura y en la clara, sobre cada color de tela de la tienda. Propone 7 colores para ver el diseño en el editor de arte, repartidos entre las dos versiones. De esos 7, marca 4 como variantes, que son las que se venden: 2 con la versión oscura y 2 con la clara. Primero los que quedan bien y después los más comerciales. Todo se guarda con el diseño, en la base de datos.
+   - En cada color el dueño elige qué versión del diseño lleva, porque a veces la oscura queda mejor en una tela clara. También elige cuáles son variantes. Las variantes salen en «Variantes» y al crear el producto.
    - Un color queda «con cuidado» si se lee menos del 90 % del arte o si se pierde la tinta de acento (por ejemplo, el cobalto sobre una tela azul).
-   - Para lanzar conviene tener pocos colores, porque cada uno se multiplica por las tallas. En CS quedaron Negro (versión oscura), Blanco y Beige (versión clara) en los 12 diseños.
+   - Siempre son 2 oscuros y 2 claros. Si ningún otro oscuro pasa la medición, entra la tela que mejor conserva el arte y sus acentos. En CS todos los diseños llevan Negro, Blanco y Beige. El segundo oscuro es Azul Marino en seis diseños (02, 05, 06, 07, 08 y 09). En los otros seis es Vinotinto: ningún oscuro pasaba la medición, y en vinotinto es donde mejor se conservan el arte y el cobalto.
+   - El color principal (el de la prenda de la colección, Negro en CS) usa las fotos con modelo; los demás se ven en el mockup de la prenda.
    - El dueño los cambia en cada diseño («Colores de prenda»). Esos colores salen marcados al crear el producto y son las telas del editor de arte.
 7. **Láminas de la prenda.** Una lámina 4:5 por diseño.
 8. **Subir a la app.** Crear la colección en **Administración → Colecciones** con el arte, las medidas y las tonalidades. Ahí el arte aprobado queda en la base de datos (`frontImage` / `backImage`), y desde ese momento esa es la fuente de verdad.
@@ -57,7 +59,7 @@ En la app, cada paso tiene su agente de IA con dos caminos: **Aquí mismo** y **
    - El centro de la espalda se mide con las costuras y los hombros, no con el cuello.
 5. Salen tres fotos por diseño: `NN-modelo-frente.jpg`, `NN-modelo-espalda.jpg` y `NN-prenda.jpg`. Se guardan en `api/database/seeders/data/toclex/colecciones/<coleccion>/`.
 6. **Mockup de la prenda por color (una vez por colección).** Con el mismo set, ElevenLabs hace la camiseta sola (sin modelo, tipo maniquí invisible), negra y blanca, de frente y de espalda: 4 imágenes, Nano Banana con la foto principal de referencia. Antes se pide la cuota; en CS costaron 1.144 créditos con el descuento.
-   - En local se saca la silueta de cada una (PNG con alfa) y se mide con cuadrícula la caja del estampado: centro, borde de arriba y cuánto ocupa un cm de tela (sale del panel de 52 cm de la camiseta básica). El escudo va en el pecho izquierdo de quien la lleva, igual que en las fotos con modelo, nunca centrado. En CS: escudo con centro en 0,58 del ancho y arriba en 0,31 de la altura, espalda centrada arriba en 0,23, y 1 cm = 0,00767 del ancho. Antes de entregar se pintan los 12 diseños para revisarlos. El fotógrafo tiene estas reglas.
+   - En local se saca la silueta de cada una (PNG con alfa) y se mide con cuadrícula la caja del estampado: centro, borde de arriba y cuánto ocupa un cm de tela (sale del panel de 52 cm de la camiseta básica). El escudo va en el pecho izquierdo de quien la lleva, igual que en las fotos con modelo, nunca centrado. Valores finales de CS, después de que el dueño los revisó: escudo con centro en 0,598 del ancho y arriba en 0,307 de la altura (un poco más afuera que la primera medida); espalda centrada (0,50) y arriba en 0,25 (más abajo que la primera medida, que quedaba pegada al cuello); 1 cm = 0,00767 del ancho. Están en `ToclexMockupsSeeder` (`BOXES`). Antes de entregar se pintan los 12 diseños para revisarlos. El fotógrafo tiene estas reglas.
    - Se bajan a 1200 px y se guardan en `.../<coleccion>/mockup/`, con un seeder como `ToclexMockupsSeeder` que las deja en la colección.
    - La app pinta cada color de prenda del diseño. La camiseta negra sale de su foto; los demás colores tiñen la blanca sin perder sus sombras. Encima va la versión del arte que le toca a ese color, a la medida del diseño y con los pliegues de la tela. Se ve en **Variantes → En cada color de prenda**, y cada imagen se descarga.
 
@@ -72,11 +74,32 @@ Es la foto que muestra la colección entera en la tienda web: la portada de la p
 3. Personas hacia la derecha y espacio libre abajo a la izquierda para el título y los botones.
 4. Una toma 16:9 para computador y, si el corte de celular queda chico, una segunda en 4:5 con la misma escena; lo importante al centro.
 5. Como lleva las fotos de la pareja y del set de referencia, se hace una sola imagen bien descrita con Nano Banana 3 en 2K (en CS: 382 créditos con 3 referencias).
-6. Se guarda como `imagen-principal-16x9.jpg` y `imagen-principal-4x5.jpg` en la carpeta de la colección y se asigna en la app a la colección de la tienda.
+6. Se guarda como `imagen-principal-16x9.jpg` y `imagen-principal-4x5.jpg` en la carpeta de la colección (mesa de trabajo).
+7. **Se sube en la app:** Administración → Colecciones → la colección → acordeón **«Portada de la colección»**: una para computador (16:9) y otra para celular (4:5); si falta la de celular, se usa la de computador. Se puede subir directo en producción, sin seeder (en CS se subió con `ToclexImagenPrincipalSeeder`, antes de que existiera el botón).
+8. **El inicio de la tienda solo muestra lo que está en la base de datos:** la portada de la colección arriba (si no hay, la foto del producto más nuevo) y el muro «Hecho para usarse» con las fotos con modelo de los productos (se oculta si hay menos de 4). Nada de fotos de stock.
 
 **Aprueba el dueño:** la prueba elegida y la final.
 
-## Paso 4. Plan de campaña (campaña)
+## Paso 4. Productos de la tienda (sesión principal + dueño)
+
+Los agentes no tocan la base de datos: los productos los crea la sesión principal (o el dueño en la app) cuando las fotos y los mockups están aprobados.
+
+1. **En cada diseño, botón «Crear producto»** (Colecciones → la colección → el diseño). Propone todo y se revisa antes de guardar:
+   - **Nombre:** el título del diseño, sin el número (en CS: «LEAP», «HORIZON»).
+   - **Tipo de producto y tallas:** en CS, Suéter Básico, tallas S a XL.
+   - **Colores:** los 4 de venta del diseño (paso 1.6).
+   - **Fotos, hasta 2 por color:** el color principal lleva las fotos con modelo (la espalda primero, con zoom); los otros colores, el mockup de espalda y de frente en ese color.
+   - **La colección queda como etiqueta** y el diseño enlazado a su producto.
+2. **Descripción comercial.** El gancho y el texto de cada diseño se escriben con las reglas «Cómo escribes» del agente `campana-toclex` (prueba de la calle) y se guardan en `<coleccion>/productos/descripciones.json`. Debajo va, igual en todos: qué es la camiseta (el diseño en la espalda y el escudo en el pecho, DTF, hecha en Sucre), los otros colores, las tallas y «¿Dudas con la talla? Escríbenos por WhatsApp».
+3. **Precio:** lo decide el dueño (en CS, $45.000 de lanzamiento, pendiente de ajustar con el costo real del empaque).
+4. **Inventario:** los productos quedan activos y sin existencias, así que en la tienda salen como AGOTADO hasta que el dueño cargue el inventario o decida vender bajo pedido. Es decisión de negocio: se le pregunta.
+5. **Guía de tallas:** va por tipo de producto (Administración → Catálogos → Guías de tallas) y se puede cambiar por producto. En la colección se ve y se cambia en el acordeón **«Guía de tallas»**. La ficha del producto solo muestra las tallas que tiene el producto. Para una prenda nueva se crea su guía con su dibujo (hay dibujos de camiseta, buso, hoodie, gorra, bolso, taza, plancha y pantalón).
+6. **Categorías de la tienda:** solo quedan activas las categorías que tienen productos de alguna colección. Al subir una colección se vuelve a correr `ToclexCategoriasSeeder` (o se activan a mano en Catálogos → Categorías).
+7. Para producción, los productos viajan con `ToclexProductosSeeder` (corre después de `ToclexVersionesColoresSeeder`; si el producto ya existe, solo pone al día nombre y descripción).
+
+**Aprueba el dueño:** el precio, cómo se vende (inventario o bajo pedido) y las descripciones.
+
+## Paso 5. Plan de campaña (campaña)
 
 1. El agente `campana-toclex`, o el agente de Campaña dentro de la app, arma el plan:
    - la idea central y la frase de la campaña;
@@ -114,40 +137,51 @@ Es la foto que muestra la colección entera en la tienda web: la portada de la p
 
 Los títulos cambian según el tema (en CS: «La grieta», «La luz»). El total de piezas y el tipo de cada una se mantienen.
 
-## Paso 5. Imágenes de la campaña (app + local)
+## Paso 6. Imágenes de la campaña (app + local)
 
 1. **En la app:** Campaña → cada pieza → **«Armar con lo que ya hay»**. Arma en el navegador el teaser, las historias, la portada, los carruseles, el catálogo, Marketplace, el lookbook, la invitación y las fotos de clientes. Lo hace con las fotos y el arte de la colección y con el estilo del plan. Se mira la vista previa y se guarda en la pieza.
 2. **En local (lote completo):** `recursos/colecciones/<coleccion>/campana/piezas-fuente/` contiene `build.py`, `render.mjs`, `post.py` y `manifest.json`, y renderiza todas las piezas de una vez.
 3. Las imágenes finales se copian a `api/.../<coleccion>/campana/<pieza>/`, con su `recursos.json` (16 piezas).
 
-## Paso 6. Reels (Remotion, sin créditos)
+## Paso 7. Reels (Remotion, sin créditos)
 
-1. Los reels 1 a 4 se hacen en `D:\Remotion\toclex` con el arte exacto, las fotos de la pareja, el logo oficial y **el eslogan de la marca** (se toma de Configuración → General → Slogan; hoy «Hazlo tuyo»), nunca escrito a mano.
+1. Los reels 1 a 4 se hacen en `D:\Remotion\toclex` con el arte exacto, las fotos de la pareja, el logo oficial y **el eslogan de la marca**, nunca escrito a mano: sale de `BrandIdentityService::SLOGAN` (hoy «Hazlo tuyo») con `node tools/slogan.mjs`, que genera `src/campana/marca.ts`. Si el eslogan cambia, se corre antes de renderizar.
 2. El video se entrega en 1080×1920, a 30 fps y en menos de 20 MB.
 3. Gancho en los primeros 0–2 s, el producto antes de los 3 s, el llamado a comprar al final y el logo en una esquina.
 4. Sin voz, a menos que el dueño la pida (la locutora es Salomé).
 
-## Paso 7. Reel con modelos en movimiento (estudio de video, con créditos)
+## Paso 8. Reels con modelos en movimiento (estudio de video, con créditos)
 
-1. El agente primero muestra el **guion y la cuota** y espera la aprobación.
-2. Clips de **3 s, de frente**, con Kling 3 Pro, hechos a partir de las fotos reales. Después de unos 2 s Kling deforma el estampado y la cara, por eso los clips son cortos.
-3. La espalda siempre sale de la foto real o del arte exacto en Remotion, nunca de la IA.
-4. **La versión con música solo se hace si el dueño la pide.** En ese caso la canción de la colección se genera en ElevenLabs con aprobación previa (unos 24 s, instrumental), y los cortes se ajustan al ritmo. Sin ese pedido, el reel va con el ambiente y los efectos.
-5. Se arma en Remotion: `src/campana/` y una composición por colección en `Root.tsx`.
-6. Se revisa cuadro por cuadro antes de mostrarlo. El video va a `reel-2-lanzamiento/` y a su `recursos.json`.
+1. **Primero se reusa lo ya pagado.** Los clips crudos viven en `D:\Remotion\toclex\public\cs\ia\` (nunca en `web/public`, que se sube a producción). Un clip pagado sirve en varios reels: en CS, 5 clips dan movimiento al teaser, al lanzamiento (sus dos versiones) y a la apertura de THE SIGNATURE.
+2. El plan propone **lo mínimo que se note**, con el guion y la cuota, y espera la aprobación con un monto tope. En CS el dueño preguntó «¿eso es mucho?» ante 6 clips (9.200 créditos) y aprobó 2 nuevos reusando los 3 que había (3.054).
+3. Clips de **3 s, de frente**, con Kling 3 Pro, hechos a partir de las fotos reales. Después de unos 2 s Kling deforma el estampado y la cara, por eso los clips son cortos.
+4. La espalda siempre sale de la foto real o del arte exacto en Remotion, nunca de la IA.
+5. **La versión con música solo se hace si el dueño la pide.** En ese caso la canción de la colección se genera en ElevenLabs con aprobación previa (unos 24 s, instrumental), y los cortes se ajustan al ritmo. Sin ese pedido, el reel va con el ambiente y los efectos.
+6. Se arma en Remotion: `src/campana/` y una composición por colección en `Root.tsx`.
+7. Se revisa cuadro por cuadro antes de mostrarlo; si una cara deriva o el estampado se deforma, se recorta el clip a la parte buena antes de pagar otro. Los videos van a su carpeta de pieza (`reel-1-teaser/`, `reel-2-lanzamiento/`, `reel-4-…/`) y a `recursos.json`.
 
-**Costo de referencia (CS, cuenta `elevenlabs-2` con la promo del 50 %):** dos clips de 3 s ≈ 3.054 créditos; la música, solo si se pide, ≈ 180 créditos.
+**Costo de referencia (CS, cuenta `elevenlabs-2` con la promo del 50 %):** cada clip de 3 s ≈ 1.527 créditos cobrados (3.054 a precio completo); CS lleva 5 clips. La música, solo si se pide, ≈ 180 créditos.
 
-## Paso 8. Subir a producción
+## Paso 9. Subir a producción
 
 1. Se revisa todo: las pruebas de la API, y en la web `tsc`, `eslint`, `vitest` y el `build` sin `.map`.
 2. Se hace commit y push a `main` en `api/` y en `web/`, solo cuando el dueño dice "sube todo".
-3. Al final el dueño corre en el servidor:
+3. Al final el dueño corre en el servidor los seeders de lo que cambió, en este orden (cada uno se puede correr otra vez sin duplicar):
 
 ```
-php artisan db:seed --class=ToclexCampanaSeeder --force
-php artisan db:seed --class=ToclexCampanaRecursosSeeder --force
+php artisan db:seed --class=ToclexModelosSeeder --force           # la pareja de la colección
+php artisan db:seed --class=ToclexFotosColeccionSeeder --force    # fotos con modelo y láminas
+php artisan db:seed --class=ToclexTonalidadesSeeder --force       # versión clara
+php artisan db:seed --class=ToclexMockupsSeeder --force           # mockup por color
+php artisan db:seed --class=ToclexVersionesColoresSeeder --force  # colores de prenda y versión por color
+php artisan db:seed --class=ToclexProductosSeeder --force         # productos de la tienda
+php artisan db:seed --class=ToclexCategoriasSeeder --force        # categorías activas
+php artisan db:seed --class=ToclexImagenPrincipalSeeder --force   # portada (o subirla con el botón)
+php artisan db:seed --class=ToclexCampanaSeeder --force           # plan de campaña
+php artisan db:seed --class=ToclexCampanaRecursosSeeder --force   # imágenes y reels de la campaña
 ```
+
+Si hay migraciones nuevas, antes va `php artisan migrate --force`. Al terminar se le dice al dueño exactamente cuáles correr.
 
 ## Lo que se guarda de cada colección
 
@@ -155,6 +189,7 @@ Lo que vive en la app y viaja a producción está en `api/database/seeders/data/
 
 ```
 <coleccion>/NN-modelo-frente.jpg, NN-modelo-espalda.jpg, NN-prenda.jpg   (×12)
+<coleccion>/mockup/  +  productos/descripciones.json  +  imagen-principal-16x9.jpg / -4x5.jpg
 <coleccion>/campana/<pieza>/...  +  campana/recursos.json
 <coleccion>-campana.json
 ```
@@ -182,7 +217,8 @@ Esto **no** se guarda, porque se rehace o ya quedó en la app:
 
 ## Pendiente para cuando se lance (año próximo)
 
-- Crear los productos de la tienda desde las piezas de la colección, con precio y fecha de lanzamiento.
+- CS: el inventario (existencias por talla y color, o venta bajo pedido) y el precio final con el costo del empaque.
+- Fecha de lanzamiento.
 - Catálogo de WhatsApp y enlaces de Wompi.
 - Etiqueta colgante y tarjeta de agradecimiento.
 - Fotos en prenda blanca.
