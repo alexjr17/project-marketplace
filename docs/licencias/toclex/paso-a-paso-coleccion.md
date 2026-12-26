@@ -60,21 +60,27 @@ En la app, cada paso tiene su agente de IA con dos caminos: **Aquí mismo** y **
    - El centro de la espalda se mide con las costuras y los hombros, no con el cuello.
 5. Salen tres fotos por diseño: `NN-modelo-frente.jpg`, `NN-modelo-espalda.jpg` y `NN-prenda.jpg`. Se guardan en `api/database/seeders/data/toclex/colecciones/<coleccion>/`.
 6. **Mockup de la prenda por color (una vez por colección).** Con el mismo set, ElevenLabs hace la camiseta sola (sin modelo, tipo maniquí invisible), negra y blanca, de frente y de espalda: 4 imágenes, Nano Banana con la foto principal de referencia. Antes se pide la cuota; en CS costaron 1.144 créditos con el descuento.
-   - En local se saca la silueta de cada una (PNG con alfa) y se mide con cuadrícula la caja del estampado: centro, borde de arriba y cuánto ocupa un cm de tela (sale del panel de 52 cm de la camiseta básica). El escudo va en el pecho izquierdo de quien la lleva, igual que en las fotos con modelo, nunca centrado. Valores finales de CS, después de que el dueño los revisó: escudo con centro en 0,598 del ancho y arriba en 0,307 de la altura (un poco más afuera que la primera medida); espalda centrada (0,50) y arriba en 0,25 (más abajo que la primera medida, que quedaba pegada al cuello); 1 cm = 0,00767 del ancho. Están en `ToclexMockupsSeeder` (`BOXES`). Antes de entregar se pintan los 12 diseños para revisarlos. El fotógrafo tiene estas reglas.
+   - En local, `python -I recursos/colecciones/herramientas-fotos/mockup_tela.py <carpeta>` saca la silueta de cada una (PNG con alfa), baja las bases a 1200 px para el seeder y mide la caja del estampado en `mockup/cajas.json`.
+   - **La caja tiene la misma proporción de las fotos con modelo**, que usan un patrón de 40 cm de axila a axila y 68 cm del cuello al ruedo. En la camiseta plana el ancho del cuerpo bajo las mangas equivale a 40 cm y el largo del cuello al ruedo a 68 cm. Con la escala de 52 cm de la camiseta plana el arte queda chico, y el dueño lo rechazó en NO GRAVITY.
+     - Escudo: 9 × 9 cm en el pecho izquierdo de quien la lleva (nunca centrado), con centro en 0,598 del ancho y arriba en 0,307 de la altura, como lo ajustó el dueño en CS.
+     - Espalda: 30 × 38 cm centrada, arriba a 7,5 cm del cuello (el dueño la pidió más arriba que en las fotos, donde va a 11 cm).
+     - Las cajas quedan en `ToclexMockupsSeeder` (`COLLECTIONS`). Antes de entregar se pintan los 12 diseños con el pintor real de la app y se comparan con una foto de la pareja. El fotógrafo tiene estas reglas.
    - Se bajan a 1200 px y se guardan en `.../<coleccion>/mockup/`, con un seeder como `ToclexMockupsSeeder` que las deja en la colección.
-   - La app pinta cada color de prenda del diseño. La camiseta negra sale de su foto; los demás colores tiñen la blanca sin perder sus sombras. Encima va la versión del arte que le toca a ese color, a la medida del diseño y con los pliegues de la tela. Se ve en **Variantes → En cada color de prenda**, y cada imagen se descarga.
+   - La app pinta cada color de prenda del diseño. La camiseta negra sale de su foto; los demás colores tiñen la blanca sin perder sus sombras. Encima va la versión del arte que le toca a ese color, a la medida del diseño y **estampada en la tela, no pegada encima** (`fabricPrint.ts`, el mismo método de las fotos con modelo): sigue los pliegues, toma la luz y deja ver el grano. Se ve en **Variantes → En cada color de prenda**, y cada imagen se descarga.
 
 **Aprueba el dueño:** qué modelos (los de siempre o nuevos), la pose y el set (una sola vez), las fotos finales y los mockups de la prenda.
 
 ## Paso 3. Imagen principal de la colección
 
-Es la foto que muestra la colección entera en la tienda web: la portada de la página de inicio y de la página de la colección. Muestra **el concepto, no los diseños**.
+Es la foto que muestra la colección entera en la tienda web: la portada de la página de inicio y de la página de la colección. Muestra el concepto **y lleva el diseño principal de la colección**: uno de los modelos de espaldas con el diseño principal y el otro de frente con su escudo (en CS, THE SIGNATURE; en NO GRAVITY, LET IT FLOAT).
 
 1. La pareja de la colección en el set, con la idea del tema (en CS: bloques de mármol en bruto, luz de escultura).
-2. **Sin ningún texto**: el nombre, el eslogan y los botones los pone la tienda encima.
+2. **Sin ningún texto** aparte del estampado: el nombre, el eslogan y los botones los pone la tienda encima.
+   - Las camisetas se generan lisas y el arte exacto se estampa en local con `estampar_tela.py`, con los puntos de la camiseta marcados en esa foto (`imagen-principal/puntos-16x9.json`). Si el cuerpo está de espaldas recto o acostado, se fija `"giro": 0`: medido solo, el giro sale falso y corre el arte.
 3. Personas hacia la derecha y espacio libre abajo a la izquierda para el título y los botones.
 4. Una toma 16:9 para computador y, si el corte de celular queda chico, una segunda en 4:5 con la misma escena; lo importante al centro.
-5. Como lleva las fotos de la pareja y del set de referencia, se hace una sola imagen bien descrita con Nano Banana 3 en 2K (en CS: 382 créditos con 3 referencias).
+5. Primero dos pruebas baratas de composición (gpt-image-2 1K low, ~126 créditos cada una) y después una sola final con Nano Banana 3 en 2K, con la foto de la pareja en el set y la prueba elegida de referencia (en CS: 382 créditos con 3 referencias; en NO GRAVITY: 305 con 2).
+   - La de celular 4:5 sale recortando la 16:9 (1224 × 1530) si la escena cabe; solo si no cabe se genera otra.
 6. Se guarda como `imagen-principal-16x9.jpg` y `imagen-principal-4x5.jpg` en la carpeta de la colección (mesa de trabajo).
 7. **Se sube en la app:** Administración → Colecciones → la colección → acordeón **«Portada de la colección»**: una para computador (16:9) y otra para celular (4:5); si falta la de celular, se usa la de computador. Se puede subir directo en producción, sin seeder (en CS se subió con `ToclexImagenPrincipalSeeder`, antes de que existiera el botón).
 8. **El inicio de la tienda solo muestra lo que está en la base de datos:** la portada de la colección arriba (si no hay, la foto del producto más nuevo) y el muro «Hecho para usarse» con las fotos con modelo de los productos (se oculta si hay menos de 4). Nada de fotos de stock.
@@ -92,11 +98,16 @@ Los agentes no tocan la base de datos: los productos los crea la sesión princip
    - **Fotos, hasta 2 por color:** el color principal lleva las fotos con modelo (la espalda primero, con zoom); los otros colores, el mockup de espalda y de frente en ese color.
    - **La colección queda como etiqueta** y el diseño enlazado a su producto.
 2. **Descripción comercial.** El gancho y el texto de cada diseño se escriben con las reglas «Cómo escribes» del agente `campana-toclex` (prueba de la calle) y se guardan en `<coleccion>/productos/descripciones.json`. Debajo va, igual en todos: qué es la camiseta (el diseño en la espalda y el escudo en el pecho, DTF, hecha en Sucre), los otros colores, las tallas y «¿Dudas con la talla? Escríbenos por WhatsApp».
-3. **Precio:** lo decide el dueño (en CS, $45.000 de lanzamiento, pendiente de ajustar con el costo real del empaque).
-4. **Inventario:** los productos quedan activos y sin existencias, así que en la tienda salen como AGOTADO hasta que el dueño cargue el inventario o decida vender bajo pedido. Es decisión de negocio: se le pregunta.
+3. **Precio:** lo decide el dueño (en CS y en NO GRAVITY, $45.000 de lanzamiento, pendiente de ajustar con el costo real del empaque).
+4. **Inventario o bajo pedido:** es decisión de negocio, se le pregunta al dueño.
+   - Con inventario: el producto queda sin existencias y sale como AGOTADO hasta que se cargue stock (así quedó CS).
+   - Bajo pedido: el producto tiene prendido «Vender bajo pedido (sin inventario)». Se compra aunque tenga 0 existencias, lleva la etiqueta «Bajo pedido», la descripción dice «Se estampa al recibir tu pedido» y al pagar no descuenta inventario. El POS y Fábrica siguen con su control de stock. Así quedó NO GRAVITY.
 5. **Guía de tallas:** va por tipo de producto (Administración → Catálogos → Guías de tallas) y se puede cambiar por producto. En la colección se ve y se cambia en el acordeón **«Guía de tallas»**. La ficha del producto solo muestra las tallas que tiene el producto. Para una prenda nueva se crea su guía con su dibujo (hay dibujos de camiseta, buso, hoodie, gorra, bolso, taza, plancha y pantalón).
 6. **Categorías de la tienda:** solo quedan activas las categorías que tienen productos de alguna colección. Al subir una colección se vuelve a correr `ToclexCategoriasSeeder` (o se activan a mano en Catálogos → Categorías).
-7. Para producción, los productos viajan con `ToclexProductosSeeder` (corre después de `ToclexVersionesColoresSeeder`; si el producto ya existe, solo pone al día nombre y descripción).
+7. Para producción, los productos viajan con `ToclexProductosSeeder`, que corre después de `ToclexVersionesColoresSeeder`. Si el producto ya existe, solo pone al día el nombre y la descripción. Cada colección se agrega en su `COLLECTIONS` con su carpeta, el ordinal («la segunda colección»), el prefijo de las fotos y si va bajo pedido. Los datos van en `data/toclex/colecciones/<carpeta>/productos/`:
+   - `descripciones.json`;
+   - `NN-modelo-{espalda,frente}-zoom.jpg`: recorte 4:5 de la cabeza a los muslos, sacado con los puntos de la camiseta de cada pose;
+   - `NN-<color>-{espalda,frente}.jpg`: los colores de venta que no son el principal, pintados con el pintor real de la app (`versionArt` + `renderMockup` en el navegador sin interfaz). Antes se revisa en la hoja que cada color claro tenga asignada su versión clara: en NO GRAVITY, el blanco del 06 no la tenía y el arte salía invisible.
 
 **Aprueba el dueño:** el precio, cómo se vende (inventario o bajo pedido) y las descripciones.
 

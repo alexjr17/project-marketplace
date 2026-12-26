@@ -1,0 +1,86 @@
+{
+ "_nota": "Puntos de la camiseta en imagen-principal-base-16x9.jpg (px). m = Samuel (espalda, brazo derecho arriba), v = Sara (de frente, acostada en el aire: cabeza a la izquierda; _d = lado de arriba = su pecho izquierdo). Los usa herramientas-fotos/estampar_tela.py.",
+ "m": {
+  "cuello": [
+   1852,
+   597
+  ],
+  "hombro_i": [
+   1745,
+   588
+  ],
+  "hombro_d": [
+   1910,
+   614
+  ],
+  "axila_i": [
+   1708,
+   650
+  ],
+  "axila_d": [
+   1925,
+   752
+  ],
+  "centro": [
+   1815,
+   735
+  ],
+  "ruedo_i": [
+   1720,
+   875
+  ],
+  "ruedo_d": [
+   1905,
+   872
+  ],
+  "ruedo_c": [
+   1812,
+   878
+  ],
+  "giro": 12
+ },
+ "v": {
+  "cuello": [
+   1615,
+   292
+  ],
+  "hombro_i": [
+   1553,
+   310
+  ],
+  "hombro_d": [
+   1680,
+   222
+  ],
+  "axila_i": [
+   1612,
+   398
+  ],
+  "axila_d": [
+   1708,
+   272
+  ],
+  "centro": [
+   1660,
+   335
+  ],
+  "ruedo_i": [
+   1752,
+   447
+  ],
+  "ruedo_d": [
+   1785,
+   302
+  ],
+  "ruedo_c": [
+   1775,
+   375
+  ],
+  "giro": 0
+ },
+ "_estampado": {
+  "m": "01 espalda: --pliegues 2 --nitidez 0.5 --tinta 0.78 --ajuste=0.5,0,0.92 (giro 12: está un poco girado; el brazo levantado estira el costado izquierdo y el centro de la silueta engaña, se centra en la columna, x≈1838)",
+  "v": "01 frente: --pliegues 1.5 --nitidez 0.55 --tinta 0.84 --busto 9,21,8.5,12,9,4.8 --ajuste=-1,2.5,1.1",
+  "4x5": "recorte de la 16:9 en x 1320–2544"
+ }
+}

@@ -26,6 +26,12 @@ COLECCIONES = {
                     6: 'long-distance', 7: 'golazo', 8: 'star-fisher', 9: 'ride-the-ring', 10: 'tinto',
                     11: 'made-it-work', 12: 'windows-down'},
         'combo': {1: 'aa', 2: 'bb', 3: 'cc', 4: 'ab', 5: 'bc', 6: 'ca', 7: 'ac', 8: 'ba', 9: 'cb', 10: 'ab', 11: 'bc', 12: 'ca'},
+        # láminas de la prenda (laminas_tela.py): él de pie y derecho en la pose B; la frase de cada diseño en español
+        'lamina': {'frente': 'b', 'espalda': 'b'},
+        'frases': {1: 'Lo que allá abajo pesa, aquí arriba flota.', 2: 'No molestar.', 3: 'Hacia todas partes.',
+                   4: 'Construye tu propio mundo.', 5: 'No soy de por aquí.', 6: 'Seguimos conectados.',
+                   7: 'De otro planeta.', 8: 'Atrapa tu propia estrella.', 9: 'Caer. Levantarse. Rodar.',
+                   10: 'Combustible para soñar.', 11: 'Ingeniería de cinta pegante.', 12: 'Disfruta el camino.'},
     },
     'cs': {
         'titulo': 'COLLECTION 01 · CONSTRUCTED SPIRITS', 'bd': 'CONSTRUCTED SPIRITS', 'dir': 'constructed-spirits',
