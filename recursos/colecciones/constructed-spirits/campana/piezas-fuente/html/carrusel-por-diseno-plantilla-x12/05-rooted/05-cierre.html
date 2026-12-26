@@ -1,0 +1,29 @@
+<!doctype html><html lang='es'><head><meta charset='utf-8'><style>
+@font-face{font-family:'Bahn';src:url('file:///C:/Windows/Fonts/bahnschrift.ttf');font-weight:300 700;font-stretch:75% 100%}
+@font-face{font-family:'SitkaI';src:url('file:///C:/Windows/Fonts/SitkaVF-Italic.ttf');font-style:italic;font-weight:400 700}
+:root{--crema:#F4F3EE;--grafito:#1E1E1E;--cobalto:#3A62F0;--lima:#ACCF4D}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{position:relative;font-family:'Bahn';color:var(--grafito);-webkit-font-smoothing:antialiased;background:#2a2a2a}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.abs{position:absolute}
+.h{font-family:'Bahn';font-weight:700;font-stretch:75%;text-transform:uppercase;line-height:.9;letter-spacing:-.003em;white-space:nowrap;display:block}
+.acc{font-family:'SitkaI';font-style:italic;font-weight:600;font-variation-settings:'opsz' 27.5;color:var(--cobalto);line-height:1;white-space:nowrap;display:block;letter-spacing:-.01em}
+.micro{font-family:'Bahn';font-weight:600;font-stretch:100%;text-transform:uppercase;letter-spacing:.3em;font-size:18px;line-height:1.3}
+.body{font-family:'Bahn';font-weight:350;font-stretch:100%;line-height:1.3}
+.crema{color:var(--crema)}
+.win{position:absolute;overflow:hidden;background:#111}
+.win img{width:100%;height:100%;object-fit:cover;display:block}
+.logo{position:absolute;display:flex;flex-direction:column;align-items:flex-end;gap:9px}
+.logo img{height:34px;display:block}
+.logo span{font-family:'Bahn';font-weight:600;font-size:13px;letter-spacing:.34em;margin-right:-.34em;line-height:1}
+.sello{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--lima);color:var(--grafito);font-family:'Bahn';font-weight:700;font-stretch:100%}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--lima);vertical-align:middle;margin-right:14px;position:relative;top:-2px}
+.row{display:flex;align-items:center;gap:16px}
+</style></head><body><img class='bg' src='file:///D:/laragon/www/project-marketplace/recursos/colecciones/constructed-spirits/campana/piezas-fuente/img/set-4x5.jpg' alt=''><div class='abs' style='left:76px;top:80px;'><div class='h' data-fit='920' data-chk style='font-size:150px;'>CÓMPRALA EN</div><div class='acc' data-fit='920' data-chk style='font-size:124px;margin-top:2px;'>toclex.com</div></div><div class='abs body' data-chk style='left:80px;top:352px;font-size:38px'>o escríbenos por WhatsApp.</div><div class='abs row' style='left:80px;top:1246px'><span class='sello' style='width:44px;height:44px;font-size:18px'>05</span><span class='micro' style='color:var(--grafito)'>ROOTED</span></div><div class='abs micro' data-chk style='left:80px;top:1300px;color:var(--grafito);font-size:13px;letter-spacing:.26em'>CONSTRUCTED SPIRITS · TOCLEX · HAZLO TUYO</div><div class='logo' style='right:80px;bottom:60px'><img src='file:///D:/laragon/www/project-marketplace/web/public/brand/toclex-logo.png' alt=''><span style='color:var(--grafito)'>HAZLO TUYO</span></div>
+<script>
+document.fonts.ready.then(()=>{document.querySelectorAll('[data-fit]').forEach(el=>{
+  const max=parseFloat(el.dataset.fit);let s=parseFloat(getComputedStyle(el).fontSize);
+  while(el.scrollWidth>max && s>20){s-=2;el.style.fontSize=s+'px'}
+});document.body.dataset.ready=1});
+</script></body></html>

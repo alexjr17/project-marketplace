@@ -1,0 +1,5 @@
+ARTE v2 RECHAZADO POR EL DUEÑO (2026-12-23)
+Estos archivos (vector geométrico generado con tools/build_lote1.py o build_01.py) no se usan para producir.
+Motivo: el dueño quiere ilustración de póster editorial al nivel de 01 THE SIGNATURE (salida/1-arte-espalda-poster-v2.jpg), no figuras planas.
+Se conservan como histórico. La nueva dirección está en ../../ETAPA-3-DIRECCION-ARTISTICA.md y el paquete para generar en ../../paquetes-generacion/.
+En 01: el frente (lazo) queda en revisión y la espalda se genera de nuevo.

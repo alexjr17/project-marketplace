@@ -1,0 +1,17 @@
+ARREGLOS v2 — 01 / 12 · THE SIGNATURE
+
+Si se toca el script (`tools/build_lote1.py` o `tools/build_01.py`):
+1. Después de cualquier cambio, vuelve a generar y revisa `tools/qa-*.json`: semitransparentes = 0 y solo las tintas de la ficha.
+2. Si aparece una tinta de más, hay una forma sin asignar. Revisa el orden de `sc.add` (lo de arriba recorta lo de abajo).
+3. Si la pérdida con trazo de 1 mm sube de ≈ 2 %, hay líneas finas nuevas: engrósalas en el maestro adulto (≥ 1,4 mm).
+4. Los textos NO se escriben con IA. Si cambia una frase, se cambia en el script (Oswald e Inter de `tools/fonts/`).
+5. El Icon Mark no forma parte de este archivo. Va aparte, desde `web/public/brand/`.
+
+Si Recraft se desvía con el prompt de `1-arte-espalda-v2.txt`:
+- Si salen dos grises: "use only ONE gray #737373; separate planes with 1.5 mm background-color gaps".
+- Si el trazo se corta: "one single unbroken ribbon physically connected to the nib tip".
+- Si las puntas salen en hilo: "ribbon ends finish in a flat cut at least 1.4 mm wide".
+- Si sale texto o una firma legible: quítala en el editor. El texto lo pone el script.
+- Si Recraft no da SVG, limpia el PNG con:
+  python tools/make_dtf_png.py <entrada> <salida> --bg "#1D1D1D" --inks "#F4F3EE" "#737373" "#ACCF4D"
+- Luego lleva el SVG al campo de 300 × 290 mm y compón la lámina con el sistema (`tools/lamina.py`, función `lamina_base`).

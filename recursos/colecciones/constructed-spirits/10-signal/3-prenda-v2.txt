@@ -1,0 +1,13 @@
+MOCKUP DE PRENDA · 10 / 12 · SIGNAL · para la ETAPA 4 (no se usa todavía)
+
+ChatGPT no ve las imágenes de un .zip: sube cada imagen suelta, numerada, en este orden.
+- Imagen 1: `salida/v2/1-espalda-adulto-M-preview-oscura.jpg` (espalda)
+- Imagen 2: la vista previa del frente o emblema de `salida/v2/` que corresponda
+- Imagen 3: `web/public/brand/toclex-icon-light.png` (Icon Mark oficial; NO se redibuja)
+
+Prompt (en inglés):
+Studio product photo, front and back views side by side, of a plain black heavyweight cotton crew-neck t-shirt (about 180 GSM, regular unisex fit) on an invisible mannequin, soft neutral light, light grey seamless background.
+Back: place image 1 EXACTLY as provided, unchanged, centered, about 30 cm wide, its top about 9 cm below the collar seam.
+Front: place image 2 EXACTLY as provided, unchanged.
+Left sleeve: place image 3 EXACTLY as provided, about 6.5 cm wide.
+Do not redraw, restyle, recolor or add anything to the artwork, the text or the icon. No extra logos, no tags with text, no props.

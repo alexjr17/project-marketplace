@@ -1,0 +1,353 @@
+"""Arma las piezas estáticas de la campaña NO GRAVITY en HTML y escribe jobs.json (para render.mjs)
+y manifest.json (títulos exactos del plan, que el seeder empareja por título).
+Sistema visual: PLAN-CAMPANA.md §2. Textos: TEXTOS-Y-GUIONES.md. Archivos por slide: MANIFIESTO-PIEZAS.md.
+Los reels (1 a 4) no van aquí: los hace el estudio de video en sus carpetas reel-*.
+
+Orden:  python assets.py  →  python build.py  →  node <browser.mjs> about:blank --script render.mjs  →  python post.py
+"""
+import os, json, html, shutil, unicodedata, re
+
+HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/')
+ROOT = 'D:/laragon/www/project-marketplace/'
+U = lambda p: 'file:///' + p
+IMG = U(HERE + '/img/')
+FONTS = U(HERE + '/fonts/')
+BRAND = U(ROOT + 'web/public/brand/')
+NG = ROOT + 'api/database/seeders/data/toclex/colecciones/no-gravity/'
+REC = ROOT + 'recursos/colecciones/no-gravity/'
+HTML_DIR, PNG_DIR = HERE + '/html', HERE + '/png'
+
+# n, nombre, slug, titular, acento, línea del detalle, colores (archivo, nombre)
+C = {'blanco': 'Blanco', 'azul-marino': 'Azul Marino', 'vinotinto': 'Vinotinto', 'verde-militar': 'Verde Militar',
+     'beige': 'Beige', 'verde-botella': 'Verde Botella', 'gris-oxford': 'Gris Oxford'}
+DESIGNS = [
+    (1, 'LET IT FLOAT', 'SUELTA LO QUE', 'te pesa.', 'De una mano abierta suben un yunque, una cadena y un ladrillo, y arriba se vuelven planetas.', ['blanco', 'azul-marino', 'vinotinto']),
+    (2, 'SPACE SIESTA', 'HOY NO', 'me molesten.', 'Una luna dormida en su hamaca, colgada entre dos estrellas. Descansar también es parte del plan.', ['blanco', 'azul-marino', 'verde-militar']),
+    (3, 'FROM HERE', 'DE AQUÍ', 'para el mundo.', 'Un cohete despega del patio de una casa de techo de zinc, entre palmas.', ['blanco', 'beige', 'azul-marino']),
+    (4, 'FLOATING TOWN', 'ARMA TU', 'propio mundo.', 'Un pueblo entero sobre una isla que flota, con cascadas que caen al vacío.', ['blanco', 'azul-marino', 'vinotinto']),
+    (5, 'THE VISITOR', 'SER DISTINTO', 'está bien.', 'Un alien con maleta espera el bus de noche y dejó el platillo mal parqueado.', ['azul-marino', 'vinotinto', 'verde-botella']),
+    (6, 'LONG DISTANCE', 'LEJOS, PERO', 'conectados.', 'Un astronauta habla con la Tierra por un teléfono de latas.', ['blanco', 'gris-oxford', 'azul-marino']),
+    (7, 'GOLAZO', 'UN GOLAZO', 'de otro planeta.', 'Un guayo patea un planeta con anillos y el planeta rompe la última O.', ['blanco', 'azul-marino', 'vinotinto']),
+    (8, 'STAR FISHER', 'PESCA TU', 'propia estrella.', 'Desde un cayuco, alguien lanza la atarraya al cielo y recoge estrellas.', ['blanco', 'azul-marino', 'vinotinto']),
+    (9, 'RIDE THE RING', 'TE CAES,', 'te paras, sigues.', 'Un robot de juguete patina el anillo de un planeta, con una curita en la rodilla.', ['blanco', 'azul-marino', 'vinotinto']),
+    (10, 'TINTO', 'PRIMERO EL TINTO,', 'después todo.', 'El vapor de un pocillo de tinto se enrosca hasta volverse una galaxia.', ['blanco', 'beige', 'azul-marino']),
+    (11, 'MADE IT WORK', 'CON CINTA Y GANAS,', 'funciona.', 'Un satélite viejo arreglado con cinta, alambre y una chancleta, que vuelve a dar señal.', ['blanco', 'azul-marino', 'verde-militar']),
+    (12, 'WINDOWS DOWN', 'VENTANA ABAJO', 'y a disfrutar.', 'Un perro con casco saca la cabeza por la ventana de un carro que vuela entre planetas.', ['blanco', 'azul-marino', 'vinotinto']),
+]
+D = {d[0]: d for d in DESIGNS}
+
+
+def slug(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def frase(n):  # «Suelta lo que te pesa.»
+    t = (D[n][2] + ' ' + D[n][3]).lower()
+    return t[0].upper() + t[1:]
+
+
+def first_color(n):  # el primer color no blanco (en 05, vinotinto, como dice el manifiesto)
+    return 'vinotinto' if n == 5 else next(c for c in D[n][5] if c != 'blanco')
+
+
+SL = {n: f'{n:02d}-{slug(D[n][1])}' for n in D}
+MOD = lambda n, lado: U(NG + f'{n:02d}-modelo-{lado}.jpg')
+ZOOM = lambda n, lado: U(NG + f'productos/{n:02d}-modelo-{lado}-zoom.jpg')
+COLOR = lambda n, c, lado='espalda': U(NG + f'productos/{n:02d}-{c}-{lado}.jpg')
+V916 = lambda n, f='02-espalda': U(REC + f'fotos-pareja/{SL[n]}/{f}-9x16.jpg')
+LAM = lambda n: U(REC + f'laminas-prenda/{SL[n]}-prenda-4x5.jpg')
+HERO45 = U(NG + 'imagen-principal-4x5.jpg')
+
+CSS = """
+@font-face{font-family:'Unb';src:url('%(F)sUnbounded.ttf');font-weight:200 900}
+@font-face{font-family:'ISerif';src:url('%(F)sInstrumentSerif-Italic.ttf');font-style:italic;font-weight:400}
+:root{--papel:#D8C3A5;--tinta:#231C18;--acento:#A63A12;--anillo:#6B4EF0;--noche:#17132B;--crema:#F4EEDF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:%(w)dpx;height:%(h)dpx;overflow:hidden}
+body{position:relative;font-family:'Unb';color:var(--tinta);-webkit-font-smoothing:antialiased;background:var(--papel);font-kerning:normal}
+.bg{position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover}
+.abs{position:absolute}
+.blk{position:absolute;text-align:center}
+.h{font-family:'Unb';font-weight:700;text-transform:uppercase;line-height:1.02;letter-spacing:-.025em;white-space:nowrap;display:block;margin:0 auto}
+.acc{font-family:'ISerif';font-style:italic;font-weight:400;color:var(--acento);line-height:.96;white-space:nowrap;display:block;letter-spacing:-.005em;margin:0 auto}
+.micro{font-family:'Unb';font-weight:500;text-transform:uppercase;letter-spacing:.24em;font-size:15px;line-height:1.4;white-space:nowrap}
+.body{font-family:'Unb';font-weight:300;line-height:1.42;letter-spacing:-.005em}
+.crema{color:var(--crema)}
+.win{position:absolute;overflow:hidden;background:var(--noche)}
+.win img{width:100%%;height:100%%;object-fit:cover;display:block}
+.ring{display:inline-block;width:15px;height:15px;border-radius:50%%;border:2.5px solid var(--anillo);vertical-align:middle;margin-right:14px;position:relative;top:-2px}
+.logo{position:absolute;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.logo img{height:30px;display:block}
+.logo span{font-family:'Unb';font-weight:500;font-size:10.5px;letter-spacing:.42em;margin-right:-.42em;line-height:1}
+.sello{display:inline-flex;align-items:center;justify-content:center;border-radius:50%%;border:2.5px solid var(--anillo);font-family:'Unb';font-weight:600;letter-spacing:-.02em;flex:none}
+.row{display:flex;align-items:center;justify-content:center;gap:14px}
+"""
+
+FIT_JS = """
+<script>
+Promise.all([document.fonts.load("700 40px Unb"),document.fonts.load("300 40px Unb"),document.fonts.load("italic 40px ISerif")]).then(()=>document.fonts.ready).then(()=>{document.querySelectorAll('[data-fit]').forEach(el=>{
+  const max=parseFloat(el.dataset.fit);let s=parseFloat(getComputedStyle(el).fontSize);
+  while(el.scrollWidth>max && s>14){s-=1;el.style.fontSize=s+'px'}
+});document.body.dataset.ready=1});
+</script>"""
+
+jobs, manifest, copies = [], [], []
+_cur = None
+W_ = {'w': 1080, 'h': 1350}
+
+
+def piece(title):
+    global _cur
+    _cur = {'title': title, 'assets': []}
+    manifest.append(_cur)
+    return slug(title.replace('·', ' '))
+
+
+def page(sdir, name, label, w, h, body):
+    os.makedirs(f'{HTML_DIR}/{sdir}', exist_ok=True)
+    os.makedirs(f'{PNG_DIR}/{sdir}', exist_ok=True)
+    hp = f'{HTML_DIR}/{sdir}/{name}.html'
+    doc = (f"<!doctype html><html lang='es'><head><meta charset='utf-8'><style>{CSS % {'w': w, 'h': h, 'F': FONTS}}</style></head>"
+           f"<body>{body}{FIT_JS}</body></html>")
+    open(hp, 'w', encoding='utf-8').write(doc)
+    jobs.append({'html': hp, 'out': f'{PNG_DIR}/{sdir}/{name}.png', 'w': w, 'h': h})
+    _cur['assets'].append({'file': f'{sdir}/{name}.jpg', 'label': label})
+
+
+def copy(sdir, name, label, src):
+    copies.append({'src': src, 'file': f'{sdir}/{name}.jpg'})
+    _cur['assets'].append({'file': f'{sdir}/{name}.jpg', 'label': label})
+
+
+# ------------------------------------------------------------------ piezas del sistema
+def logo(light=False, right=76, bottom=60):
+    f = 'toclex-logo-light.svg' if light else 'toclex-logo.svg'
+    col = 'var(--crema)' if light else 'var(--tinta)'
+    return (f"<div class='logo' data-box style='right:{right}px;bottom:{bottom}px'><img src='{BRAND}{f}' alt=''>"
+            f"<span style='color:{col}'>HAZLO TUYO</span></div>")
+
+
+def head(lines, acc, top, size, accsize, W=1080, width=None, light=False, gap=None):
+    """Titular centrado: líneas en Unbounded mayúsculas + acento en Instrument Serif itálica."""
+    width = width or W - 2 * 80
+    left = (W - width) // 2
+    cls = 'h crema' if light else 'h'
+    out = f"<div class='blk' style='left:{left}px;top:{top}px;width:{width}px'>"
+    for ln in ([lines] if isinstance(lines, str) else (lines or [])):
+        out += f"<div class='{cls}' data-fit='{width}' data-chk style='font-size:{size}px'>{html.escape(ln)}</div>"
+    if acc:
+        g = gap if gap is not None else int(accsize * 0.02)
+        col = 'color:var(--crema);' if light else ''
+        out += f"<div class='acc' data-fit='{width}' data-chk style='font-size:{accsize}px;margin-top:{g}px;{col}'>{html.escape(acc)}</div>"
+    return out + '</div>'
+
+
+def micro(text, top, W=1080, light=False, ring=True, fs=15, width=None):
+    width = width or W - 160
+    col = 'var(--crema)' if light else 'var(--tinta)'
+    r = "<span class='ring'></span>" if ring else ''
+    return (f"<div class='blk' style='left:{(W - width) // 2}px;top:{top}px;width:{width}px'>"
+            f"<span class='micro' data-chk data-fit='{width}' style='color:{col};font-size:{fs}px;display:inline-block'>{r}{text}</span></div>")
+
+
+def body(text, top, width, fs, W=1080, light=False, weight=300, align='center'):
+    col = 'color:var(--crema);' if light else ''
+    return (f"<div class='abs body' data-chk style='left:{(W - width) // 2}px;top:{top}px;width:{width}px;font-size:{fs}px;"
+            f"font-weight:{weight};text-align:{align};{col}'>{text}</div>")
+
+
+def win(src, x, y, w, h, pos='center center', extra=''):
+    return f"<div class='win' data-box style='left:{x}px;top:{y}px;width:{w}px;height:{h}px;{extra}'><img src='{src}' style='object-position:{pos}' alt=''></div>"
+
+
+def cwin(src, y, w, h, W=1080, pos='center center', extra=''):
+    return win(src, (W - w) // 2, y, w, h, pos, extra)
+
+
+def bg(src, pos='center center'):
+    return f"<img class='bg' src='{src}' style='object-position:{pos}' alt=''>"
+
+
+def sello(n, size=44, light=False):
+    col = 'var(--crema)' if light else 'var(--tinta)'
+    return f"<span class='sello' style='width:{size}px;height:{size}px;font-size:{int(size * 0.36)}px;color:{col}'>{n:02d}</span>"
+
+
+def firma(n, top, W=1080, light=False, size=40):
+    col = 'var(--crema)' if light else 'var(--tinta)'
+    return (f"<div class='abs row' data-chk style='left:0;width:{W}px;top:{top}px'>{sello(n, size, light)}"
+            f"<span class='micro' style='color:{col}'>{D[n][1]}</span></div>")
+
+
+CIERRE = 'NO GRAVITY · TOCLEX · HAZLO TUYO'
+S916 = dict(right=120, bottom=360)  # logo en historias: fuera de las zonas de la interfaz
+
+# =============================================================== EXPECTATIVA
+s = piece('Teaser 1 · El tinto')
+page(s, '01-teaser', 'Post 4:5 · LO DE TODOS LOS DÍAS, de otro planeta.', 1080, 1350,
+     bg(IMG + 'set-4x5-pared.jpg') + win(IMG + 'teaser1-tinto.jpg', 76, 76, 928, 700)
+     + head(['LO DE TODOS', 'LOS DÍAS,'], 'de otro planeta.', 832, 80, 112)
+     + micro('NO GRAVITY · FALTAN 7 DÍAS', 1196) + logo())
+
+s = piece('Teaser 2 · La hamaca')
+page(s, '01-teaser', 'Post 4:5 · HOY NO me molesten.', 1080, 1350,
+     bg(IMG + 'set-4x5-pared.jpg') + win(IMG + 'teaser2-hamaca.jpg', 76, 76, 928, 700)
+     + head('HOY NO', 'me molesten.', 860, 118, 136)
+     + micro('NO GRAVITY · FALTAN 3 DÍAS', 1196) + logo())
+page(s, '02-estado-whatsapp', 'Estado de WhatsApp 9:16 · FALTAN 3 DÍAS · ESCRÍBENOS Y TE AVISAMOS', 1080, 1920,
+     bg(IMG + 'set-9x16-pared.jpg') + head('HOY NO', 'me molesten.', 290, 112, 128, width=840)
+     + cwin(IMG + 'teaser2-hamaca-916.jpg', 580, 840, 840)
+     + micro('FALTAN 3 DÍAS · ESCRÍBENOS Y TE AVISAMOS', 1458, fs=14, width=840) + logo(**S916))
+
+s = piece('Historias de cuenta regresiva · El despegue')
+page(s, '01-manana', 'Historia 1 · MAÑANA. (espacio para el sticker de cuenta regresiva)', 1080, 1920,
+     bg(IMG + 'set-9x16.jpg') + micro('NO GRAVITY', 300) + head('MAÑANA.', None, 350, 150, 0, width=840) + logo(**S916))
+page(s, '02-las-12', 'Historia 2 · MAÑANA SALEN las 12.', 1080, 1920,
+     bg(IMG + 'set-9x16-pared.jpg') + head('MAÑANA SALEN', 'las 12.', 290, 74, 132, width=840)
+     + cwin(IMG + 'cuenta-cohete.jpg', 560, 840, 900) + logo(**S916))
+page(s, '03-encuesta', 'Historia 3 · ¿ERES DE TINTO, de siesta o de golazo? (espacio para la encuesta Tinto / Siesta / Golazo)', 1080, 1920,
+     bg(IMG + 'set-9x16.jpg') + head(['¿ERES DE', 'TINTO,'], 'de siesta o de golazo?', 290, 112, 96, width=840) + logo(**S916))
+page(s, '04-estado-whatsapp', 'Estado de WhatsApp D-1 · MAÑANA sale.', 1080, 1920,
+     bg(IMG + 'set-9x16.jpg') + micro('NO GRAVITY', 290) + head('MAÑANA', 'sale.', 340, 140, 170, width=840)
+     + body('Mañana sale NO GRAVITY: 12 camisetas donde lo de todos los días se va al espacio. Escríbenos y te mandamos los 12 diseños apenas salgan.', 690, 780, 32)
+     + logo(**S916))
+
+# =============================================================== LANZAMIENTO
+s = piece('Portada web de la colección')
+copy(s, '01-portada-16x9', 'Portada web 16:9 · la imagen principal (sin texto: la tienda pone nombre y botón)', NG + 'imagen-principal-16x9.jpg')
+copy(s, '02-portada-movil-4x5', 'Portada en el celular 4:5 · la imagen principal', NG + 'imagen-principal-4x5.jpg')
+
+s = piece('Carrusel Los 12')
+page(s, '01-portada', 'Slide 1 · ¿ERES DE TINTO, de siesta o de golazo?', 1080, 1350,
+     bg(IMG + 'set-4x5.jpg') + micro('NO GRAVITY', 96) + head(['¿ERES DE', 'TINTO,'], 'de siesta o de golazo?', 146, 104, 92)
+     + micro('DESLIZA Y ESCOGE LA TUYA', 1196) + logo())
+for n in D:
+    page(s, f'{n + 1:02d}-{slug(D[n][1])}', f'Slide {n + 1} · {n:02d} {D[n][1]}', 1080, 1350,
+         bg(LAM(n)) + f"<div class='abs' style='left:52px;top:52px'>{sello(n, 54)}</div>")
+
+s = piece('Historias del lanzamiento')
+page(s, '01-hoy', 'Historia 1 · HOY. NO GRAVITY · YA DISPONIBLE', 1080, 1920,
+     bg(IMG + 'set-9x16-pared.jpg') + micro('NO GRAVITY · YA DISPONIBLE', 284) + head('HOY.', None, 330, 170, 0, width=840)
+     + cwin(V916(3), 580, 720, 900, pos='center 48%') + firma(3, 1512) + logo(**S916))
+for k, (n, note) in enumerate([(10, ' (espacio para la encuesta Tinto / Siesta)'), (7, ' (espacio para la mención: etiqueta a tu compañero de partido)')]):
+    lines = ['PRIMERO', 'EL TINTO,'] if n == 10 else D[n][2]
+    page(s, f'{k + 2:02d}-{slug(D[n][1])}', f'Historia {k + 3} · {D[n][2]} {D[n][3]}{note}', 1080, 1920,
+         bg(IMG + 'set-9x16-pared.jpg') + head(lines, D[n][3], 284, 92 if n == 10 else 100, 108, width=840)
+         + cwin(V916(n), 610 if n == 10 else 540, 712, 870 if n == 10 else 940, pos='center 52%') + firma(n, 1512) + logo(**S916))
+cs = [(10, 'beige'), (7, 'vinotinto'), (2, 'verde-militar')]
+stack = ''.join(win(COLOR(n, c), 120 + i * 190, 560 + i * 150, 460, 575, 'center 40%',
+                    'box-shadow:0 18px 40px rgba(35,28,24,.22)') for i, (n, c) in enumerate(cs))
+page(s, '04-colores', 'Historia 5 · EN NEGRO y tres colores más. (10 beige, 07 vinotinto, 02 verde militar)', 1080, 1920,
+     bg(IMG + 'set-9x16-pared.jpg') + head('EN NEGRO', 'y tres colores más.', 284, 112, 104, width=840)
+     + stack + micro('CADA DISEÑO TIENE LOS SUYOS', 1470) + logo(**S916))
+steps = [('1', 'Escoge el número.'), ('2', 'Escoge color y talla (S a XL) en <b style="font-weight:600">toclex.com</b>.'),
+         ('3', '¿Prefieres el chat? Escríbenos por WhatsApp y te mandamos el link de pago.')]
+lis = ''.join(f"<div style='display:flex;gap:26px;align-items:flex-start;margin-bottom:38px;text-align:left'>{sello(int(a), 56)}"
+              f"<span class='body' style='font-size:36px;padding-top:4px'>{b}</span></div>" for a, b in steps)
+page(s, '05-como-comprar', 'Historia 6 · CÓMO COMPRAR (espacio para el sticker de enlace; fijar en destacadas COMPRAR)', 1080, 1920,
+     bg(IMG + 'set-9x16-pared.jpg') + head('CÓMO', 'comprar.', 300, 150, 170, width=840)
+     + f"<div class='abs' data-chk style='left:150px;top:720px;width:790px'>{lis}</div>"
+     + micro(CIERRE, 1470, fs=13) + logo(**S916))
+
+
+def ficha(n):
+    name = D[n][1]
+    cols = ' · '.join(['NEGRO'] + [C[c].upper() for c in D[n][5]])
+    return (bg(IMG + 'set-1x1-pared.jpg')
+            + head(name, frase(n), 60, 64, 58, W=1080, width=940)
+            + win(ZOOM(n, 'espalda'), 64, 228, 468, 585, 'center 40%') + win(ZOOM(n, 'frente'), 548, 228, 468, 585, 'center 35%')
+            + micro(cols, 846, fs=14, width=940)
+            + micro('CAMISETA UNISEX · TALLAS S A XL', 884, ring=False, fs=13)
+            + f"<div class='abs' style='left:64px;bottom:58px'>{sello(n, 48)}</div>" + logo(right=64, bottom=58))
+
+
+s = piece('Catálogo de WhatsApp')
+for n in D:
+    sd = s
+    page(sd, f'{SL[n]}-1-ficha', f'{n:02d} {D[n][1]} · foto 1: ficha (espalda, frente, colores)', 1080, 1080, ficha(n))
+    page(sd, f'{SL[n]}-2-espalda', f'{n:02d} {D[n][1]} · foto 2: espalda con modelo', 1080, 1080, bg(MOD(n, 'espalda'), 'center 30%'))
+    c = first_color(n)
+    page(sd, f'{SL[n]}-3-{c}', f'{n:02d} {D[n][1]} · foto 3: camiseta {C[c].lower()}', 1080, 1080, bg(COLOR(n, c), 'center 40%'))
+
+s = piece('Marketplace y grupos de Facebook')
+for n in D:
+    c = first_color(n)
+    page(s, f'{SL[n]}-1-ficha', f'{n:02d} {D[n][1]} · 1 ficha 1:1', 1080, 1080, ficha(n))
+    page(s, f'{SL[n]}-2-espalda', f'{n:02d} {D[n][1]} · 2 espalda con modelo 1:1', 1080, 1080, bg(MOD(n, 'espalda'), 'center 30%') + logo(right=56, bottom=50))
+    page(s, f'{SL[n]}-3-frente', f'{n:02d} {D[n][1]} · 3 frente con modelo 1:1', 1080, 1080, bg(MOD(n, 'frente'), 'center 30%') + logo(right=56, bottom=50))
+    page(s, f'{SL[n]}-4-{c}', f'{n:02d} {D[n][1]} · 4 camiseta {C[c].lower()} 1:1', 1080, 1080, bg(COLOR(n, c), 'center 40%') + logo(right=56, bottom=50))
+
+s = piece('Lookbook de la sesión')
+page(s, '00-portada', 'Portada en redes · 12 CAMISETAS, cero gravedad. (reemplaza la foto 1 en Instagram y Facebook)', 1080, 1350,
+     bg(IMG + 'set-4x5-pared.jpg') + head('12 CAMISETAS,', 'cero gravedad.', 72, 84, 112)
+     + cwin(HERO45, 326, 696, 870, pos='center 30%') + micro('LOOKBOOK · NO GRAVITY', 1236) + logo(bottom=56))
+order = [(3, 'espalda'), (1, 'frente'), (10, 'espalda'), (6, 'frente'), (8, 'espalda'), (2, 'frente'),
+         (7, 'espalda'), (4, 'frente'), (9, 'espalda'), (12, 'espalda'), (5, 'espalda'), (11, 'espalda')]
+for k, (n, lado) in enumerate(order, 1):
+    extra = ' · solo en la página' if k > 10 else ''
+    page(s, f'{k:02d}-{slug(D[n][1])}-{lado}', f'Foto {k} · {n:02d} {D[n][1]} {lado}{extra}', 1080, 1350, bg(MOD(n, lado)))
+
+# =============================================================== SOSTENIMIENTO
+s = piece('Carrusel por diseño (plantilla x12)')
+for n in [10, 7, 5, 3, 2, 12, 6, 9, 11, 8, 1, 4]:
+    _, name, hd, ac, story, cols = D[n]
+    sd = f'{s}/{SL[n]}'
+    page(sd, '01-espalda', f'{n:02d} {name} · 1 espalda · {hd} {ac}', 1080, 1350,
+         bg(IMG + 'set-4x5-pared.jpg') + head(hd, ac, 76, 92, 108)
+         + cwin(ZOOM(n, 'espalda'), 318, 712, 890, pos='center 42%') + firma(n, 1244) + logo(bottom=56))
+    page(sd, '02-frente', f'{n:02d} {name} · 2 frente · ESCUDO EN el pecho.', 1080, 1350,
+         bg(IMG + 'set-4x5-pared.jpg') + head('ESCUDO EN', 'el pecho.', 76, 92, 108)
+         + cwin(ZOOM(n, 'frente'), 318, 712, 890, pos='center 35%') + firma(n, 1244) + logo(bottom=56))
+    page(sd, '03-detalle', f'{n:02d} {name} · 3 detalle de la espalda', 1080, 1350,
+         bg(IMG + f'{n:02d}-detalle.jpg') + body(story, 1066, 860, 31, light=True)
+         + firma(n, 1244, light=True) + logo(light=True, bottom=56))
+    row = ''.join(win(COLOR(n, c), 76 + i * 314, 360 + i * 70, 300, 440, 'center 42%')
+                  + f"<div class='abs micro' data-chk style='left:{76 + i * 314}px;width:300px;text-align:center;top:{360 + i * 70 + 458}px;font-size:13px'>{C[c].upper()}</div>"
+                  for i, c in enumerate(cols))
+    page(sd, '04-colores', f'{n:02d} {name} · 4 colores · EN NEGRO Y tres colores más. ({", ".join(C[c] for c in cols)})', 1080, 1350,
+         bg(IMG + 'set-4x5-pared.jpg') + head('EN NEGRO Y', 'tres colores más.', 76, 92, 108)
+         + row + firma(n, 1244) + logo(bottom=56))
+    page(sd, '05-cierre', f'{n:02d} {name} · 5 cierre · CÓMPRALA EN toclex.com', 1080, 1350,
+         bg(IMG + 'set-4x5.jpg') + head('CÓMPRALA EN', 'toclex.com', 96, 92, 132)
+         + body('o escríbenos por WhatsApp.', 368, 860, 32)
+         + micro(CIERRE, 1196, fs=13) + logo(bottom=56))
+
+s = piece('Los primeros en llevarla')
+page(s, '01-tarjeta-entrega', 'Tarjeta de entrega 1:1 · Gracias por tu compra.', 1080, 1080,
+     bg(IMG + 'set-1x1.jpg') + head('GRACIAS POR', 'tu compra.', 84, 84, 112)
+     + body('Si te tomas una foto con tu camiseta y nos etiquetas en Instagram, TikTok o Facebook, te compartimos.', 330, 800, 29)
+     + micro(CIERRE, 996, fs=12, width=600) + logo(right=64, bottom=50))
+page(s, '02-historia-invitacion', 'Historia 9:16 · ¿YA TIENES LA TUYA? Muéstranos.', 1080, 1920,
+     bg(IMG + 'set-9x16.jpg') + head(['¿YA TIENES', 'LA TUYA?'], 'Muéstranos.', 300, 104, 150, width=840)
+     + micro('ETIQUÉTANOS Y TE COMPARTIMOS', 700) + logo(**S916))
+page(s, '03-post-invitacion', 'Post 4:5 · ¿YA TIENES LA TUYA? Muéstranos.', 1080, 1350,
+     bg(IMG + 'set-4x5.jpg') + head(['¿YA TIENES', 'LA TUYA?'], 'Muéstranos.', 96, 100, 140)
+     + micro('ETIQUÉTANOS Y TE COMPARTIMOS', 1196) + logo(bottom=56))
+hueco = ("<div class='abs' data-box style='left:180px;top:580px;width:720px;height:880px;background:rgba(35,28,24,.07);"
+         "border:2px dashed rgba(35,28,24,.28);display:flex;align-items:center;justify-content:center'>"
+         "<span class='micro' style='font-size:14px;opacity:.6'><span class='ring'></span>FOTO REAL DEL CLIENTE</span></div>")
+page(s, '04-plantilla-foto-cliente', 'Plantilla 9:16 · YA TIENE la suya. (poner encima la foto real del cliente, con su permiso, y su mención)', 1080, 1920,
+     bg(IMG + 'set-9x16-pared.jpg') + head('YA TIENE', 'la suya.', 290, 120, 150, width=840) + hueco + logo(**S916))
+
+s = piece('Del boceto a la prenda')
+page(s, '01-asi-nace', 'Slide 1 · ASÍ NACE un diseño.', 1080, 1350,
+     bg(IMG + 'set-4x5-pared.jpg') + micro('FROM HERE · DE LA IDEA A LA PRENDA', 76)
+     + win(IMG + 'boceto-cohete.jpg', 76, 130, 928, 700) + head('ASÍ NACE', 'un diseño.', 884, 112, 130) + logo(bottom=56))
+page(s, '02-la-idea', 'Slide 2 · La idea', 1080, 1350,
+     bg(IMG + 'set-4x5-pared.jpg') + micro('LA IDEA', 96)
+     + body('Un cohete que despega del patio de una casa de techo de zinc, como las de los pueblos de Sucre.', 160, 880, 46, weight=400)
+     + head(None, 'De aquí para el mundo.', 520, 0, 92)
+     + cwin(IMG + 'boceto-escudo.jpg', 720, 360, 360) + logo(bottom=56))
+page(s, '03-el-arte', 'Slide 3 · El arte completo de la espalda', 1080, 1350,
+     bg(IMG + 'boceto-arte-completo.jpg') + logo(light=True, bottom=56))
+page(s, '04-la-prenda', 'Slide 4 · La lámina de la prenda', 1080, 1350, bg(LAM(3)))
+page(s, '05-idea-propia', 'Slide 5 · ¿TIENES UNA idea propia? HAZLO TUYO.', 1080, 1350,
+     bg(IMG + 'set-4x5-pared.jpg') + head('¿TIENES UNA', 'idea propia?', 72, 92, 112)
+     + cwin(MOD(3, 'frente'), 300, 640, 800, pos='center 40%')
+     + body('La diseñamos contigo. Escríbenos por WhatsApp. <b style="font-weight:600">HAZLO TUYO.</b>', 1140, 700, 27)
+     + logo(bottom=56))
+
+json.dump(jobs, open(HERE + '/jobs.json', 'w'), indent=0)
+json.dump({'pieces': manifest, 'copies': copies}, open(HERE + '/manifest.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(jobs), 'páginas +', len(copies), 'copias;', [(p['title'], len(p['assets'])) for p in manifest])

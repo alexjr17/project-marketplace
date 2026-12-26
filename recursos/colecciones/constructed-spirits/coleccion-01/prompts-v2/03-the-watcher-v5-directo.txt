@@ -1,0 +1,36 @@
+03 THE WATCHER · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): in total darkness, a hooded, gender-neutral marble statue seen FROM BEHIND stands on a single square stone block and raises an old lantern high with the right arm toward the title above. The title is carved like letters on a dark stone wall: only the part of the letters reached by the lantern light is visible in cream, and the letters fade into halftone dots and then into darkness where the light does not reach. The watcher reveals what is hidden: the light is the only light source of the scene, so the lit sides of the figure (raised arm, top of the hood, shoulders) face the lantern, and the rest of the figure falls into black.
+TYPOGRAPHY of the back (spell exactly):
+1. The word "THE" in small bold condensed capitals, cream, centered just above the title.
+2. Title "WATCHER" in huge bold condensed sans-serif capitals across the upper part of the back design, lit in cream near the lantern and fading into round halftone dots toward its far left and right ends.
+3. The word "beyond" in an elegant bold italic serif, cobalt, placed under the title on the right.
+4. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+5. A vertical line of small bold capitals on the right side of the back design, top to bottom: "03 / 12  COLLECTION 01".
+6. At the bottom, centered, two short lines of small bold capitals in cream: "THE SURFACE IS ONLY WHERE" and "THE STORY BEGINS."; under them, one line of bold capitals in cobalt: "PERCEPTION BEYOND THE SURFACE".
+7. A small solid lime circle seal with "03" cut out in black, on the front face of the stone block under the figure's feet.
+THE FIGURE: a calm, upright, gender-neutral marble figure (androgynous slim-athletic build, neither clearly male nor female, no visible muscles or curves that define a gender) seen strictly from behind, wearing an oversized hoodie carved in marble with the deep hood up and a long draped cloak over it; NO face, NO eyes and no facial features visible at any point. Feet planted on the block; correct anatomy for holding a lantern overhead.
+THE HALO: the lantern light drawn as one clean, perfectly round cobalt disc made only of round halftone dots, centered on the lantern (dense at the center, smaller toward its edge), with a few straight cobalt rays reaching the title.
+THE SPARK: the small flame inside the lantern, solid lime, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. The old lantern alone, seen from the front, with the solid lime flame inside and a small round cobalt halftone disc of light behind it.
+2. Under it, "THE WATCHER" in bold condensed sans-serif capitals on one line, cream, as wide as the lantern's light disc.
+3. Under it, one very short line of bold capitals in cobalt: "LOOK AGAIN."
+4. A small solid lime circle with "03" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for the folds of the hood and cloak, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the stone block and the hem of the cloak dissolve into a halftone fade toward the bottom text, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: faces, eyes or facial features anywhere, owls, skulls; logos or brand names; graffiti or paint drips; manga or anime style; mockups, t-shirts, people wearing clothes; frames or rectangles; landscape or buildings; copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

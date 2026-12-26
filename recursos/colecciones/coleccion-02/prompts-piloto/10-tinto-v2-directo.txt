@@ -1,0 +1,30 @@
+10 TINTO · NO GRAVITY · v2 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA: SIN REFERENCIA (no adjuntar nada de la 01 ni los pilotos v1 del astronauta).
+Protagonista: un pocillo de café · Encuadre: bodegón centrado · Tipografía: C, serif suave de los 70 · Tintas: crema + mandarina + violeta eléctrico.
+Relación texto-imagen: el título sigue la curva del plato; el vapor es la galaxia.
+Pecho: el pocillo con una espiral pequeña de vapor · TINTO.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration: flat shapes, bold confident cream outlines and volume shaded with solid parallel carved lines like a woodcut, never with dots. Warm, cozy and dreamy. Only three flat ink colors on black: cream (#F4EEDF), tangerine (#F07A2B) and electric violet (#7A5CFF).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a still life. A classic small enamel coffee cup (a Colombian "pocillo") sits on its saucer in the lower part of the design, filled with hot black coffee. From the coffee, the steam rises in three thick ribbons that twist together and open, in the upper half of the design, into a large spiral galaxy: inside the spiral float a few small round planets, one ringed planet and several four-pointed stars. The galaxy is born from the coffee: the steam ribbons connect the cup to the spiral without any break. A tiny crescent moon rests on the rim of the saucer like a sugar cube.
+TYPOGRAPHY of the back (spell exactly, only these two texts):
+1. Under the saucer, the title "TINTO" in a heavy, soft, rounded 1970s serif typeface (warm and chunky like a vintage book cover), cream, gently curved following the ellipse of the saucer.
+2. Under the title, one line of small bold monospaced capitals, cream: "FUEL FOR DREAMS".
+THE OBJECT: the cup and saucer in cream with violet carved shading and a tangerine band around the rim of the cup; the coffee surface as a black ellipse with one cream highlight.
+THE SCENE: the steam ribbons in cream with carved line shading; the galaxy spiral arms in solid electric violet with cream carved edges; the planets in tangerine and violet; the stars cream.
+THE ACCENT: the tangerine band of the cup and the largest tangerine planet at the center of the galaxy.
+
+RIGHT SIDE, the CHEST design: a small simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. The same pocillo on its saucer, seen from the side, with a single small cream steam ribbon that curls into a tiny violet spiral with one tangerine dot-planet.
+2. Under it, "TINTO" in the same heavy soft 1970s serif, cream.
+Nothing else. Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details.
+
+RENDERING (both designs): flat poster illustration, crisp solid edges everywhere, open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows around it and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, crisp and legible; no other words, letters or numbers anywhere.
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle or star dust; every line bold (never hairline), every star and small detail at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: astronauts, space suits or helmets; people or hands; table, kitchen or background scenery; coffee brand logos, coffee beans mascots or any brand names; the words "COLLECTION" or any series numbers; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.

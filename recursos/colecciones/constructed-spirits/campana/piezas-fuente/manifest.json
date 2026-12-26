@@ -1,0 +1,623 @@
+{
+ "pieces": [
+  {
+   "title": "Teaser 1 · La grieta",
+   "assets": [
+    {
+     "file": "teaser-1-la-grieta/01-teaser.jpg",
+     "label": "Post 4:5 · ¿QUÉ TE construye a ti?"
+    }
+   ]
+  },
+  {
+   "title": "Teaser 2 · La luz",
+   "assets": [
+    {
+     "file": "teaser-2-la-luz/01-teaser.jpg",
+     "label": "Post 4:5 · UNA VIRTUD en cada detalle."
+    },
+    {
+     "file": "teaser-2-la-luz/02-estado-whatsapp.jpg",
+     "label": "Estado de WhatsApp 9:16"
+    }
+   ]
+  },
+  {
+   "title": "Historias de cuenta regresiva",
+   "assets": [
+    {
+     "file": "historias-de-cuenta-regresiva/01-manana.jpg",
+     "label": "Historia 1 · MAÑANA. (espacio para el sticker de cuenta regresiva)"
+    },
+    {
+     "file": "historias-de-cuenta-regresiva/02-pedestal.jpg",
+     "label": "Historia 2 · Mañana salen las 12 virtudes."
+    },
+    {
+     "file": "historias-de-cuenta-regresiva/03-preguntas.jpg",
+     "label": "Historia 3 · ¿Qué te construye a ti? (espacio para la caja de preguntas)"
+    },
+    {
+     "file": "historias-de-cuenta-regresiva/04-estado-whatsapp.jpg",
+     "label": "Estado de WhatsApp · Mañana sale en toclex.com"
+    }
+   ]
+  },
+  {
+   "title": "Portada web de la colección",
+   "assets": [
+    {
+     "file": "portada-web-de-la-coleccion/01-portada-16x9.jpg",
+     "label": "Banner web 16:9 · 2560×1440"
+    },
+    {
+     "file": "portada-web-de-la-coleccion/02-portada-movil-4x5.jpg",
+     "label": "Recorte móvil 4:5 · 1080×1350"
+    }
+   ]
+  },
+  {
+   "title": "Carrusel Los 12",
+   "assets": [
+    {
+     "file": "carrusel-los-12/01-portada.jpg",
+     "label": "Slide 1 · Portada: 12 VIRTUDES para llevar puestas."
+    },
+    {
+     "file": "carrusel-los-12/02-the-signature.jpg",
+     "label": "Slide 2 · THE SIGNATURE"
+    },
+    {
+     "file": "carrusel-los-12/03-ascend.jpg",
+     "label": "Slide 3 · ASCEND"
+    },
+    {
+     "file": "carrusel-los-12/04-the-watcher.jpg",
+     "label": "Slide 4 · THE WATCHER"
+    },
+    {
+     "file": "carrusel-los-12/05-the-guardian.jpg",
+     "label": "Slide 5 · THE GUARDIAN"
+    },
+    {
+     "file": "carrusel-los-12/06-rooted.jpg",
+     "label": "Slide 6 · ROOTED"
+    },
+    {
+     "file": "carrusel-los-12/07-unfinished.jpg",
+     "label": "Slide 7 · UNFINISHED"
+    },
+    {
+     "file": "carrusel-los-12/08-boundary.jpg",
+     "label": "Slide 8 · BOUNDARY"
+    },
+    {
+     "file": "carrusel-los-12/09-mended.jpg",
+     "label": "Slide 9 · MENDED"
+    },
+    {
+     "file": "carrusel-los-12/10-kindred.jpg",
+     "label": "Slide 10 · KINDRED"
+    },
+    {
+     "file": "carrusel-los-12/11-signal.jpg",
+     "label": "Slide 11 · SIGNAL"
+    },
+    {
+     "file": "carrusel-los-12/12-leap.jpg",
+     "label": "Slide 12 · LEAP"
+    },
+    {
+     "file": "carrusel-los-12/13-horizon.jpg",
+     "label": "Slide 13 · HORIZON"
+    }
+   ]
+  },
+  {
+   "title": "Historias del lanzamiento",
+   "assets": [
+    {
+     "file": "historias-del-lanzamiento/01-hoy.jpg",
+     "label": "Historia 1 · HOY."
+    },
+    {
+     "file": "historias-del-lanzamiento/02-mended.jpg",
+     "label": "Historia 3 · MENDED de espalda (espacio para la encuesta ¿La llevarías?)"
+    },
+    {
+     "file": "historias-del-lanzamiento/03-rooted.jpg",
+     "label": "Historia 4 · ROOTED de espalda"
+    },
+    {
+     "file": "historias-del-lanzamiento/04-leap.jpg",
+     "label": "Historia 5 · LEAP de espalda"
+    },
+    {
+     "file": "historias-del-lanzamiento/05-como-comprar.jpg",
+     "label": "Historia 6 · CÓMO COMPRAR (espacio para el sticker de enlace; fijar en destacadas COMPRAR)"
+    }
+   ]
+  },
+  {
+   "title": "Catálogo de WhatsApp",
+   "assets": [
+    {
+     "file": "catalogo-de-whatsapp/01-the-signature.jpg",
+     "label": "THE SIGNATURE · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/02-ascend.jpg",
+     "label": "ASCEND · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/03-the-watcher.jpg",
+     "label": "THE WATCHER · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/04-the-guardian.jpg",
+     "label": "THE GUARDIAN · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/05-rooted.jpg",
+     "label": "ROOTED · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/06-unfinished.jpg",
+     "label": "UNFINISHED · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/07-boundary.jpg",
+     "label": "BOUNDARY · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/08-mended.jpg",
+     "label": "MENDED · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/09-kindred.jpg",
+     "label": "KINDRED · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/10-signal.jpg",
+     "label": "SIGNAL · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/11-leap.jpg",
+     "label": "LEAP · catálogo 1:1"
+    },
+    {
+     "file": "catalogo-de-whatsapp/12-horizon.jpg",
+     "label": "HORIZON · catálogo 1:1"
+    }
+   ]
+  },
+  {
+   "title": "Marketplace y grupos de Facebook",
+   "assets": [
+    {
+     "file": "marketplace-y-grupos-de-facebook/01-the-signature-espalda.jpg",
+     "label": "THE SIGNATURE · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/01-the-signature-frente.jpg",
+     "label": "THE SIGNATURE · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/02-ascend-espalda.jpg",
+     "label": "ASCEND · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/02-ascend-frente.jpg",
+     "label": "ASCEND · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/03-the-watcher-espalda.jpg",
+     "label": "THE WATCHER · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/03-the-watcher-frente.jpg",
+     "label": "THE WATCHER · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/04-the-guardian-espalda.jpg",
+     "label": "THE GUARDIAN · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/04-the-guardian-frente.jpg",
+     "label": "THE GUARDIAN · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/05-rooted-espalda.jpg",
+     "label": "ROOTED · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/05-rooted-frente.jpg",
+     "label": "ROOTED · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/06-unfinished-espalda.jpg",
+     "label": "UNFINISHED · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/06-unfinished-frente.jpg",
+     "label": "UNFINISHED · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/07-boundary-espalda.jpg",
+     "label": "BOUNDARY · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/07-boundary-frente.jpg",
+     "label": "BOUNDARY · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/08-mended-espalda.jpg",
+     "label": "MENDED · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/08-mended-frente.jpg",
+     "label": "MENDED · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/09-kindred-espalda.jpg",
+     "label": "KINDRED · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/09-kindred-frente.jpg",
+     "label": "KINDRED · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/10-signal-espalda.jpg",
+     "label": "SIGNAL · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/10-signal-frente.jpg",
+     "label": "SIGNAL · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/11-leap-espalda.jpg",
+     "label": "LEAP · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/11-leap-frente.jpg",
+     "label": "LEAP · frente 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/12-horizon-espalda.jpg",
+     "label": "HORIZON · espalda 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/12-horizon-frente.jpg",
+     "label": "HORIZON · frente 1:1"
+    }
+   ]
+  },
+  {
+   "title": "Lookbook de la sesión",
+   "assets": [
+    {
+     "file": "lookbook-de-la-sesion/00-portada.jpg",
+     "label": "Portada en redes · 12 VIRTUDES, puestas. (reemplaza la foto 1 en Instagram y Facebook)"
+    },
+    {
+     "file": "lookbook-de-la-sesion/01-the-signature-espalda.jpg",
+     "label": "Foto 1 · THE SIGNATURE espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/02-ascend-frente.jpg",
+     "label": "Foto 2 · ASCEND frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/03-leap-espalda.jpg",
+     "label": "Foto 3 · LEAP espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/04-rooted-frente.jpg",
+     "label": "Foto 4 · ROOTED frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/05-mended-espalda.jpg",
+     "label": "Foto 5 · MENDED espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/06-unfinished-frente.jpg",
+     "label": "Foto 6 · UNFINISHED frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/07-kindred-espalda.jpg",
+     "label": "Foto 7 · KINDRED espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/08-the-guardian-frente.jpg",
+     "label": "Foto 8 · THE GUARDIAN frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/09-boundary-espalda.jpg",
+     "label": "Foto 9 · BOUNDARY espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/10-horizon-espalda.jpg",
+     "label": "Foto 10 · HORIZON espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/11-the-watcher-espalda.jpg",
+     "label": "Foto 11 · THE WATCHER espalda · solo en la página"
+    },
+    {
+     "file": "lookbook-de-la-sesion/12-signal-espalda.jpg",
+     "label": "Foto 12 · SIGNAL espalda · solo en la página"
+    }
+   ]
+  },
+  {
+   "title": "Carrusel por diseño (plantilla x12)",
+   "assets": [
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/01-espalda.jpg",
+     "label": "THE SIGNATURE · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/02-frente.jpg",
+     "label": "THE SIGNATURE · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/03-detalle.jpg",
+     "label": "THE SIGNATURE · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/04-lamina.jpg",
+     "label": "THE SIGNATURE · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/05-cierre.jpg",
+     "label": "THE SIGNATURE · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-mended/01-espalda.jpg",
+     "label": "MENDED · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-mended/02-frente.jpg",
+     "label": "MENDED · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-mended/03-detalle.jpg",
+     "label": "MENDED · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-mended/04-lamina.jpg",
+     "label": "MENDED · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-mended/05-cierre.jpg",
+     "label": "MENDED · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-leap/01-espalda.jpg",
+     "label": "LEAP · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-leap/02-frente.jpg",
+     "label": "LEAP · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-leap/03-detalle.jpg",
+     "label": "LEAP · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-leap/04-lamina.jpg",
+     "label": "LEAP · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-leap/05-cierre.jpg",
+     "label": "LEAP · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-rooted/01-espalda.jpg",
+     "label": "ROOTED · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-rooted/02-frente.jpg",
+     "label": "ROOTED · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-rooted/03-detalle.jpg",
+     "label": "ROOTED · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-rooted/04-lamina.jpg",
+     "label": "ROOTED · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-rooted/05-cierre.jpg",
+     "label": "ROOTED · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-ascend/01-espalda.jpg",
+     "label": "ASCEND · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-ascend/02-frente.jpg",
+     "label": "ASCEND · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-ascend/03-detalle.jpg",
+     "label": "ASCEND · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-ascend/04-lamina.jpg",
+     "label": "ASCEND · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-ascend/05-cierre.jpg",
+     "label": "ASCEND · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/01-espalda.jpg",
+     "label": "UNFINISHED · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/02-frente.jpg",
+     "label": "UNFINISHED · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/03-detalle.jpg",
+     "label": "UNFINISHED · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/04-lamina.jpg",
+     "label": "UNFINISHED · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/05-cierre.jpg",
+     "label": "UNFINISHED · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-kindred/01-espalda.jpg",
+     "label": "KINDRED · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-kindred/02-frente.jpg",
+     "label": "KINDRED · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-kindred/03-detalle.jpg",
+     "label": "KINDRED · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-kindred/04-lamina.jpg",
+     "label": "KINDRED · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-kindred/05-cierre.jpg",
+     "label": "KINDRED · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-horizon/01-espalda.jpg",
+     "label": "HORIZON · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-horizon/02-frente.jpg",
+     "label": "HORIZON · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-horizon/03-detalle.jpg",
+     "label": "HORIZON · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-horizon/04-lamina.jpg",
+     "label": "HORIZON · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-horizon/05-cierre.jpg",
+     "label": "HORIZON · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/01-espalda.jpg",
+     "label": "THE WATCHER · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/02-frente.jpg",
+     "label": "THE WATCHER · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/03-detalle.jpg",
+     "label": "THE WATCHER · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/04-lamina.jpg",
+     "label": "THE WATCHER · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/05-cierre.jpg",
+     "label": "THE WATCHER · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/01-espalda.jpg",
+     "label": "THE GUARDIAN · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/02-frente.jpg",
+     "label": "THE GUARDIAN · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/03-detalle.jpg",
+     "label": "THE GUARDIAN · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/04-lamina.jpg",
+     "label": "THE GUARDIAN · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/05-cierre.jpg",
+     "label": "THE GUARDIAN · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-boundary/01-espalda.jpg",
+     "label": "BOUNDARY · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-boundary/02-frente.jpg",
+     "label": "BOUNDARY · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-boundary/03-detalle.jpg",
+     "label": "BOUNDARY · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-boundary/04-lamina.jpg",
+     "label": "BOUNDARY · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-boundary/05-cierre.jpg",
+     "label": "BOUNDARY · 5 cierre"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-signal/01-espalda.jpg",
+     "label": "SIGNAL · 1 espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-signal/02-frente.jpg",
+     "label": "SIGNAL · 2 frente"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-signal/03-detalle.jpg",
+     "label": "SIGNAL · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-signal/04-lamina.jpg",
+     "label": "SIGNAL · 4 lámina de la prenda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-signal/05-cierre.jpg",
+     "label": "SIGNAL · 5 cierre"
+    }
+   ]
+  },
+  {
+   "title": "Del boceto a la prenda",
+   "assets": [
+    {
+     "file": "del-boceto-a-la-prenda/01-asi-nace.jpg",
+     "label": "Slide 1 · ASÍ NACE un diseño."
+    },
+    {
+     "file": "del-boceto-a-la-prenda/02-la-idea.jpg",
+     "label": "Slide 2 · La idea"
+    },
+    {
+     "file": "del-boceto-a-la-prenda/03-el-arte.jpg",
+     "label": "Slide 3 · El arte de la espalda"
+    },
+    {
+     "file": "del-boceto-a-la-prenda/04-la-prenda.jpg",
+     "label": "Slide 4 · La lámina de la prenda"
+    },
+    {
+     "file": "del-boceto-a-la-prenda/05-hazlo-tuyo.jpg",
+     "label": "Slide 5 · ¿Tienes una idea propia? HAZLO TUYO."
+    }
+   ]
+  }
+ ]
+}

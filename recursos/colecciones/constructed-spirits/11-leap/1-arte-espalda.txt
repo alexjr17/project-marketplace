@@ -1,0 +1,9 @@
+ARTE DE ESPALDA — 11 / 12 · LEAP
+
+El ARCHIVO MAESTRO de esta pieza es el SVG vectorial generado en local (`salida/v2/1-espalda-adulto-M.svg`, con `tools/build_lote1.py`). NO hace falta un generador externo.
+Este prompt solo sirve para explorar una variante o para rehacer el arte si se pierde el script.
+
+Recraft (Vector illustration), SVG, 1:1, one image only.
+Pure typography: the word LEAP in a condensed grotesk (Oswald Medium), full width, #F4F3EE, standing on a 3 mm #737373 ground line that is cut exactly under the space between E and A. Large empty space above.
+Exact flat inks on a solid #1D1D1D background: #F4F3EE, #737373.
+Strict print rules: flat opaque spot inks only, hard vector edges, no gradients, no halftones, no textures, no grain, no glow, no shadows, no mockup, no fabric. Minimum line 1.4 mm at 30 cm wide. Do NOT draw any logo, icon mark, brand mark or signature. Do NOT write any text: typography is added later in vector by a person.

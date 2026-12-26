@@ -1,0 +1,20 @@
+02 ASCEND · GPT Image 2.6 Sunburst · Vertical 2:3 (1024x1536, retrato) · 2K · High · 1 imagen · v2: semitono primero + halo cobalto
+Adjuntar como imagen de referencia la pieza piloto 06 v2 aprobada y añadir al final: "Same artist, same engraving technique, line weight, light and palette as the reference image."
+Se pega TODO el bloque en inglés. El texto lo compone el director: la imagen no lleva ninguna letra.
+Chispa lima de esta pieza: una grieta brillante en la mano que agarra
+---
+PORTRAIT ORIENTATION, vertical 2:3 (1024x1536), taller than wide. Artwork for a direct-to-film print on the back of a black oversize t-shirt and hoodie. Pure flat black background (#000000).
+
+SUBJECT: a muscular classical marble athlete climbing out of the top of a broken Doric column, one hand gripping the edge of the capital, the other arm reaching upward, body in tension, head tilted up looking higher; the column below is cracked and ends in broken rubble. Contemporary streetwear detail: modern running shorts and high-top sneakers, all carved in marble. The face is original and contemporary, not a copy of any famous statue.
+
+RENDERING, HALFTONE FIRST (same artist for the whole collection): a bold commercial streetwear illustration of a marble statue, printed in one cream ink (#F4F3EE) on black. Strong confident outlines and a few engraved lines for folds and muscles, but the volume is built mainly with COARSE ROUND HALFTONE DOTS, not with dense hatching: highlights are solid cream, mid tones are large separated dots, shadows are small dots and open black. At least 45 percent of the figure area lets the black shirt show through. The lower third of the figure and all outer edges dissolve into a halftone fade (dots getting smaller and further apart until they disappear into the black), so the print breathes. No gray tones: only cream dots and lines on black.
+
+THE HALO (collection signature): one large flat cobalt blue (#3A62F0) halftone disc behind the head and shoulders, dense dots at its center becoming smaller toward its edge, partly hidden by the figure.
+THE SPIRIT (accent): marble dust and small chips falling from the climbing figure down along the column, as a cascade of cobalt dust and halftone dots. Painted in flat cobalt blue ink, solid where dense and breaking into round cobalt halftone dots at its ends. Cobalt never colors the stone.
+THE SPARK: a thin glowing crack across the knuckles of the gripping hand. It is the only lime green (#ACCF4D) element, small and flat.
+
+COMPOSITION: the column is vertical and centered; the climber's reaching hand rises into the upper area. Strong, simple, iconic silhouette that reads from three meters away. The figure fills about 65 percent of the canvas height in the lower-middle area. Keep the top 22 percent mostly empty black (only the top of the head or the halo may rise into it) for a large title placed behind the figure, and a clean empty black band in the bottom 15 percent for text. Everything stays inside the canvas with at least 6 percent margin; nothing touches or is cut by the edges, nothing crosses from side to side.
+
+DTF PRINT RULES: exactly three flat ink colors on black (cream, cobalt, lime); halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm at a 30 cm print width; no gradients, no gray, no airbrush, no glow, no blur, no soft shadows, no noise or grain specks; no large solid cream areas bigger than a palm.
+
+DO NOT INCLUDE: any text, letters, numbers, signatures or logos; frames, borders, panels or a rectangle behind the subject; ground plane, horizon line or landscape outside the subject; graffiti, paint drips, manga or anime style; copies of famous statues (no Michelangelo's David); brand names or logos on clothing.

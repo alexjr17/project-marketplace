@@ -1,0 +1,31 @@
+11 LEAP · GPT Image 2.6 Sunburst · v4 (estilo aprobado + lógica narrativa) · 2K · High · 1 imagen
+FORMATO: el prompt no controla la proporción. Antes de generar, en el nodo de imagen hay que elegir la proporción 2:3 o vertical/portrait (1024x1536). Si la opción no aparece, avisar.
+Sin referencia, o con la imagen 11 v3 (28.png) como referencia de estilo, con la frase final indicada abajo.
+---
+PORTRAIT ORIENTATION, vertical 2:3 (1024x1536), taller than wide. A complete, finished streetwear back-print graphic for a black oversize t-shirt and hoodie, designed for direct-to-film printing. Pure flat black background (#000000). Only three flat ink colors on black: cream (#F4F3EE), cobalt blue (#3A62F0) and a tiny touch of lime green (#ACCF4D).
+
+THE STORY (it must make physical sense): a young marble statue jumps from the pedestal it was carved on toward the title. The push-off foot is still touching the top edge of a square stone pedestal at the lower left; the pedestal cracks and breaks under that foot because of the force of the jump. The body flies in a clear diagonal arc toward the upper right, and the leading hand is just about to grab the bottom edge of the letter "P" of the title: the title is the destination of the jump. The other arm swings back for balance. The fragments of the broken pedestal fall down and backward, away from the jump direction.
+
+TYPOGRAPHY (spell every word exactly as written, all in English, crisp and legible, no other words anywhere):
+1. Title "LEAP" in huge bold condensed sans-serif capitals, cream, about 85 percent of the canvas width, across the top, slightly worn like chipped stone. The statue's head and leading arm pass in front of the letters "A" and "P"; the leading hand reaches the bottom edge of the "P".
+2. The word "jump" in an elegant bold italic serif, cobalt, placed under the title on the right, along the direction of the jump.
+3. A vertical line of small bold capitals along the left side, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals along the right side, top to bottom: "11 / 12  COLLECTION 01".
+5. Near the bottom, centered, two short lines of small bold sans-serif capitals in cream: "READY IS A FEELING THAT ARRIVES" and "AFTER YOU JUMP."
+6. Under them, one line of bold capitals in cobalt: "BEFORE YOU FEEL READY".
+7. A small solid lime circle seal with "11" cut out in black, placed on the front face of the pedestal like a stamp.
+
+THE FIGURE: young classical marble statue with an original contemporary face and a short modern fade haircut (not curly hair, not resembling Michelangelo's David or any famous statue), bare torso, track pants and sneakers carved in marble. Anatomy and balance correct for a real jump.
+
+RENDERING, HALFTONE FIRST (the approved style): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for folds and muscles, volume built mainly with coarse round halftone dots: highlights solid cream, mid tones large separated dots, shadows small dots and open black. At least 45 percent of the figure lets the black shirt show through. The pedestal and the lower part dissolve into a halftone fade toward the bottom text, so the print breathes.
+
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots (dense at the center, smaller toward its edge, with a crisp circular outline of dots, no soft cloud, no airbrush), behind the figure's torso, partly hidden by the figure and the title.
+THE SPIRIT: the broken pedestal fragments as flat cobalt shards with clean edges, a few of them breaking into round cobalt dots as they fall.
+THE SPARK: a small, sharp lime star-shaped spark exactly at the point where the push-off foot leaves the pedestal; flat color, no glow.
+
+COMPOSITION: title at top, the jump arc in the middle from lower left to upper right, text block at the bottom. One compact vertical graphic with at least 6 percent black margin on every side; nothing touches or is cut by the edges, nothing crosses from side to side, no frame, no box, no panel.
+
+DTF PRINT RULES: flat colors only; no gradients, no airbrush spray, no glow, no blur, no soft clouds, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm at a 30 cm print width.
+
+DO NOT INCLUDE: any text other than the seven items above; logos or brand names; graffiti lettering or paint drips; manga or anime style; frames, borders or rectangles; ground line or landscape; column capitals or ruins without function; copies of famous statues.
+(Si se adjunta 28.png como referencia, añadir: "Keep the same typography layout, halftone style and colors as the reference image, but fix the story as described.")

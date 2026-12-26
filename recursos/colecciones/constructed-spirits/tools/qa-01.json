@@ -1,0 +1,116 @@
+{
+ "1-espalda-adulto-M-PROVISIONAL": {
+  "px": "3543x4390",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#737373": 73.32,
+   "#ACCF4D": 15.83,
+   "#F4F3EE": 10.85
+  },
+  "perdida_con_trazo_1.0mm_%": 0.816
+ },
+ "1-espalda-adulto-M-PROVISIONAL-clara": {
+  "px": "3543x4390",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 10.85,
+   "#737373": 73.32,
+   "#ACCF4D": 15.83
+  },
+  "perdida_con_trazo_1.0mm_%": 0.816
+ },
+ "1-espalda-infantil-14-PROVISIONAL": {
+  "px": "2953x3554",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#737373": 76.29,
+   "#ACCF4D": 14.05,
+   "#F4F3EE": 9.66
+  },
+  "perdida_con_trazo_1.0mm_%": 0.255
+ },
+ "1-espalda-infantil-14-PROVISIONAL-clara": {
+  "px": "2953x3554",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 9.66,
+   "#737373": 76.29,
+   "#ACCF4D": 14.05
+  },
+  "perdida_con_trazo_1.0mm_%": 0.255
+ },
+ "1-espalda-infantil-12-PROVISIONAL": {
+  "px": "2598x3147",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#737373": 76.58,
+   "#ACCF4D": 13.89,
+   "#F4F3EE": 9.54
+  },
+  "perdida_con_trazo_1.0mm_%": 0.258
+ },
+ "1-espalda-infantil-12-PROVISIONAL-clara": {
+  "px": "2598x3147",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 9.54,
+   "#737373": 76.58,
+   "#ACCF4D": 13.89
+  },
+  "perdida_con_trazo_1.0mm_%": 0.258
+ },
+ "2-frente-20cm-alto": {
+  "px": "1449x2340",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#ACCF4D": 13.26,
+   "#F4F3EE": 86.74
+  },
+  "perdida_con_trazo_1.0mm_%": 0.136
+ },
+ "2-frente-20cm-alto-clara": {
+  "px": "1449x2340",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 86.74,
+   "#ACCF4D": 13.26
+  },
+  "perdida_con_trazo_1.0mm_%": 0.136
+ },
+ "3-emblema-pecho-10cm-alto": {
+  "px": "731x1181",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#ACCF4D": 13.28,
+   "#F4F3EE": 86.72
+  },
+  "perdida_con_trazo_1.0mm_%": 0.105
+ },
+ "3-emblema-pecho-10cm-alto-clara": {
+  "px": "731x1181",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 86.72,
+   "#ACCF4D": 13.28
+  },
+  "perdida_con_trazo_1.0mm_%": 0.105
+ },
+ "4-emblema-gorra-5_5cm-alto": {
+  "px": "402x650",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#ACCF4D": 13.23,
+   "#F4F3EE": 86.77
+  },
+  "perdida_con_trazo_1.0mm_%": 0.094
+ },
+ "4-emblema-gorra-5_5cm-alto-clara": {
+  "px": "402x650",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 86.77,
+   "#ACCF4D": 13.23
+  },
+  "perdida_con_trazo_1.0mm_%": 0.094
+ }
+}

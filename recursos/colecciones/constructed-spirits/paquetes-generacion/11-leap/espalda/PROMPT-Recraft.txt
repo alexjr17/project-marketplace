@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the BACK illustration (the main artwork of the t-shirt).
+Two massive brutalist concrete platforms (rooftop edges) separated by a wide empty gap high above a city that is only suggested far below by a few long horizontal lines. A single human figure, drawn as a simple flat silhouette with NO face and no details, is caught in mid-leap over the gap, body stretched, arms reaching forward, already past the middle. The landing platform is lower and to the right, making one long diagonal of motion from lower-left to upper-right. Lots of empty dark air around the figure. The scene runs to the edges of the square.
+Color roles: - #F4F3EE Off White: the leaping figure and the lit tops of the two platforms. - #737373 Graphite: the vertical faces of the platforms and a few long horizontal lines of the distant city far below. (No third color: this piece uses only two inks.)
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: facial features, superhero poses, capes, motion blur, speed lines, parachutes, cliffs with sea, sunsets.

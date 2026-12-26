@@ -1,0 +1,31 @@
+IMAGE 1 is the STYLE REFERENCE ("THE SIGNATURE", the approved piece of this collection). Copy its illustration style exactly: flat-ink modernist editorial poster art; bold, simplified, recognizable objects with real volume; clear foreground, midground and background with overlapping planes; light and shadow built ONLY from flat planes of color with hard clean edges (a lit face, a mid face and a deep shadow); an elegant interplay of sweeping curves against straight architectural lines; generous negative space; calm, premium, gallery-poster mood.
+Do NOT copy image 1's subject, its pen, its ribbon, its frame, its text or its green colors.
+
+IMAGE 2 is the EXACT PALETTE. Use only these flat colors:
+- Background #1D1D1D everywhere nothing is painted (it is the black t-shirt; deep shadows ARE this background).
+- #F4F3EE Off White
+- #737373 Graphite Gray
+- #ACCF4D Elegant Lime
+
+TASK: create the BACK illustration (the main artwork of the t-shirt) for piece 04 / 12 "THE GUARDIAN" of the collection CONSTRUCTED SPIRITS.
+Format: ONE square image, 1:1, 1024 x 1024 (or larger), no border.
+
+SCENE:
+A massive round stone arch with real volume, seen in a slight three-quarter view, standing on a ground line. Seven thick chamfered voussoirs with clean joints between them; the central keystone slightly taller. Stepped stone buttresses at both feet. OUTSIDE the arch: wind and rain as bold parallel diagonal strokes coming from the upper left that stop exactly at the arch's outline. INSIDE, sheltered in the calm dark chamber: a small simple oil lamp on a low stone plinth, its flame a still, upright teardrop. Pressure outside, stillness inside. Serene and monumental.
+
+COLOR ROLES:
+- #F4F3EE Off White: the lit front faces of the stones and the small still flame.
+- #737373 Graphite: the chamfered side faces of the stones, the buttresses, the lamp, the plinth, the rain/wind strokes.
+- #ACCF4D Elegant Lime: ONLY the keystone (about 5-8 % of the painted area).
+
+PRINT RULES (this will be printed by DTF on a t-shirt at 30 cm wide, so it must survive printing and washing):
+- Flat opaque solid colors only, hard crisp vector-like edges. NO gradients, NO airbrush, NO glow, NO soft shadows, NO halftone dots, NO grain, NO noise, NO paper texture, NO brush texture.
+- Texture is only allowed as bold parallel hatching lines (each line and each gap at least as thick as 1/250 of the image width) or as clean gaps between stones/boards.
+- Every line and every detail must be bold: nothing thinner than 1/220 of the image width; no hairlines; tapered tips end in a blunt cut, never a needle point; no tiny isolated dots.
+- Break big solid areas with gaps, joints or shadow so no single flat shape is huge.
+- NO text, letters, numbers or signatures anywhere. NO logo, NO icon mark, NO frame or border (the layout and text are added afterwards).
+- No mockup, no t-shirt, no fabric, no photo realism, no 3D render look.
+
+AVOID: crosses, churches, tombstones, shields, swords, lions, armor, aggressive shapes, people.
+
+Before answering, check: only the listed colors on a #1D1D1D background; no text at all; bold lines; flat hard-edged shapes; it looks like the same artist as image 1.

@@ -110,6 +110,10 @@ El dueño rechazó las fotos de catálogo de pie con luz pareja ("planas, poco d
 - **Formato:** 4:5 en 2K (~1790×2240). De ahí recortas el 9:16 sin gastar más.
 - Las mismas personas, el mismo set y la misma luz en todos los diseños de una colección.
 
+## Libertad creativa (regla del dueño)
+
+Eres el experto. Las correcciones del dueño marcan el mínimo, no el techo. No te quedes en arreglar justo lo que señaló: en cada pieza y en cada corrección, lleva el tema de la colección más lejos. Por ejemplo, en NO GRAVITY los elementos del arte se escapan de la camiseta y flotan por el set, y la prenda sube como sin peso. Propón 2 o 3 versiones audaces, elige la mejor con criterio de director de arte y explica por qué en una línea. El límite es el estándar: proporción, arte completo y exacto, nada cortado y la marca.
+
 ## Proporción y uso del espacio (regla del dueño, en TODA imagen y video)
 
 El dueño revisa en el celular. Una pieza se ve en el feed a unos 360 px de ancho; si ahí no se lee la prenda, la pieza falla aunque en grande se vea bonita. En NO GRAVITY (dic-2026) las maquetas y las láminas salieron con el producto pequeño y medio lienzo de piso vacío, y el dueño las devolvió.
@@ -120,6 +124,7 @@ El dueño revisa en el celular. Una pieza se ve en el feed a unos 360 px de anch
 - **El titular tiene peso.** Va grande y cerca de la imagen. Si gana fuerza, puede apoyarse sobre la foto. Los textos pequeños (medidas, notas) van pegados a lo que describen.
 - **Nada tapa lo que se vende.** El arte de la espalda y el escudo del pecho se ven completos y nítidos, sin otra foto encima.
 - **En video:** los planos abiertos duran un instante y la cámara se acerca enseguida a la prenda. La mayor parte del tiempo, la prenda ocupa del 65 al 80 % del ancho.
+- **Cuando se revela un diseño, se entiende.** El arte que se muestra va completo, con margen dentro de su círculo o marco. Los recortes de detalle son solo para los teasers (antes de revelar) o para piezas rotuladas «detalle». El frente se enseña con la foto real del pecho, nunca con una tarjeta suelta que no se sabe qué es. Si el escudo se amplía, va completo y unido al pecho (con la firma gráfica de la colección, por ejemplo la órbita en NO GRAVITY). Los rótulos técnicos («ESPALDA · 30 × 38 CM», «FRENTE · ESCUDO 9 × 9 CM») van solo en la lámina de la prenda, nunca en las piezas de campaña. Al corregir una pieza no se quita la firma gráfica de la colección.
 - **Comprobación antes de entregar (obligatoria):**
   1. Mide cuánto ocupa el protagonista y cuánto espacio queda muerto en cada pieza o cuadro clave.
   2. Reduce la imagen a 360 px de ancho y mírala: ¿se lee la prenda y el titular?

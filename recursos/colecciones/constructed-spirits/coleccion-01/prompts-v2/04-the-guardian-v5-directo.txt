@@ -1,0 +1,38 @@
+04 THE GUARDIAN · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Relación figura-título: la figura protege el título: el viento se lleva esquirlas de las letras expuestas y lo que queda tras su manto sigue intacto.
+Pecho: las manos ahuecadas con la llama lima · THE GUARDIAN · STAY STEADY.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a calm marble guardian stands in front of the title, shielding it with his body and his long cloak against a strong wind that blows from the right. The letters he covers stay intact; the exposed letters at the far right edge are chipped by the wind, small stone chips flying away to the left as cobalt fragments. With both hands cupped close to his chest he protects one tiny flame, which keeps burning upright. Calm face, eyes half closed: quiet strength, not aggression.
+TYPOGRAPHY of the back (spell exactly):
+1. The word "THE" in small bold condensed capitals, cream, above the title on the left.
+2. Title "GUARDIAN" in huge bold condensed sans-serif capitals, cream, across the middle of the back design, behind the guardian's body; its right end chipped by the wind.
+3. The word "steady" in an elegant bold italic serif, cobalt, under the title on the left.
+4. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+5. A vertical line of small bold capitals on the right side of the back design, top to bottom: "04 / 12  COLLECTION 01".
+6. At the bottom, centered, two short lines of small bold capitals in cream: "STRENGTH DOESN'T NEED TO" and "RAISE ITS VOICE. IT STAYS."; under them, one line of bold capitals in cobalt: "QUIET STRENGTH & EQUILIBRIUM".
+7. A small solid lime circle seal with "04" cut out in black, on the cloak clasp at the guardian's chest.
+THE FIGURE: a calm standing marble guardian from the knees up, wearing a long oversized hooded coat carved in marble with the hood down, cloak spread by the wind on the left side. Original contemporary face where a face is visible, short modern hair (not curly, not resembling Michelangelo's David or any famous statue); correct anatomy and balance for the action.
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots behind the guardian's head and shoulders.
+THE SPARK: the tiny flame in the cupped hands. It is the only lime element besides the seal: small, sharp, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. two marble hands cupped together protecting a small solid lime flame, with a small round cobalt halftone disc behind them.
+2. Under it, "THE GUARDIAN" in bold condensed sans-serif capitals on one line, cream.
+3. Under it, one very short line of bold capitals in cobalt: "STAY STEADY."
+4. A small solid lime circle with "04" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the lower parts dissolve into a halftone fade, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, mockups, t-shirts, people wearing clothes, frames or rectangles, columns or ruins without function, copies of famous statues. No weapons, no armor, no wings, no aggressive expression.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

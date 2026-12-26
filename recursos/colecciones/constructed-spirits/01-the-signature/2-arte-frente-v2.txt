@@ -1,0 +1,4 @@
+ARTE DE FRENTE v2 — 01 / 12 · THE SIGNATURE
+El frente v2 local (salida/v2/2-frente-20cm-alto.svg) ya es utilizable. Este prompt solo hace falta para afinar las curvas.
+
+Recraft (Vector), SVG, 1:1. Redraw cleanly the attached image 1 (`salida/2-arte-frente.jpg`): a continuous thick looped ribbon mark like a figure eight, solid #F4F3EE, with only its diagonal crossing segment in #ACCF4D. Same proportions, perfectly smooth curves, uniform stroke width, solid #1D1D1D background. Strict print rules: flat opaque spot inks only, hard vector edges, no gradients, no halftones, no textures, no grain, no glow, no shadows, no mockup, no fabric. Minimum line 1.4 mm at 30 cm wide. Do NOT draw any logo, icon mark, brand mark or signature. Do NOT write any text: typography is added later in vector by a person.

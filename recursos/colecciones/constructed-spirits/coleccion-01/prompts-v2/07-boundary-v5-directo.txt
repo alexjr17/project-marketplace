@@ -1,0 +1,36 @@
+07 BOUNDARY · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Relación figura-título: el título es el muro: va en vertical a la izquierda y la figura, de pie a la derecha, apoya la palma contra él; el caos cobalto se detiene al otro lado.
+Pecho: una palma abierta de mármol con la marca lima · BOUNDARY · MY LINE.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): the title stands VERTICALLY along the left side of the back design like a solid wall of letters. On the right of it, a calm marble figure stands firm, feet planted, and presses the open palm of one hand flat against the wall of letters in a clear, calm stop gesture. On the far side of the wall (to the left of the letters) a wild storm of flat cobalt swirls and shards (solid shapes breaking into round dots, no soft smoke) pushes toward the figure and stops exactly at the letters: nothing passes the wall. The figure's side is calm, empty black.
+TYPOGRAPHY of the back (spell exactly):
+1. Title "BOUNDARY" in huge bold condensed sans-serif capitals, cream, set vertically reading from bottom to top along the left side of the back design, as tall as the figure.
+2. The word "mine" in an elegant bold italic serif, cobalt, at the top right of the back design.
+3. One line of small bold capitals across the top right, horizontal: "CONSTRUCTED SPIRITS  07 / 12  COLLECTION 01".
+4. At the bottom, centered, two short lines of small bold capitals in cream: "KNOWING WHERE YOU END" and "IS HOW YOU KNOW WHO YOU ARE."; under them, one line of bold capitals in cobalt: "THE LINE I DRAW".
+5. A small solid lime circle seal with "07" cut out in black, floating just beside the figure's front foot.
+THE FIGURE: a calm upright marble figure in an oversized t-shirt, cargo pants and sneakers carved in marble, one arm extended sideways with the palm on the wall, the other arm relaxed, steady look. Original contemporary face where a face is visible, short modern hair (not curly, not resembling Michelangelo's David or any famous statue); correct anatomy and balance for the action.
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots behind the figure's head and shoulders.
+THE SPARK: a short lime mark on the wall of letters exactly under the palm, where the line is drawn. It is the only lime element besides the seal: small, sharp, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. one open marble palm facing forward, fingers together, with a short solid lime stroke under it and a few large cobalt dots on one side.
+2. Under it, "BOUNDARY" in bold condensed sans-serif capitals on one line, cream.
+3. Under it, one very short line of bold capitals in cobalt: "MY LINE."
+4. A small solid lime circle with "07" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the lower parts dissolve into a halftone fade, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, t-shirt mockups, people wearing clothes, frames or rectangles, columns or ruins without function, copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

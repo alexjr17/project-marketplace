@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373, #ACCF4D.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the FRONT emblem (small chest/cap mark of the same piece; centered on the background with empty space around).
+A compact emblem: a short round stone arch in slight three-quarter view, the keystone in #ACCF4D, the stones in #F4F3EE with #737373 side faces, and a small still teardrop flame in #F4F3EE inside the arch. Very few bold shapes, readable at 5 cm.
+Color roles: - #F4F3EE Off White: stone faces and the flame. - #737373 Graphite: stone side faces. - #ACCF4D Elegant Lime: the keystone only.
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: crosses, churches, tombstones, shields, swords, lions, armor, aggressive shapes, people.

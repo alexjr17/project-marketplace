@@ -1,0 +1,30 @@
+03 FROM HERE · NO GRAVITY · v2 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA: SIN REFERENCIA (no adjuntar nada de la 01 ni los pilotos v1 del astronauta).
+Protagonista: un cohete retro y un pueblo caribeño · Encuadre: vertical alto, de abajo arriba · Tipografía: D, stencil · Tintas: crema + violeta eléctrico + amarillo sol.
+Relación texto-imagen: el título va pintado en vertical en el costado del cohete; la frase va bajo el pueblo.
+Pecho: el cohete pequeño despegando de un techo de zinc · FROM HERE.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration: flat shapes, bold confident cream outlines and volume shaded with solid parallel carved lines like a woodcut, never with dots. Proud, hopeful and epic. Only three flat ink colors on black: cream (#F4EEDF), electric violet (#7A5CFF) and sun yellow (#F6C445).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, tall vertical composition):
+THE STORY (it must make physical sense): at night, in the backyard of a small Caribbean town house, a tall retro rocket (pointed nose, round portholes, three fins) lifts off straight up. At the bottom of the design, a short row of simple one-story houses with corrugated zinc roofs, two coconut palms and a clothesline sit on the ground; the rocket rises from behind the middle house. The exhaust is a big billowing cloud made of large rounded carved shapes that spreads sideways over the roofs and pushes the palm leaves outward, and a solid yellow flame comes out of the engine, between the rocket and the cloud. The rocket climbs toward the top of the design, where a few large four-pointed stars wait. Leaving home with home behind you.
+TYPOGRAPHY of the back (spell exactly, only these two texts):
+1. The title "FROM HERE" painted VERTICALLY along the side of the rocket body, reading from bottom to top, in bold stencil capitals (like cargo markings on a machine), cream.
+2. At the bottom, centered under the row of houses, one line of small bold monospaced capitals, cream: "TO EVERYWHERE".
+THE MACHINE: the rocket body in electric violet with cream carved shading, cream fins and nose, yellow porthole windows.
+THE SCENE: the houses in cream line work with violet carved shading on the walls and lit yellow windows; the zinc roofs drawn with bold parallel ridges; the palms in cream; the exhaust cloud in cream with carved shading.
+THE ACCENT: the yellow engine flame and the lit windows of the houses below.
+
+RIGHT SIDE, the CHEST design: a small simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. A small violet retro rocket lifting off from a single cream zinc roof, with a short yellow flame and two rounded cream exhaust puffs.
+2. Under it, "FROM HERE" in bold cream stencil capitals on one line.
+Nothing else. Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details.
+
+RENDERING (both designs): flat poster illustration, crisp solid edges everywhere, open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows around it and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, crisp and legible; no other words, letters or numbers anywhere (no numbers on the rocket).
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle or smoke haze; every line bold (never hairline), every star and small detail at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: astronauts, space suits or helmets; people; flags, NASA or any real space agency insignia, logos or brand names; the words "COLLECTION" or any series numbers; churches or real landmarks; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.

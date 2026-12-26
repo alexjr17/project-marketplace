@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373, #ACCF4D.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the FRONT emblem (small chest/cap mark of the same piece; centered on the background with empty space around).
+A compact emblem: a small block of 3 by 3 identical drawers in three-quarter view, the centre drawer pulled out in #ACCF4D, the others in #737373 with #F4F3EE lit edges. Very few bold shapes, readable at 5 cm.
+Color roles: - #F4F3EE Off White: lit edges. - #737373 Graphite: drawer fronts. - #ACCF4D Elegant Lime: the pulled-out drawer.
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: labels with writing, handles drawn as thin lines, papers flying, people, office clutter, barcodes.

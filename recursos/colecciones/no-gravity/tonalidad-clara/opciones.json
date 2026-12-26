@@ -1,0 +1,104 @@
+{
+ "A-linoleo": {
+  "palette": [
+   {
+    "hex": "#F4EEDF",
+    "name": "Crema (contornos, luces y texto; va siempre)",
+    "light": "#2A2320"
+   },
+   {
+    "hex": "#F07A2B",
+    "name": "Mandarina (fuego, café, motores)",
+    "light": "#E04E1F"
+   },
+   {
+    "hex": "#7A5CFF",
+    "name": "Violeta eléctrico (noche y planetas)",
+    "light": "#7552F5"
+   },
+   {
+    "hex": "#F6C445",
+    "name": "Amarillo sol (faroles y estrellas)",
+    "light": "#C48600"
+   },
+   {
+    "hex": "#2EC4B6",
+    "name": "Teal espacial (criaturas, agua, máquinas)",
+    "light": "#1A9488"
+   },
+   {
+    "hex": "#000000",
+    "name": "Negro (la tela)",
+    "light": "#FFFFFF"
+   }
+  ]
+ },
+ "B-azul-imprenta": {
+  "palette": [
+   {
+    "hex": "#F4EEDF",
+    "name": "Crema (contornos, luces y texto; va siempre)",
+    "light": "#1F2F6B"
+   },
+   {
+    "hex": "#F07A2B",
+    "name": "Mandarina (fuego, café, motores)",
+    "light": "#D0461E"
+   },
+   {
+    "hex": "#7A5CFF",
+    "name": "Violeta eléctrico (noche y planetas)",
+    "light": "#8A4FE8"
+   },
+   {
+    "hex": "#F6C445",
+    "name": "Amarillo sol (faroles y estrellas)",
+    "light": "#BF8300"
+   },
+   {
+    "hex": "#2EC4B6",
+    "name": "Teal espacial (criaturas, agua, máquinas)",
+    "light": "#0B7F74"
+   },
+   {
+    "hex": "#000000",
+    "name": "Negro (la tela)",
+    "light": "#FFFFFF"
+   }
+  ]
+ },
+ "C-sepia-tinto": {
+  "palette": [
+   {
+    "hex": "#F4EEDF",
+    "name": "Crema (contornos, luces y texto; va siempre)",
+    "light": "#4A2C1E"
+   },
+   {
+    "hex": "#F07A2B",
+    "name": "Mandarina (fuego, café, motores)",
+    "light": "#C9401E"
+   },
+   {
+    "hex": "#7A5CFF",
+    "name": "Violeta eléctrico (noche y planetas)",
+    "light": "#6A4BF0"
+   },
+   {
+    "hex": "#F6C445",
+    "name": "Amarillo sol (faroles y estrellas)",
+    "light": "#B8800A"
+   },
+   {
+    "hex": "#2EC4B6",
+    "name": "Teal espacial (criaturas, agua, máquinas)",
+    "light": "#127A72"
+   },
+   {
+    "hex": "#000000",
+    "name": "Negro (la tela)",
+    "light": "#FFFFFF"
+   }
+  ]
+ }
+}

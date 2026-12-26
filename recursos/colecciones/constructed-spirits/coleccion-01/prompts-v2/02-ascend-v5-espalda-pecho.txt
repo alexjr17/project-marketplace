@@ -1,0 +1,20 @@
+02 ASCEND · v5 · ESPALDA + PECHO EN UNA IMAGEN · usar SOLO cuando el dueño valide la espalda 02 v4
+FORMATO: horizontal 16:9. REFERENCIA: adjuntar la espalda 02 v4 validada (no la 29.png).
+Tras generar: recortar por la franja negra. Si la espalda cambia, usar la 02 v4 validada como espalda y tomar de aquí solo el pecho.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design: reproduce the design of the reference image EXACTLY, without redesigning anything: the same title "ASCEND" with the climber pulling himself over its top edge, the word "higher", the vertical texts "CONSTRUCTED SPIRITS" and "02 / 12  COLLECTION 01", the three stone blocks, the cobalt halftone halo, the cobalt chalk dust, the lime chalk mark, the lime "02" seal and the bottom texts "DISCIPLINE IS A QUIET WAY OF LOVING", "WHO YOU ARE BECOMING." and "ELEVATION THROUGH DISCIPLINE". Same positions, proportions, colors and halftone style. It occupies the left 60 percent of the canvas, using almost the full canvas height.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. Two marble hands gripping the top edge of a single stone block, fingers curled over it, with the short sharp lime chalk mark on the edge under one hand and a few large cobalt dust dots falling below (the grip, without the figure).
+2. Under it, the word "ASCEND" in bold condensed sans-serif capitals, cream, as wide as the block.
+3. Under it, one short line of small bold capitals in cobalt: "ELEVATION THROUGH DISCIPLINE".
+4. A small solid lime circle with "02" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots, no fine details.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots never tiny.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, mockups, t-shirts, people wearing clothes, frames or rectangles.

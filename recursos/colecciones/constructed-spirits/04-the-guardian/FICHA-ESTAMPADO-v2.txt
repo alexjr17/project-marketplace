@@ -1,0 +1,58 @@
+> AVISO (2026-12-23): el arte descrito aquí (salida/v2) fue RECHAZADO por el dueño. La composición nueva está en ETAPA-3-DIRECCION-ARTISTICA.md; concepto, frase, paleta y aplicación siguen valiendo.
+
+FICHA DE ESTAMPADO v2 — 04 / 12 · THE GUARDIAN
+Colección: COLLECTION 01 — CONSTRUCTED SPIRITS · TOCLEX
+Estado: Concepto: Aprobado (pilar). Sigue enmarcada (decisión 9 de la Etapa 1); la nueva lectura de los contrafuertes la decide el director. Arte v2: vector final · En revisión.
+Sustituye a FICHA-ESTAMPADO.txt, que se conserva como histórico. Fuentes: DECISIONES-ETAPA-1.md, DECISIONES-ETAPA-2.md, ETAPA-2-DESARROLLO-CONCEPTUAL.md
+
+CONCEPTO: Protección, equilibrio, honor y serenidad.
+SIGNIFICADO: Proteger es sostener el peso en silencio para que lo de dentro quede intacto. Una sola pieza, la clave, mantiene el arco en equilibrio.
+INSPIRACIÓN: El arco de piedra con piedra clave, la estructura que reparte el peso sin necesitar fuerza bruta.
+FRASE IMPRESA (inglés): "QUIET STRENGTH & EQUILIBRIUM"
+
+ELEMENTOS GRÁFICOS Y SU SIGNIFICADO
+  - Piedra clave (gesto único): El carácter que cierra la bóveda: si falta, todo cede [Lima #ACCF4D]
+  - Seis dovelas y jambas en hiladas: Un equilibrio compartido [Off White #F4F3EE, con juntas de tela de 2,6 mm]
+  - Dos contrafuertes escalonados: El apoyo que reparte el peso hasta el suelo (ya no se leen como "límites", que pasan a 07) [Grafito #737373]
+  - Cámara interior: El refugio, el espacio que nada invade [Tela]
+  - Núcleo: esfera sobre un zócalo bajo: Lo que merece cuidado sin exhibirse [Off White + Grafito]
+
+COMPOSICIÓN POSTERIOR: Lámina enmarcada (formato A). El arco va centrado y simétrico sobre una línea de suelo, con el núcleo pequeño y bajo dentro de la cámara.
+COMPOSICIÓN FRONTAL: La piedra clave lima entre dos hombros del arco en Off White, con el núcleo debajo.
+
+PALETA DE LA COLECCIÓN (solo para este diseño; la web y los logos conservan los colores de la marca)
+- Prenda oscura (negra): Off White #F4F3EE · Graphite Gray #737373 · Elegant Lime #ACCF4D (3 tintas)
+- Prenda clara (blanco y hueso: supuesto comercial a confirmar): Charcoal Black #1D1D1D (dovelas y núcleo) · Graphite Gray #737373 · Elegant Lime #ACCF4D (clave: masa sólida, funciona)
+- Tinta medida en la espalda adulta (oscura): #737373 21,03 %, #ACCF4D 6,73 %, #F4F3EE 72,24 %
+
+TIPOGRAFÍA
+- Título: Oswald Medium, mayúscula de 30 mm, alineado a la izquierda (sello de las 12 láminas).
+- Cabecera "CONSTRUCTED SPIRITS", "04 / 12" y frase: Inter SemiBold, mayúscula de 5,5 mm.
+- Fuentes en tools/fonts/ (licencia SIL OFL).
+
+ARCHIVOS (salida/v2/; cada uno con .svg maestro, .png a 300 ppp, -clara.svg/.png y vistas previas .jpg)
+  - 1-espalda-adulto-M: espalda adulto M — 30,0 × 37,2 cm (3543 × 4390 px)
+  - Infantil 14: 25,0 × 30,1 cm (2953 × 3554 px)
+  - Infantil 12: 22,0 × 26,6 cm (2598 × 3147 px)
+  - 2-frente-20cm: Frente, 20 cm de ancho — 14,8 × 11,2 cm (1748 × 1324 px) · tintas: #ACCF4D 12,65 %, #F4F3EE 87,35 %
+  - 3-emblema-pecho-10cm: Pecho izquierdo, 10 cm — 10,0 × 7,6 cm (1181 × 895 px) · tintas: #ACCF4D 12,74 %, #F4F3EE 87,26 %
+  - 4-emblema-gorra-5_5cm: Gorra, 5,5 cm — 5,5 × 4,2 cm (650 × 492 px) · tintas: #ACCF4D 12,75 %, #F4F3EE 87,25 %
+
+APLICACIÓN POR PRENDA Y TALLA
+- Suéter básico (~180 GSM, tipo G5000): espalda adulto M de 30 cm de ancho, centrada; la distancia al cuello se fija en la Etapa 4. Frente según los archivos de arriba.
+- Buzo: la misma espalda, más baja para que no la tape la capucha (medida en la Etapa 4).
+- Infantil 14 y 12: espalda de 25 y 22 cm; frente en la medida de pecho (10 cm).
+- Gorra: solo el emblema.
+- Manga izquierda: Icon Mark OFICIAL desde `web/public/brand/toclex-icon-light.svg` (prenda oscura) o `toclex-icon.svg` (prenda clara). Va a 6–7 cm en adulto y a 5 cm en infantil. Nunca se redibuja ni lo genera una IA. Es un transfer aparte, con los colores de la marca.
+- Etiqueta bordada: HAZLO TUYO.
+- Hang tag: el definido por la marca (55 × 90 mm, "Hecho en Colombia").
+
+CONSIDERACIONES DTF (verificadas en los PNG de salida/v2/)
+- PNG RGBA a 300 ppp, con alfa binario: 0 píxeles semitransparentes en todos los archivos, así que no hay halo.
+- Tintas planas exactas de la paleta de la colección. Sin degradados, halftones ni texturas.
+- Texto: Inter SemiBold con mayúscula de 5,5 mm (asta ≈ 1 mm) y título en Oswald Medium. El texto está convertido a vector y no depende de fuentes instaladas.
+- El SVG tiene una capa (un <path>) por tinta. Es el archivo maestro para el proveedor; el PNG es la copia rasterizada.
+- Infantil: lleva solo `NN / 12` en la cabecera y no lleva caption. El arte se escala, pero el texto sigue a 5,5 mm.
+- Antes de producir: hay que hacer una prueba física en una prenda real (lavado y estiramiento).
+
+

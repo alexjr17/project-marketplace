@@ -1,0 +1,20 @@
+11 LEAP · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · pecho con texto corto (14 caracteres como máximo) · mismo modelo con el que salió la v4 aprobada · 2K · High · 1 imagen
+FORMATO: horizontal 16:9 (aquí juega a favor). Adjuntar como IMAGEN DE REFERENCIA la v4 aprobada (29.png).
+Tras generar: se recorta por la franja negra central. Si la espalda cambió respecto de 29.png, se usa 29.png como espalda y de esta imagen solo se toma el pecho.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design: reproduce the design of the reference image EXACTLY, without redesigning anything: the same title "LEAP", the word "jump", the vertical texts "CONSTRUCTED SPIRITS" and "11 / 12  COLLECTION 01", the marble statue jumping from the cracked pedestal toward the letter "P", the cobalt halftone halo, the cobalt shards, the lime spark, the lime "11" seal and the bottom texts "READY IS A FEELING THAT ARRIVES", "AFTER YOU JUMP." and "BEFORE YOU FEEL READY". Same positions, proportions, colors and halftone style. It occupies the left 60 percent of the canvas, using almost the full canvas height, centered in that area.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem drawn about one third of the width of the back design, centered vertically in the right part of the canvas. It is a compact badge made of only four elements, from top to bottom:
+1. The cracked marble pedestal top from the back design, seen in the same angle, simplified, with the sharp lime star-shaped spark bursting from its top edge where the foot pushed off (the moment of the jump, without the figure).
+2. Under it, the word "LEAP" in bold condensed sans-serif capitals, cream, as wide as the pedestal.
+3. Under it, one very short line of bold capitals in cobalt: "JUMP FIRST."
+4. A small solid lime circle with "11" cut out in black, at the lower right of the badge.
+The chest emblem uses flat solid shapes and only a few large halftone dots on the pedestal shadow, bold enough to print at 9 cm wide: no thin lines, no tiny dots, no fine details.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one design to the other, no divider line, no frame, no box, no panel. Each design has its own black margin of at least 5 percent from the canvas edges and nothing touches the edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no soft clouds, no gray, no fine speckle; halftone dots never tiny.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, t-shirt mockups, people wearing clothes, frames or rectangles.

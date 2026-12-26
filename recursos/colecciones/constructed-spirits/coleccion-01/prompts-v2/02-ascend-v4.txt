@@ -1,0 +1,32 @@
+02 ASCEND · v4 (base aprobada de 11 LEAP v4) · ESPALDA SOLA · mismo modelo que la 11 v4 · 2K · High · 1 imagen
+FORMATO: elegir 2:3 vertical/portrait en el selector del nodo. Si solo sale 16:9, sirve igual: la pieza va centrada y se recorta.
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada) y dejar la frase final del prompt. Es solo estilo: la escena es nueva.
+---
+PORTRAIT ORIENTATION, vertical 2:3 (1024x1536), taller than wide. A complete, finished streetwear back-print graphic for a black oversize t-shirt and hoodie, designed for direct-to-film printing. Pure flat black background (#000000). Only three flat ink colors on black: cream (#F4F3EE), cobalt blue (#3A62F0) and a tiny touch of lime green (#ACCF4D).
+
+THE STORY (it must make physical sense): a young marble statue has climbed a staircase of three heavy stone blocks that he stacked himself, and now he is pulling himself up over the TOP EDGE of the title, as if the giant letters were the ledge of a wall. Both hands grip the top edge of the letters "C" and "E" with the fingers curled over it; his head, shoulders and chest already rise above the title, elbows bent, muscles in tension, looking up and forward. One foot still pushes on the highest stone block below the letters, the other knee is lifting. Cobalt chalk dust falls from his hands down the front of the letters, following gravity.
+
+TYPOGRAPHY (spell every word exactly as written, all in English, crisp and legible, no other words anywhere):
+1. Title "ASCEND" in huge bold condensed sans-serif capitals, cream, about 85 percent of the canvas width, placed across the upper middle of the canvas (its top edge at about 32 percent of the height), slightly worn like chipped stone. The climber's hands grip its top edge and his upper body rises above it; his arms pass in front of the letters, his legs hang behind and below them.
+2. The word "higher" in an elegant bold italic serif, cobalt, placed above the title on the left, rising in the direction of the climb.
+3. A vertical line of small bold capitals along the left side, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals along the right side, top to bottom: "02 / 12  COLLECTION 01".
+5. Near the bottom, centered, two short lines of small bold sans-serif capitals in cream: "DISCIPLINE IS A QUIET WAY OF LOVING" and "WHO YOU ARE BECOMING."
+6. Under them, one line of bold capitals in cobalt: "ELEVATION THROUGH DISCIPLINE".
+7. A small solid lime circle seal with "02" cut out in black, on the front face of the lowest stone block like a stamp.
+
+THE FIGURE: young classical marble statue with an original contemporary face and a short modern haircut (not curly hair, not resembling Michelangelo's David or any famous statue), bare torso, athletic shorts, a hoodie carved in marble tied around the waist, and high-top sneakers carved in marble. Anatomy correct for a real climbing mantle move: weight on the arms, fingers clearly over the ledge.
+
+RENDERING, HALFTONE FIRST (the approved style, same as the reference): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots: highlights solid cream, mid tones large separated dots, shadows small dots and open black. At least 45 percent of the figure lets the black shirt show through. The stone blocks and the lower part dissolve into a halftone fade toward the bottom text, so the print breathes.
+
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots (dense at the center, smaller toward its edge), behind the climber's head and shoulders above the title, partly hidden by him.
+THE SPIRIT: cobalt chalk dust falling from the hands down the face of the letters, as flat cobalt specks that become round halftone dots as they fall; no spray, no mist.
+THE SPARK: a small, sharp lime chalk mark (a short bold stroke) on the top edge of the letter exactly under the leading hand: where he got his grip. Flat color, no glow.
+
+COMPOSITION: halo and the climber's upper body at the top, title across the upper middle, legs and the three stone blocks stepping down to the lower left in the middle area, text block at the bottom. One compact vertical graphic with at least 6 percent black margin on every side; nothing touches or is cut by the edges, nothing crosses from side to side, no frame, no box, no panel.
+
+DTF PRINT RULES: flat colors only; no gradients, no airbrush spray, no glow, no blur, no soft clouds, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm at a 30 cm print width.
+
+DO NOT INCLUDE: any text other than the seven items above; logos or brand names; graffiti lettering or paint drips; manga or anime style; frames, borders or rectangles; ground line, mountains or landscape; columns, ruins or objects without function; copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create this new scene; do not copy the reference figure or its pose.

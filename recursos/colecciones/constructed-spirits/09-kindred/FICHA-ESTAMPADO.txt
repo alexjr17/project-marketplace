@@ -1,0 +1,57 @@
+> AVISO (2026-12-23): el arte descrito aquí (salida/v2) fue RECHAZADO por el dueño. La composición nueva está en ETAPA-3-DIRECCION-ARTISTICA.md; concepto, frase, paleta y aplicación siguen valiendo.
+
+FICHA DE ESTAMPADO — 09 / 12 · KINDRED
+Colección: COLLECTION 01 — CONSTRUCTED SPIRITS · TOCLEX
+Estado: Pieza nueva (decisión 2 de la Etapa 1). Concepto y frentes A/B: Decidido por el director. Arte: vector final · En revisión.
+Fuentes: DECISIONES-ETAPA-1.md, DECISIONES-ETAPA-2.md, ETAPA-2-DESARROLLO-CONCEPTUAL.md
+
+CONCEPTO: Vínculo y pertenencia.
+SIGNIFICADO: Hay personas que completan tu forma. Dos mitades distintas que solo encajan entre sí hacen una ficha completa.
+INSPIRACIÓN: La tésera de hospitalidad de la Antigüedad, una ficha partida en dos que cada parte guardaba como prueba del vínculo; el token que da nombre a TOC (guiño interno), y los ensambles de carpintería que encajan por un corte escalonado.
+FRASE IMPRESA (inglés): "NO ONE IS BUILT ALONE"
+
+ELEMENTOS GRÁFICOS Y SU SIGNIFICADO
+  - Junta escalonada de 3 escalones, 4,2 mm (gesto único): El vínculo, lo que une [Lima #ACCF4D]
+  - Mitad izquierda: Una persona [Off White #F4F3EE]
+  - Mitad derecha: La otra persona, distinta y complementaria [Graphite Gray #737373]
+  - El disco completo (19 cm): La forma que ninguno tiene solo [—]
+
+COMPOSICIÓN POSTERIOR: Emblema exento (formato B): un disco de 19 cm centrado en el campo, sin marco. El corte es recto y escalonado, nunca en S, y no lleva puntos: así se evita el yin-yang y el corazón partido.
+COMPOSICIÓN FRONTAL: Dos variantes en el pecho izquierdo (10 cm): A, la mitad Off White con su canto lima, y B, la mitad Grafito con su canto lima. Cada una es la pareja de la otra. La espalda es igual en ambas.
+
+PALETA DE LA COLECCIÓN (solo para este diseño; la web y los logos conservan los colores de la marca)
+- Prenda oscura (negra): Off White #F4F3EE · Graphite Gray #737373 · Elegant Lime #ACCF4D (3 tintas)
+- Prenda clara (blanco y hueso: supuesto comercial a confirmar): Charcoal Black #1D1D1D · Graphite Gray #737373 · Elegant Lime #ACCF4D (junta de 4,2 mm: está en el límite y se confirma con la prueba física)
+- Tinta medida en la espalda adulta (oscura): #737373 47,33 %, #ACCF4D 3,01 %, #F4F3EE 49,66 %
+
+TIPOGRAFÍA
+- Título: Oswald Medium, mayúscula de 30 mm, alineado a la izquierda (sello de las 12 láminas).
+- Cabecera "CONSTRUCTED SPIRITS", "09 / 12" y frase: Inter SemiBold, mayúscula de 5,5 mm.
+- Fuentes en tools/fonts/ (licencia SIL OFL).
+
+ARCHIVOS (salida/v2/; cada uno con .svg maestro, .png a 300 ppp, -clara.svg/.png y vistas previas .jpg)
+  - 1-espalda-adulto-M: espalda adulto M — 30,0 × 37,2 cm (3543 × 4390 px)
+  - Infantil 14: 25,0 × 30,1 cm (2953 × 3554 px)
+  - Infantil 12: 22,0 × 26,6 cm (2598 × 3147 px)
+  - 2-frente-A-pecho-10cm: Frente A, pecho izquierdo, 10 cm (mitad Off White) — 5,9 × 9,4 cm (692 × 1113 px) · tintas: #ACCF4D 7,88 %, #F4F3EE 92,12 %
+  - 2-frente-B-pecho-10cm: Frente B, pecho izquierdo, 10 cm (mitad Grafito) — 5,9 × 9,4 cm (692 × 1113 px) · tintas: #737373 92,09 %, #ACCF4D 7,91 %
+  - 4-emblema-gorra-5_5cm: Gorra, 5,5 cm (disco completo, junta de 1,6 mm) — 5,2 × 5,2 cm (617 × 617 px) · tintas: #737373 47,82 %, #ACCF4D 4,35 %, #F4F3EE 47,83 %
+
+APLICACIÓN POR PRENDA Y TALLA
+- Suéter básico (~180 GSM, tipo G5000): espalda adulto M de 30 cm de ancho, centrada; la distancia al cuello se fija en la Etapa 4. Frente según los archivos de arriba.
+- Buzo: la misma espalda, más baja para que no la tape la capucha (medida en la Etapa 4).
+- Infantil 14 y 12: espalda de 25 y 22 cm; frente en la medida de pecho (10 cm).
+- Gorra: solo el emblema.
+- Manga izquierda: Icon Mark OFICIAL desde `web/public/brand/toclex-icon-light.svg` (prenda oscura) o `toclex-icon.svg` (prenda clara). Va a 6–7 cm en adulto y a 5 cm en infantil. Nunca se redibuja ni lo genera una IA. Es un transfer aparte, con los colores de la marca.
+- Etiqueta bordada: HAZLO TUYO.
+- Hang tag: el definido por la marca (55 × 90 mm, "Hecho en Colombia").
+
+CONSIDERACIONES DTF (verificadas en los PNG de salida/v2/)
+- PNG RGBA a 300 ppp, con alfa binario: 0 píxeles semitransparentes en todos los archivos, así que no hay halo.
+- Tintas planas exactas de la paleta de la colección. Sin degradados, halftones ni texturas.
+- Texto: Inter SemiBold con mayúscula de 5,5 mm (asta ≈ 1 mm) y título en Oswald Medium. El texto está convertido a vector y no depende de fuentes instaladas.
+- El SVG tiene una capa (un <path>) por tinta. Es el archivo maestro para el proveedor; el PNG es la copia rasterizada.
+- Infantil: lleva solo `NN / 12` en la cabecera y no lleva caption. El arte se escala, pero el texto sigue a 5,5 mm.
+- Antes de producir: hay que hacer una prueba física en una prenda real (lavado y estiramiento).
+- Tacto: el disco de 19 cm es una masa sólida grande, así que queda más rígido que una lámina de líneas. Por eso no pasa de 20 cm. Hay que confirmarlo en la prueba física.
+

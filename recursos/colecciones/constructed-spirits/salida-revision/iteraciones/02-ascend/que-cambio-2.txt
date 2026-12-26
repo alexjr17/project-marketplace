@@ -1,0 +1,23 @@
+INTENTO 1 (Leonardo, Style Reference 01 a fuerza media, 16:9). Revisión del director:
++ Funciona: el bicolor cobalto/hueso es exacto y tiene carácter; la luna en semitono es preciosa; la diagonal de la escalera se lee; tiene alma de póster serigráfico.
+- La historia no está: la figura no carga ningún bloque y no falta ningún escalón. Llega arriba y ya.
+- La figura es ambigua: no se sabe si mira hacia nosotros o hacia la luna.
+- Hay un bloque cobalto que llena el cielo y forma un rectángulo: es una masa de unos 20 × 25 cm, rígida en DTF, y sin aire alrededor.
+- La escalera es azul sobre azul, con poco contraste; aparecen árboles negros inventados en los bordes, estrellas y motas finas (menos de 0,4 mm), que no se pueden imprimir.
+- Salió apaisada (16:9): se pierde media imagen.
+
+INTENTO 2: qué cambio y por qué:
+1. "Fondo negro vacío, sin cielo azul ni rectángulo": para dar aire y quitar la masa rígida.
+2. La figura "de espaldas, cargando un bloque en el hombro con las dos manos", con 2–3 bloques flotando en el hueco: esa es la idea de la pieza.
+3. Cada escalón con la huella en hueso y el frente en cobalto, para que la escalera se lea contra el negro.
+4. "Puntos de semitono gruesos y parejos; sin salpicado, estrellas ni árboles": para que sea imprimible en DTF y quede limpio.
+5. Formato vertical y la escena en el 60 % central.
+Lo que no cambia: la paleta, la luna, la diagonal y el estilo.
+
+AJUSTES DE LEONARDO (intento 2):
+- Modelo: Lucid Origin (el mismo; obedece bien al prompt). Si se nota que ignora la figura con el bloque, el intento 3 se hace en Phoenix 1.0.
+- Style Reference: APAGADO. El listón 01 tiene marco y planos que llenan el recuadro, y eso empuja al "rectángulo lleno" que hay que evitar. El color ya lo fija el prompt.
+- Proporción: 2:3 vertical (o 3:4, si aparece). Nunca 16:9.
+- Número de imágenes: 2 (para elegir sin gastar de más).
+- Negative prompt (si aparece la opción): blue sky background, filled rectangle, solid color block behind scene, trees, bushes, forest, stars, speckles, spray, noise, gradient, airbrush, photo, 3d render, text, letters, numbers, signature, watermark, frame, border, second moon, figure facing the viewer, face.
+- Prompt Enhance: apagado (reescribe el prompt y pierde detalles).

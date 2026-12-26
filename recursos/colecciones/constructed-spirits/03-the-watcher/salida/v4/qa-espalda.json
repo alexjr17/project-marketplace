@@ -1,0 +1,56 @@
+{
+ "espalda-adulto-M": {
+  "px": "3543x4390",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#737373": 55.47,
+   "#F4F3EE": 44.53
+  },
+  "perdida_con_trazo_1.0mm_%": 12.4
+ },
+ "espalda-adulto-M-clara": {
+  "px": "3543x4390",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 44.53,
+   "#737373": 55.47
+  },
+  "perdida_con_trazo_1.0mm_%": 12.4
+ },
+ "espalda-infantil-14": {
+  "px": "2953x3554",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#737373": 53.77,
+   "#F4F3EE": 46.23
+  },
+  "perdida_con_trazo_1.0mm_%": 13.098
+ },
+ "espalda-infantil-14-clara": {
+  "px": "2953x3554",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 46.23,
+   "#737373": 53.77
+  },
+  "perdida_con_trazo_1.0mm_%": 13.098
+ },
+ "espalda-infantil-12": {
+  "px": "2598x3147",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#737373": 55.0,
+   "#F4F3EE": 45.0
+  },
+  "perdida_con_trazo_1.0mm_%": 13.003
+ },
+ "espalda-infantil-12-clara": {
+  "px": "2598x3147",
+  "semitransparentes": 0,
+  "tintas_%": {
+   "#1D1D1D": 45.0,
+   "#737373": 55.0
+  },
+  "perdida_con_trazo_1.0mm_%": 13.003
+ }
+}

@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the FRONT emblem (small chest/cap mark of the same piece; centered on the background with empty space around).
+A compact emblem: three wide stone steps in three-quarter view climbing into a tall open doorway with no lintel. Lit treads in #F4F3EE, risers and jambs in #737373. Very few, bold shapes, readable at 5 cm.
+Color roles: - #F4F3EE Off White: the lit treads. - #737373 Graphite: risers and jambs.
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: people, handrails made of thin lines, windows grids, construction cranes, cityscapes, a roof over the doorway.

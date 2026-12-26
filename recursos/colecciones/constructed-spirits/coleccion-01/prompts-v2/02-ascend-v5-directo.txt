@@ -1,0 +1,36 @@
+02 ASCEND · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN, desde cero · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a young marble statue has climbed a staircase of three heavy stone blocks that he stacked himself, and now he is pulling himself up over the TOP EDGE of the title, as if the giant letters were the ledge of a wall. Both hands grip the top edge of the letters "C" and "E" with the fingers curled over it; his head, shoulders and chest already rise above the title, elbows bent, looking up and forward. One foot still pushes on the highest stone block below the letters, the other knee is lifting. Cobalt chalk dust falls from his hands down the front of the letters, following gravity.
+TYPOGRAPHY of the back (spell exactly):
+1. Title "ASCEND" in huge bold condensed sans-serif capitals, cream, slightly worn like chipped stone, across the upper middle of the back design; his arms pass in front of the letters, his legs hang behind and below them.
+2. The word "higher" in an elegant bold italic serif, cobalt, above the title on the left.
+3. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals on the right side of the back design, top to bottom: "02 / 12  COLLECTION 01".
+5. At the bottom, centered, two short lines of small bold capitals in cream: "DISCIPLINE IS A QUIET WAY OF LOVING" and "WHO YOU ARE BECOMING."
+6. Under them, one line of bold capitals in cobalt: "ELEVATION THROUGH DISCIPLINE".
+7. A small solid lime circle seal with "02" cut out in black, on the front face of the lowest stone block.
+THE FIGURE: original contemporary face, short modern haircut (not curly, not resembling Michelangelo's David or any famous statue), bare torso, athletic shorts, a hoodie carved in marble tied around the waist, high-top sneakers carved in marble; correct anatomy for a climbing mantle move.
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots, behind his head and shoulders above the title.
+THE SPARK: a short, sharp lime chalk mark on the top edge of the letter under the leading hand. Flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. Two marble hands gripping the top edge of a single stone block, fingers curled over it, with the short sharp lime chalk mark under one hand and a few large cobalt dust dots falling below (the grip, without the figure).
+2. Under it, the word "ASCEND" in bold condensed sans-serif capitals, cream, as wide as the block.
+3. Under it, one short line of small bold capitals in cobalt: "ELEVATION THROUGH DISCIPLINE".
+4. A small solid lime circle with "02" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the stone blocks dissolve into a halftone fade toward the bottom text, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, mockups, t-shirts, people wearing clothes, frames or rectangles, mountains or landscape, columns or ruins without function, copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

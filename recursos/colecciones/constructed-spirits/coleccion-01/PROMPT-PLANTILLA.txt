@@ -1,0 +1,24 @@
+COLLECTION 01 · PLANTILLA DE PROMPT COMÚN (GPT Image 2.6 Sunburst). Se rellena solo [OBJETO], [LÍNEA LIMA] y [EXTRA]; lo demás no se toca.
+Ajustes siempre: formato VERTICAL 2:3 (1024x1536). Sin texto. 1 imagen por intento (60 créditos).
+Desde la 2.ª pieza: adjuntar como imagen de referencia la pieza piloto aprobada, con la frase "match exactly the illustration style, line weight, lighting, plinth and colors of the reference image".
+
+--- PLANTILLA (inglés, pegar entera) ---
+Vertical 2:3 artwork for a direct-to-film print on the back of a black oversize hoodie. A single museum-like monument centered on a pure flat black background (#000000), with generous empty black space on all sides; nothing touches or crosses the edges of the canvas.
+
+THE MONUMENT: one rectangular stone plinth seen in three-quarter view from slightly above (about 25 degrees), its front face wide and smooth, about 3.4 times wider than tall, completely blank (leave the front face empty, it will receive engraved lettering later). On top of the plinth: [OBJETO]. The object and plinth together form one compact, contained silhouette, about 70 percent of the canvas width.
+
+THE SPIRIT LINE: [LÍNEA LIMA]. It is the only lime green element, one single continuous flowing brush stroke 3 to 6 millimeters thick that tapers to a clean blunt end, starting and ending inside the silhouette; it never leaves the monument and never crosses the canvas.
+
+STYLE: modern editorial illustration made of flat solid planes and one confident fluid ink outline, like a premium screen-printed streetwear graphic. Exactly three flat ink colors on black: off-white (#F4F3EE) for lit top faces, highlights and the object's light side; cobalt blue (#3A62F0) for side faces, the plinth front face and mid shadows; lime green (#ACCF4D) only for the spirit line. Deep shadows and the gaps between parts are left pure black. Light comes from the upper left.
+Bold continuous outline, thin interior lines, no hairlines. Halftone made of clearly separated round solid dots of even size, used ONLY in three places: the soft transition from light to shadow on the object, a vertical density fade on the plinth front face (denser at the top, opening toward the bottom), and the base of the plinth, which dissolves downward into scattered cobalt dots instead of ending on a ground line.
+Simplified forms readable from three meters away, no tiny details. [EXTRA]
+
+DO NOT INCLUDE: any text, letters, numbers, logos or signatures; faces, eyes, people or hands; sky, ground, horizon line, floor shadow, landscape or any background shape; frames, borders, rectangles behind the monument; gradients, airbrush, glow, blur, noise, fine speckle or grain; any other colors; any line that runs from side to side.
+
+--- CÓMO SE REVISA EL RESULTADO (director) ---
+1. ¿Se entiende el objeto y su sentido en 2 segundos?
+2. ¿La silueta está contenida y la tela respira alrededor?
+3. ¿Hay solo 3 tintas y la lima solo en la línea?
+4. ¿La cara frontal del pedestal queda vacía para el título?
+5. ¿Trazos ≥ 1,4 mm y puntos ≥ 0,4 mm, a 28 cm de ancho?
+6. ¿Parece del mismo artista que la pieza piloto?

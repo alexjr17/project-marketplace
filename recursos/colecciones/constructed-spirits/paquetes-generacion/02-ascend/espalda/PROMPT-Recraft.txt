@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the BACK illustration (the main artwork of the t-shirt).
+A monumental terraced stair of massive concrete platforms climbing a hillside, seen in a three-quarter view from below-left. It rises in three flights with two landings toward a tall open stone doorway at the upper right that has NO lintel and opens onto empty sky. The final steps just below the doorway are still being built: a few loose rectangular stone blocks are stacked beside the last flight and one block sits freshly placed on top. Hard light from the upper left: every lit tread is a bright horizontal band, so the eye climbs with them. A long curved retaining wall sweeps across the lower left as the counter-curve. Deep cast shadows are the black background.
+Color roles: - #F4F3EE Off White: ONLY the lit horizontal tops: stair treads, landing tops, tops of the loose blocks, the lit edge of the doorway. - #737373 Graphite: vertical risers, walls, the doorway jambs, block sides. (No third color: this piece uses only two inks.)
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: people, handrails made of thin lines, windows grids, construction cranes, cityscapes, a roof over the doorway.

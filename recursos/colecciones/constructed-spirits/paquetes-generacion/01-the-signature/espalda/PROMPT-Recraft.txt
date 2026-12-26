@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373, #ACCF4D.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the BACK illustration (the main artwork of the t-shirt).
+Recreate IMAGE 1's own composition faithfully, re-composed for a SQUARE: a precision fountain-pen nib descends diagonally from the upper right; from its tip ONE unbroken calligraphic ribbon stroke draws a large open letter C on the left and a looped letter L in the middle (abstract, never a readable word), sweeping over three stepped monolithic stone plinths and a short wax-seal cylinder on the lower right tier; two concentric drafting compass arcs behind the nib. Keep the same depth, overlaps and elegance as image 1, only recolored to the palette.
+Color roles: - #F4F3EE Off White: the lit top faces of the plinths, the lit facet of the nib, the rim of the seal. - #737373 Graphite: the vertical faces of the plinths, the pen body and nib shadow facet, the seal body, the two compass arcs. - #ACCF4D Elegant Lime: ONLY the calligraphic ribbon stroke (the single accent, about 10-15 % of the painted area).
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: hands, paper sheets, readable signatures or names, metallic gradients on the pen.

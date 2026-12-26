@@ -1,0 +1,39 @@
+01 STILLPOINT · COLLECTION 02 · v1 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar REF-ESTILO-03-the-watcher.png (de esta carpeta; es la espalda final de 03 THE WATCHER de la 01). Es solo de estilo; la escena es nueva y el azul se cambia por pátina (frase al final).
+Relación figura-título: el título es la roca en medio del río; la figura se sienta encima y la corriente se parte contra las letras.
+Pecho: la roca con la hoja lima y la corriente partida · STILLPOINT · HOLD STILL.
+Tras generar: recortar por la franja negra central. Si sale azul cobalto en vez de pátina, repetir sin la referencia.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), patina teal (#1FB8A6) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a flooded river rushes from the upper left to the lower right. In the middle of the river the huge title letters stand like one solid block of stone. A calm marble statue sits cross-legged on the top edge of the letters, back straight, eyes closed, both hands resting open on the knees, palms up. The water hits the left side of the letters, splits into two currents that pass above and below the figure's stone, and crashes into foam on the right side; the figure and the letters do not move. The figure's hood and cloak hang perfectly still and vertical, even though everything around is moving: the stillness is the point. The light comes from the upper left.
+TYPOGRAPHY of the back (spell exactly):
+1. Title "STILLPOINT" in huge bold condensed sans-serif capitals, cream, slightly worn like river stone, across the lower middle of the back design; the figure sits on its top edge and the river current breaks against its left side.
+2. The word "still" in an elegant bold italic serif, patina teal, above the title on the right, next to the figure's shoulder.
+3. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals on the right side of the back design, top to bottom: "01 / 12  COLLECTION 02".
+5. At the bottom, centered, two short lines of small bold capitals in cream: "THE WORLD CAN RUSH AROUND YOU" and "WITHOUT MOVING YOU."
+6. Under them, one line of bold capitals in patina teal: "STILLNESS INSIDE MOTION".
+7. A small solid lime circle seal with "01" cut out in black, on the front face of the letter "S", like a stamp on stone.
+THE FIGURE: a gender-neutral marble statue (androgynous slim build, neither clearly male nor female), fully clothed in an oversized hoodie carved in marble with the hood down resting on the shoulders, wide cargo pants and a light draped cloak over the shoulders; no bare torso, no visible muscles, chest or curves that define a gender. Original contemporary face with a serene expression and a short modern haircut (not curly, not resembling any famous statue). Correct anatomy for a seated cross-legged pose.
+THE WATER (the element): the river drawn as bold flowing patina teal currents with clean wave crests and solid shapes where dense, breaking into large round patina halftone dots where the foam opens; it follows the current from upper left to lower right. Patina never colors the marble.
+THE HALO: one clean, perfectly round patina teal disc made only of round halftone dots behind the figure's head and shoulders, dense at the center and smaller toward its edge, partly hidden by the figure.
+THE SPARK: one small leaf resting motionless on the figure's open right palm, solid lime, flat, sharp edges, no glow. It is the only lime element besides the seal.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. A single rounded river stone with two bold patina teal currents splitting around it, and the solid lime leaf resting on top of the stone (the still point, without the figure).
+2. Under it, "STILLPOINT" in bold condensed sans-serif capitals on one line, cream, as wide as the currents.
+3. Under it, one very short line of bold capitals in patina teal: "HOLD STILL."
+4. A small solid lime circle with "01" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for the folds of the hoodie and cloak, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the water and the lower part of the letters dissolve into a halftone fade toward the bottom text, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle, no mist or spray; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: bare torso or visible muscles; logos or brand names; graffiti or paint drips; manga or anime style; mockups, t-shirts, people wearing clothes; frames or rectangles; landscape, trees, mountains or riverbanks; fish or animals; copies of famous statues; any cobalt or royal blue.
+
+Match the illustration style, halftone treatment, typography style and line weight of the reference image, but replace its cobalt blue with patina teal (#1FB8A6) and create these new designs; do not copy the reference figure or its pose.

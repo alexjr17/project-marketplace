@@ -1,0 +1,34 @@
+01 NO GRAVITY · COLECCIÓN 02 · v1 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA: si existe, adjuntar REF-ESTILO-3-retro-scifi.png (solo el panel 3 recortado de la muestra de PROMPT-5-ESTILOS-v2). Si no existe, se genera SIN REFERENCIA. Nunca se adjunta nada de la Collection 01.
+Pecho: parche de misión con la estrella enganchada en el sedal · NO GRAVITY · 01.
+Tras generar: recortar por la franja negra central. Si una de las dos mitades falla, se repite la imagen completa.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration, flat and bold, clever and dreamy. Only three flat ink colors on black: cream (#F4EEDF), tangerine (#F07A2B) and electric violet (#7A5CFF).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a lone astronaut sits relaxed on the upper tip of a large crescent moon, legs dangling over the edge, holding a fishing rod with both hands. The fishing line hangs straight down from the tip of the rod and has hooked a five-pointed star, which pulls the line taut as if it were a fish trying to escape. Behind the scene, a huge ringed planet rises at the lower left, partly hidden by the crescent moon. A few small four-pointed and eight-pointed stars float around. The astronaut is calm and patient: dreams don't fall by themselves, you have to fish them.
+TYPOGRAPHY of the back (spell exactly):
+1. At the top left, small bold monospaced capitals, cream: "COLLECTION 02".
+2. At the top right, small bold monospaced capitals, cream: "01 / 12".
+3. Under them, the title "NO GRAVITY" in a big bold rounded retro-futuristic display font, cream, on one line across the width of the design, with a solid electric violet offset drop shadow under and to the right of each letter.
+4. At the bottom, centered under the scene, one line of bold monospaced capitals, cream: "CATCH YOUR OWN STAR".
+THE FIGURE: a gender-neutral astronaut in a chunky retro 1970s space suit (rounded helmet, bulky backpack, thick gloves, ribbed joints, boots), cream with violet shading. The visor is always CLOSED and opaque, showing a simple tangerine reflection of the hooked star; no face visible. Correct, relaxed sitting pose.
+THE SCENE: the crescent moon in cream with a few carved craters; the ringed planet in electric violet with cream ring bands; shading on the suit, moon and planet made with bold parallel carved lines and flat shapes, like a woodcut, never with dots.
+THE ACCENT: the hooked star, solid tangerine, the brightest and most important shape in the design, with three short solid tangerine motion strokes showing that it pulls.
+
+RIGHT SIDE, the CHEST design: a round mission patch about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. A solid electric violet ring with a thin cream outer edge.
+2. Inside the ring, on black: a fishing line coming down from the top with the solid tangerine star hooked on it, and a small cream crescent moon behind (without the astronaut).
+3. Inside the ring, under the star, "NO GRAVITY" in bold rounded retro capitals, cream, on one line.
+4. At the bottom of the ring, a small solid tangerine circle with "01" cut out in black.
+Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details. It must not resemble any real space agency patch or logo.
+
+RENDERING (both designs): flat vector-like poster illustration with bold confident cream outlines, flat color fills and shading made of solid parallel carved lines; crisp solid edges everywhere; open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows around the illustration and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words, letters or numbers anywhere.
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle or star dust; every line bold (never hairline) and every star at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: visible faces or bodies; logos, brand names, NASA or any real space agency insignia, flags; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.
+
+If a reference image is attached: match its illustration style, line work and finish, but use exactly these three colors and create this new design; do not copy the reference composition.

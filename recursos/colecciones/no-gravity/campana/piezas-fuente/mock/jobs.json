@@ -1,0 +1,20 @@
+[
+{
+"html": "D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/mock/teaser.html",
+"out": "D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/mock/teaser.png",
+"w": 1080,
+"h": 1350
+},
+{
+"html": "D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/mock/carrusel.html",
+"out": "D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/mock/carrusel.png",
+"w": 1080,
+"h": 1350
+},
+{
+"html": "D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/mock/historia.html",
+"out": "D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/mock/historia.png",
+"w": 1080,
+"h": 1920
+}
+]

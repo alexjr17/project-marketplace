@@ -1,0 +1,37 @@
+10 SIGNAL · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Relación figura-título: la figura parte la palabra en dos: "SIG" a la izquierda y "NAL" a la derecha, y ella en medio alza la bengala.
+Pecho: una mano que alza una bengala con llama lima · SIGNAL · BE THE ONE.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a hooded marble figure stands in the very center of the back design, between the two halves of the title, and raises a burning hand flare high above the head with one arm fully extended. The flare is the only light of the scene: the inner edges of the letters next to the figure are lit in cream, the outer ends fade into halftone dots and darkness. A bold spiral of flat solid cobalt smoke shapes (clean edges, breaking into round dots, never soft or blurry) rises from the flare above the figure.
+TYPOGRAPHY of the back (spell exactly):
+1. Title "SIGNAL" in huge bold condensed sans-serif capitals, cream, split in two halves: "SIG" on the left and "NAL" on the right of the figure, both at chest height, reading as one word.
+2. The word "now" in an elegant bold italic serif, cobalt, at the top left beside the smoke.
+3. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals on the right side of the back design, top to bottom: "10 / 12  COLLECTION 01".
+5. At the bottom, centered, two short lines of small bold capitals in cream: "IN A WORLD OF NOISE," and "BE THE ONE CLEAR SIGN."; under them, one line of bold capitals in cobalt: "ONE CLEAR CHOICE".
+6. A small solid lime circle seal with "10" cut out in black, on the figure's chest.
+THE FIGURE: a hooded marble figure in an oversized hoodie carved in marble with the hood up, standing tall, face in the shadow of the hood (original, not resembling any famous statue); correct anatomy and balance for the action.
+THE HALO: the light of the flare drawn as one clean, perfectly round cobalt disc made only of round halftone dots, centered on the flare above the head.
+THE SPARK: the flame of the flare, in lime. It is the only lime element besides the seal: small, sharp, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. a marble hand raising a hand flare, with a solid lime flame and a short spiral of flat solid cobalt smoke.
+2. Under it, "SIGNAL" in bold condensed sans-serif capitals on one line, cream.
+3. Under it, one very short line of bold capitals in cobalt: "BE THE ONE."
+4. A small solid lime circle with "10" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the lower parts dissolve into a halftone fade, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, t-shirt mockups, people wearing clothes, frames or rectangles, columns or ruins without function, copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

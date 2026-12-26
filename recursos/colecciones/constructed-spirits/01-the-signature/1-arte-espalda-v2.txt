@@ -1,0 +1,17 @@
+ARTE DE ESPALDA v2 — 01 / 12 · THE SIGNATURE · prompt para generador externo (es el ARCHIVO FINAL)
+La espalda v2 local es PROVISIONAL. Este prompt da el campo de la ilustración (300 × 290 mm); luego la lámina se compone con tools/lamina.py.
+Sube como imagen 1 (suelta, no en un .zip) `salida/v2/1-espalda-adulto-M-PROVISIONAL-preview-oscura.jpg` como referencia de composición.
+
+Recraft (Vector illustration), export SVG. One image only. Aspect ratio 1:1 (square field of an editorial poster; the text block is added later by a person).
+
+Subject: modernist atelier still life in flat planes. A precision fountain-pen nib descends diagonally from the upper right corner, its tip in the upper middle. From the nib tip ONE unbroken calligraphic ribbon stroke flows down and across the scene, drawing a large open letter C on the left and a looped letter L in the middle (subtle; never readable as a word or a name). Behind: three stepped monolithic stone plinths (left, middle, lower right) and a short smooth wax-seal cylinder resting on the lower right tier. Two thin concentric drafting compass arcs behind the nib.
+
+Exact colors, flat, on a solid #1D1D1D background (the background is the garment, not an ink):
+- ribbon stroke: #ACCF4D only (the single accent; about 10-15 % of the inked area)
+- nib lit facet: #F4F3EE; nib shadow facet, slit and breather hole edges: #737373
+- plinth tops AND plinth faces: #737373, separated from each other only by clean 1.5 mm gaps of background color (no second gray)
+- cylinder: #737373 with a #F4F3EE rim
+- compass arcs: #737373, at least 1.5 mm thick
+Only these three inks: #F4F3EE, #737373, #ACCF4D. Ribbon ends finish in a clean cut at least 1.4 mm wide, never a hairline taper.
+Strict print rules: flat opaque spot inks only, hard vector edges, no gradients, no halftones, no textures, no grain, no glow, no shadows, no mockup, no fabric. Minimum line 1.4 mm at 30 cm wide. Do NOT draw any logo, icon mark, brand mark or signature. Do NOT write any text: typography is added later in vector by a person.
+No hands, no paper, no readable signature, no metallic gradients on the pen.

@@ -1,0 +1,15 @@
+02 ASCEND · PROMPTS DE EXPLORACIÓN · Leonardo FLUX Dev (gratis e ilimitado)
+Ajustes para los tres: FLUX Dev, proporción 2:3 vertical, 4 imágenes, Prompt Enhance apagado.
+Content Reference: intento-2b-leonardo.png a fuerza baja/media (conserva la figura con el bloque y los bloques flotando).
+Style Reference: apagado.
+La IA solo da el ELEMENTO GRÁFICO. El texto lo compongo yo en vector, así que en los prompts no se pide ninguna letra.
+Negative prompt (para los tres): text, letters, words, numbers, watermark, signature, frame, border, stars, trees, gradient, airbrush, fine speckles, noise, photo, 3d render, second moon, face, figure facing viewer
+
+--- A · TIPOGRAFÍA PROTAGONISTA (el elemento se apoya sobre una palabra gigante) ---
+Isolated t-shirt graphic element, two-color screen print, only cobalt blue and off-white on pure black. A small hooded figure seen from behind climbs a diagonal staircase of cut stone blocks, carrying one stone block on its right shoulder with both hands; above the figure the last steps are missing and three loose blocks float toward one large full moon with cobalt halftone craters. Each step has an off-white top face and a cobalt front face. The staircase rises from a low wide cloud bank whose bottom edge is perfectly flat and horizontal, like a shelf, so the whole element can sit on top of a line of big letters. Compact vertical composition, centered, wide empty black margin, bold clean ink outlines, large even round halftone dots, flat colors, no gradients, no text.
+
+--- B · EMBLEMA (el elemento va dentro de un círculo) ---
+Circular vignette t-shirt graphic, two-color screen print, only cobalt blue and off-white on pure black. Inside a perfect circle: one large full moon fills the upper half with cobalt halftone craters; in front of it a small hooded figure seen from behind climbs the last steps of a stone staircase carrying one stone block on its shoulder, three loose blocks float in the gap to the moon; the lower part of the circle is filled with soft off-white clouds with cobalt halftone shadows. The scene is cropped exactly by the circle edge, nothing outside the circle, pure black around. Bold clean ink outlines, large even round halftone dots, flat colors, no gradients, no ring, no text.
+
+--- C · VINTAGE TOUR (el elemento va bajo un título en arco) ---
+Vintage band tour t-shirt illustration, two-color screen print, only cobalt blue and off-white on pure black. A tall narrow composition: one large full moon at the top with cobalt halftone craters; below it a small hooded figure seen from behind carries one stone block on its shoulder up a steep zigzag staircase of cut stone blocks; the last steps are missing and three loose blocks float toward the moon; the staircase rises out of a small cloud that breaks into large round cobalt halftone dots. Slightly worn print texture of solid ink, bold confident outlines, flat colors, empty black space on both sides and above the moon, centered, no gradients, no text.

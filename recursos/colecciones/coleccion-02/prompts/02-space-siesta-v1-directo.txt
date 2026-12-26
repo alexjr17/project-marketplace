@@ -1,0 +1,34 @@
+02 SPACE SIESTA · NO GRAVITY · v1 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE TÉCNICA: adjuntar UN piloto ya generado por el dueño, el más limpio y sin cortes (recomendado: 10 TINTO). Sirve solo para la técnica (línea, sombreado tallado, acabado); la frase final del prompt impide copiar su escena. Nunca adjuntar 03 FROM HERE v2 (la nube de la espalda sale cortada) ni nada de la Collection 01.
+Protagonista: la Luna en persona · Encuadre: panorámica horizontal · Tipografía: C, serif suave de los 70 · Tintas: crema + violeta eléctrico + amarillo sol.
+Relación texto-imagen: el título cuelga bajo la curva de la hamaca.
+Pecho: la luna dormida en su hamaca · DO NOT DISTURB.
+Tras generar: recortar por la franja negra central. Revisar que en la espalda nada termine en un corte recto (nubes, suelo, techos, agua).
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt, sweater and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration: flat shapes, bold confident cream outlines and volume shaded with solid parallel carved lines like a woodcut, never with dots. Sleepy, cozy and funny. Only three flat ink colors on black: cream (#F4EEDF), electric violet (#7A5CFF) and sun yellow (#F6C445).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, composition centered on a wide hammock, with empty black above and below):
+THE STORY (it must make physical sense): a large crescent moon with a calm sleeping face (closed eyes, small content smile) lies curled inside a woven hammock. The hammock hangs between two big four-pointed stars, its two ropes tied around the star points, sagging under the weight of the moon. Three tiny cream stars float out of the moon's mouth like a soft snore. One tip of the crescent hangs lazily over the edge of the hammock.
+TYPOGRAPHY of the back (spell exactly, only these two texts):
+1. Under the hammock, following its curve, the title "SPACE SIESTA" in a heavy, soft, rounded 1970s serif typeface (warm and chunky like a vintage book cover), cream, on one line.
+2. Under the title, centered, one line of small bold monospaced capitals, cream: "DO NOT DISTURB".
+THE MOON: an original crescent moon character in sun yellow with violet carved shading, a simple peaceful face, no gender, no human body.
+THE SCENE: the hammock in cream with bold woven stripes in violet, complete with both ends and ropes; the two stars in cream with carved facets.
+THE ACCENT: the sleeping yellow moon.
+
+SILHOUETTE RULES FOR THE BACK DESIGN (very important: it is printed by direct-to-film on t-shirts, sweaters and hoodies, so nothing can look cut): the back design is ONE complete, closed, freestanding silhouette floating on the black background, like a die-cut sticker. Every element is fully drawn to its own natural end: clouds, smoke and steam close in round curls; any ground ends as a small rounded island with its own drawn bottom edge; water ends in curled wave tips; houses, roofs and objects are complete, with their side walls and ends drawn. No element is cut by a straight line, no element touches or is clipped by an invisible box, no flat horizontal cut at the bottom and no straight vertical cut at the sides. The outer contour of the back design is organic and rounded, with generous black space all around it.
+
+RIGHT SIDE, the CHEST design: a small simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. The yellow crescent moon asleep in a small cream hammock hanging between two cream stars.
+2. Under it, "DO NOT DISTURB" in the same heavy soft 1970s serif, cream.
+Nothing else. Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details.
+
+RENDERING (both designs): flat poster illustration, crisp solid edges everywhere, open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows all around it and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 6 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, crisp and legible; no other words, letters or numbers anywhere (no letter Z).
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle, star dust or haze; every line bold (never hairline), every star and small detail at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: in the back design, cropped elements, straight cut edges, a scene clipped by an invisible box or rectangular vignette, a flat horizontal bottom cut, elements touching the edge of the design area; astronauts; people; beds or pillows; the words "COLLECTION" or any series numbers; logos, brand names, flags, NASA or any real space agency insignia; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.
+
+If a reference image is attached: match only its illustration technique, line work and finish; use exactly these three colors and create this new design; do not copy its subject, characters or composition.

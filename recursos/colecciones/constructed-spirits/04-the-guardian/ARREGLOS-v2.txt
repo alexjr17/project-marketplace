@@ -1,0 +1,8 @@
+ARREGLOS v2 — 04 / 12 · THE GUARDIAN
+
+Si se toca el script (`tools/build_lote1.py`):
+1. Después de cualquier cambio, vuelve a generar y revisa `tools/qa-*.json`: semitransparentes = 0 y solo las tintas de la ficha.
+2. Si aparece una tinta de más, hay una forma sin asignar. Revisa el orden de `sc.add` (lo de arriba recorta lo de abajo).
+3. Si la pérdida con trazo de 1 mm sube de ≈ 2 %, hay líneas finas nuevas: engrósalas en el maestro adulto (≥ 1,4 mm).
+4. Los textos NO se escriben con IA. Si cambia una frase, se cambia en el script (Oswald e Inter de `tools/fonts/`).
+5. El Icon Mark no forma parte de este archivo. Va aparte, desde `web/public/brand/`.

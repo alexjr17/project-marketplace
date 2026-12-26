@@ -1,0 +1,30 @@
+05 THE VISITOR · NO GRAVITY · v2 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA: SIN REFERENCIA (no adjuntar nada de la 01 ni los pilotos v1 del astronauta).
+Protagonista: un alien pequeño · Encuadre: escena de calle · Tipografía: B, extendida técnica · Tintas: crema + teal + amarillo sol.
+Relación texto-imagen: el título es el letrero de la parada de bus.
+Pecho: el letrero de la parada con el platillo pequeño encima · THE VISITOR.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration: flat shapes, bold confident cream outlines and volume shaded with solid parallel carved lines like a woodcut, never with dots. Funny and tender. Only three flat ink colors on black: cream (#F4EEDF), space teal (#2EC4B6) and sun yellow (#F6C445).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): late at night on an empty town sidewalk, a small friendly alien waits at a bus stop. The alien stands on the curb holding a little old suitcase with both hands, looking down the street hopefully. Behind the alien, its round flying saucer is parked badly on the sidewalk, tilted with one side on the curb, like a car parked wrong. A single street lamp next to the bus stop pours a solid cone of yellow light down onto the alien; outside the cone everything is black. A few large four-pointed stars in the sky above. The bus stop is a simple metal pole with a rectangular sign at the top.
+TYPOGRAPHY of the back (spell exactly, only these two texts):
+1. On the bus stop sign, the title "THE VISITOR" in bold wide extended geometric capitals (technical, like old transit signage), cream on a solid teal sign plate, on two lines ("THE" small above "VISITOR" large).
+2. At the bottom, centered under the curb, one line of small bold monospaced capitals, cream: "NOT FROM AROUND HERE".
+THE CHARACTER: an original small alien, round soft body in teal with cream carved shading, three short antennae with round tips, one big friendly eye, short legs, wearing an oversized cream raincoat that is too long for it; cute and a little lost, not scary, no human face, no gender.
+THE SCENE: the curb and sidewalk as a few clean cream lines with carved shading; the saucer in teal with cream rim and small yellow portholes; the lamp post in cream; the light cone in solid yellow with the alien's shadow cut out of it in black.
+THE ACCENT: the cone of yellow lamp light and the saucer portholes.
+
+RIGHT SIDE, the CHEST design: a small simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. The bus stop sign on its short pole, teal plate with "THE VISITOR" in cream wide extended capitals.
+2. A tiny teal flying saucer hovering just above the sign, with yellow portholes.
+Nothing else. Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details.
+
+RENDERING (both designs): flat poster illustration, crisp solid edges everywhere, open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows around it and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, crisp and legible; no other words, letters or numbers anywhere (no bus numbers, no street names).
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; every line bold (never hairline), every star and small detail at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: astronauts, space suits or helmets; humans; the words "COLLECTION" or any series numbers; logos, brand names, flags; existing movie or cartoon aliens; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.

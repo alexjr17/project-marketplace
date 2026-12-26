@@ -1,0 +1,2 @@
+Histórico. Los v1 (astronauta) y v2 (pilotos 03, 05 y 10) quedan sustituidos.
+Prompts vigentes de la colección: ../prompts/ (12 archivos; 03, 05 y 10 en v3 con la regla de silueta cerrada en la espalda).

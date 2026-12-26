@@ -1,0 +1,58 @@
+> AVISO (2026-12-23): el arte descrito aquí (salida/v2) fue RECHAZADO por el dueño. La composición nueva está en ETAPA-3-DIRECCION-ARTISTICA.md; concepto, frase, paleta y aplicación siguen valiendo.
+
+FICHA DE ESTAMPADO v2 — 01 / 12 · THE SIGNATURE
+Colección: COLLECTION 01 — CONSTRUCTED SPIRITS · TOCLEX
+Estado: Concepto: Aprobado (pilar insignia). Paleta y ajustes: Decidido por el director. Arte v2: espalda PROVISIONAL y frente utilizable · En revisión.
+Sustituye a FICHA-ESTAMPADO.txt, que se conserva como histórico. Fuentes: DECISIONES-ETAPA-1.md, DECISIONES-ETAPA-2.md, ETAPA-2-DESARROLLO-CONCEPTUAL.md
+
+CONCEPTO: Identidad y autenticidad: lo que te hace reconocible sin tener que explicarte.
+SIGNIFICADO: Una firma no se improvisa: se repite hasta que es tuya. Una sola línea nace en la plumilla y atraviesa todos los volúmenes sin cortarse.
+INSPIRACIÓN: El escritorio de un calígrafo y la mesa de un diseñador, contados como un bodegón modernista de planos planos. El trazo dibuja una C y una L enlazadas: es un guiño interno al origen del nombre, que no se explica al cliente.
+FRASE IMPRESA (inglés): "IDENTITY BUILT WITH INTENTION"
+
+ELEMENTOS GRÁFICOS Y SU SIGNIFICADO
+  - Trazo continuo C·L (gesto único): La identidad: una línea que no se rompe [Lima #ACCF4D]
+  - Plumilla: La intención y el oficio [Off White + Grafito]
+  - Tres plintos escalonados: Base, carácter y dirección [Grafito, con juntas de tela de 1,5 mm que marcan el volumen]
+  - Cilindro-sello: La permanencia: lo que deja huella [Grafito]
+  - Arcos de compás: Criterio y precisión [Grafito]
+
+COMPOSICIÓN POSTERIOR: Lámina enmarcada (formato A). La plumilla baja desde arriba a la derecha y de su punta nace el trazo lima, que dibuja la C y la L sobre los plintos y el cilindro-sello.
+COMPOSICIÓN FRONTAL: El lazo continuo actual, conservado (decisión 9 de la Etapa 1). El tramo diagonal va en lima y el resto en Off White: es el trazo de la espalda cerrado sobre sí mismo. El lazo es vertical, así que se mide por el alto: 20 cm de alto (≈ 12,4 cm de ancho) en el frente, 10 cm en el pecho y 5,5 cm en gorra.
+
+PALETA DE LA COLECCIÓN (solo para este diseño; la web y los logos conservan los colores de la marca)
+- Prenda oscura (negra): Off White #F4F3EE · Graphite Gray #737373 · Elegant Lime #ACCF4D (3 tintas)
+- Prenda clara (blanco y hueso: supuesto comercial a confirmar): Charcoal Black #1D1D1D · Graphite Gray #737373 · Elegant Lime #ACCF4D. El trazo sigue en lima porque es una masa de 8–12 mm; si la prueba física no lo lee, pasa a Charcoal.
+- Tinta medida en la espalda adulta (oscura): #737373 73,32 %, #ACCF4D 15,83 %, #F4F3EE 10,85 %
+
+TIPOGRAFÍA
+- Título: Oswald Medium, mayúscula de 30 mm, alineado a la izquierda (sello de las 12 láminas).
+- Cabecera "CONSTRUCTED SPIRITS", "01 / 12" y frase: Inter SemiBold, mayúscula de 5,5 mm.
+- Fuentes en tools/fonts/ (licencia SIL OFL).
+
+ARCHIVOS (salida/v2/; cada uno con .svg maestro, .png a 300 ppp, -clara.svg/.png y vistas previas .jpg)
+  - 1-espalda-adulto-M-PROVISIONAL: espalda adulto M — 30,0 × 37,2 cm (3543 × 4390 px)
+  - Infantil 14: 25,0 × 30,1 cm (2953 × 3554 px)
+  - Infantil 12: 22,0 × 26,6 cm (2598 × 3147 px)
+  - 2-frente-20cm-alto: Frente, 20 cm de alto — 12,3 × 19,8 cm (1449 × 2340 px) · tintas: #ACCF4D 13,26 %, #F4F3EE 86,74 %
+  - 3-emblema-pecho-10cm-alto: Pecho izquierdo, 10 cm de alto — 6,2 × 10,0 cm (731 × 1181 px) · tintas: #ACCF4D 13,28 %, #F4F3EE 86,72 %
+  - 4-emblema-gorra-5_5cm-alto: Gorra, 5,5 cm de alto — 3,4 × 5,5 cm (402 × 650 px) · tintas: #ACCF4D 13,23 %, #F4F3EE 86,77 %
+
+APLICACIÓN POR PRENDA Y TALLA
+- Suéter básico (~180 GSM, tipo G5000): espalda adulto M de 30 cm de ancho, centrada; la distancia al cuello se fija en la Etapa 4. Frente según los archivos de arriba.
+- Buzo: la misma espalda, más baja para que no la tape la capucha (medida en la Etapa 4).
+- Infantil 14 y 12: espalda de 25 y 22 cm; frente en la medida de pecho (10 cm).
+- Gorra: solo el emblema.
+- Manga izquierda: Icon Mark OFICIAL desde `web/public/brand/toclex-icon-light.svg` (prenda oscura) o `toclex-icon.svg` (prenda clara). Va a 6–7 cm en adulto y a 5 cm en infantil. Nunca se redibuja ni lo genera una IA. Es un transfer aparte, con los colores de la marca.
+- Etiqueta bordada: HAZLO TUYO.
+- Hang tag: el definido por la marca (55 × 90 mm, "Hecho en Colombia").
+
+CONSIDERACIONES DTF (verificadas en los PNG de salida/v2/)
+- PNG RGBA a 300 ppp, con alfa binario: 0 píxeles semitransparentes en todos los archivos, así que no hay halo.
+- Tintas planas exactas de la paleta de la colección. Sin degradados, halftones ni texturas.
+- Texto: Inter SemiBold con mayúscula de 5,5 mm (asta ≈ 1 mm) y título en Oswald Medium. El texto está convertido a vector y no depende de fuentes instaladas.
+- El SVG tiene una capa (un <path>) por tinta. Es el archivo maestro para el proveedor; el PNG es la copia rasterizada.
+- Infantil: lleva solo `NN / 12` en la cabecera y no lleva caption. El arte se escala, pero el texto sigue a 5,5 mm.
+- Antes de producir: hay que hacer una prueba física en una prenda real (lavado y estiramiento).
+
+- 01: la espalda v2 es PROVISIONAL. Está vectorizada desde una fuente de 864 px, así que sus bordes y detalles no son de imprenta. El final sale del prompt 1-arte-espalda-v2.txt.

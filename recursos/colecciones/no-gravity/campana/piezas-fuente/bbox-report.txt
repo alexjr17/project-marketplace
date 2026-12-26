@@ -1,0 +1,15 @@
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/lookbook-de-la-sesion/00-portada.png encima:12CAMISETAS,/cero gravedad. | sobre-caja:cero gravedad./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/10-tinto/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/07-golazo/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/05-the-visitor/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/03-from-here/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/02-space-siesta/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/12-windows-down/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/06-long-distance/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/09-ride-the-ring/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/11-made-it-work/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/08-star-fisher/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/01-let-it-float/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/04-floating-town/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/los-primeros-en-llevarla/03-post-invitacion.png encima:LATUYA?/Muéstranos.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/del-boceto-a-la-prenda/05-idea-propia.png encima:¿TIENESUNA/idea propia? | encima:idea propia?/La diseñamos contigo. Escríb

@@ -1,0 +1,31 @@
+IMAGE 1 is the STYLE REFERENCE ("THE SIGNATURE", the approved piece of this collection). Copy its illustration style exactly: flat-ink modernist editorial poster art; bold, simplified, recognizable objects with real volume; clear foreground, midground and background with overlapping planes; light and shadow built ONLY from flat planes of color with hard clean edges (a lit face, a mid face and a deep shadow); an elegant interplay of sweeping curves against straight architectural lines; generous negative space; calm, premium, gallery-poster mood.
+Do NOT copy image 1's subject, its pen, its ribbon, its frame, its text or its green colors.
+
+IMAGE 2 is the EXACT PALETTE. Use only these flat colors:
+- Background #1D1D1D everywhere nothing is painted (it is the black t-shirt; deep shadows ARE this background).
+- #F4F3EE Off White
+- #737373 Graphite Gray
+- #ACCF4D Elegant Lime
+
+TASK: create the FRONT emblem (small chest/cap mark of the same piece; centered on the background with empty space around) for piece 04 / 12 "THE GUARDIAN" of the collection CONSTRUCTED SPIRITS.
+Format: ONE square image, 1:1, 1024 x 1024 (or larger), no border.
+
+SCENE:
+A compact emblem: a short round stone arch in slight three-quarter view, the keystone in #ACCF4D, the stones in #F4F3EE with #737373 side faces, and a small still teardrop flame in #F4F3EE inside the arch. Very few bold shapes, readable at 5 cm.
+
+COLOR ROLES:
+- #F4F3EE Off White: stone faces and the flame.
+- #737373 Graphite: stone side faces.
+- #ACCF4D Elegant Lime: the keystone only.
+
+PRINT RULES (this will be printed by DTF on a t-shirt at 30 cm wide, so it must survive printing and washing):
+- Flat opaque solid colors only, hard crisp vector-like edges. NO gradients, NO airbrush, NO glow, NO soft shadows, NO halftone dots, NO grain, NO noise, NO paper texture, NO brush texture.
+- Texture is only allowed as bold parallel hatching lines (each line and each gap at least as thick as 1/250 of the image width) or as clean gaps between stones/boards.
+- Every line and every detail must be bold: nothing thinner than 1/220 of the image width; no hairlines; tapered tips end in a blunt cut, never a needle point; no tiny isolated dots.
+- Break big solid areas with gaps, joints or shadow so no single flat shape is huge.
+- NO text, letters, numbers or signatures anywhere. NO logo, NO icon mark, NO frame or border (the layout and text are added afterwards).
+- No mockup, no t-shirt, no fabric, no photo realism, no 3D render look.
+
+AVOID: crosses, churches, tombstones, shields, swords, lions, armor, aggressive shapes, people.
+
+Before answering, check: only the listed colors on a #1D1D1D background; no text at all; bold lines; flat hard-edged shapes; it looks like the same artist as image 1.

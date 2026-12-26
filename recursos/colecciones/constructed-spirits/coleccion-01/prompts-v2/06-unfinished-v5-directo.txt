@@ -1,0 +1,37 @@
+06 UNFINISHED · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Relación figura-título: el título está tallado en el mismo bloque del que sale la figura: las primeras letras están terminadas y las últimas, a medio cincelar.
+Pecho: un cincel clavado en un bloque a medio tallar · UNFINISHED · STILL SHAPING
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a young marble figure emerges from a rough unfinished block of marble: head, chest and one arm are fully carved and polished, the rest is still raw stone with chisel marks. The title is carved on the front face of that same block: the first letters are cleanly finished, the last letters are only roughed out with chisel marks, and a chisel is still stuck in the last letter. With the finished hand the figure breaks raw stone away from its own shoulder; chips fly outward as cobalt fragments. Both the figure and the word are still being made.
+TYPOGRAPHY of the back (spell exactly):
+1. Title "UNFINISHED" in big bold condensed sans-serif capitals, cream, carved on the front face of the marble block in the lower middle of the back design; left letters crisp, last letters rough and incomplete but still readable.
+2. The word "becoming" in an elegant bold italic serif, cobalt, at the upper right beside the figure's head.
+3. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals on the right side of the back design, top to bottom: "06 / 12  COLLECTION 01".
+5. At the bottom, centered, two short lines of small bold capitals in cream: "I AM NOT DONE. EVERY MARK" and "IS PART OF THE SHAPE."; under them, one line of bold capitals in cobalt: "STILL TAKING SHAPE".
+6. A small solid lime circle seal with "06" cut out in black, on the upper left corner of the block.
+THE FIGURE: an oversized hoodie carved in marble, half pulled down over the finished shoulders, short modern fade haircut, determined expression, chin up. Original contemporary face where a face is visible, short modern hair (not curly, not resembling Michelangelo's David or any famous statue); correct anatomy and balance for the action.
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots behind the figure's head and shoulders.
+THE SPARK: the steel edge of the chisel stuck in the last letter, in lime. It is the only lime element besides the seal: small, sharp, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. a small rough marble block with one corner finished and a chisel stuck in it, the chisel edge in solid lime, a few large cobalt chips flying.
+2. Under it, "UNFINISHED" in bold condensed sans-serif capitals on one line, cream.
+3. Under it, one very short line of bold capitals in cobalt: "STILL SHAPING"
+4. A small solid lime circle with "06" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the lower parts dissolve into a halftone fade, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, mockups, t-shirts, people wearing clothes, frames or rectangles, columns or ruins without function, copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

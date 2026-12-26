@@ -1,0 +1,846 @@
+{
+ "pieces": [
+  {
+   "title": "Teaser 1 · El tinto",
+   "assets": [
+    {
+     "file": "teaser-1-el-tinto/01-teaser.jpg",
+     "label": "Post 4:5 · LO DE TODOS LOS DÍAS, de otro planeta."
+    }
+   ]
+  },
+  {
+   "title": "Teaser 2 · La hamaca",
+   "assets": [
+    {
+     "file": "teaser-2-la-hamaca/01-teaser.jpg",
+     "label": "Post 4:5 · HOY NO me molesten."
+    },
+    {
+     "file": "teaser-2-la-hamaca/02-estado-whatsapp.jpg",
+     "label": "Estado de WhatsApp 9:16 · FALTAN 3 DÍAS · ESCRÍBENOS Y TE AVISAMOS"
+    }
+   ]
+  },
+  {
+   "title": "Historias de cuenta regresiva · El despegue",
+   "assets": [
+    {
+     "file": "historias-de-cuenta-regresiva-el-despegue/01-manana.jpg",
+     "label": "Historia 1 · MAÑANA. (espacio para el sticker de cuenta regresiva entre el titular y el planeta)"
+    },
+    {
+     "file": "historias-de-cuenta-regresiva-el-despegue/02-las-12.jpg",
+     "label": "Historia 2 · MAÑANA SALEN las 12."
+    },
+    {
+     "file": "historias-de-cuenta-regresiva-el-despegue/03-encuesta.jpg",
+     "label": "Historia 3 · ¿ERES DE TINTO, de siesta o de golazo? (espacio para la encuesta Tinto / Siesta / Golazo, debajo de los planetas)"
+    },
+    {
+     "file": "historias-de-cuenta-regresiva-el-despegue/04-estado-whatsapp.jpg",
+     "label": "Estado de WhatsApp D-1 · MAÑANA sale."
+    }
+   ]
+  },
+  {
+   "title": "Portada web de la colección",
+   "assets": [
+    {
+     "file": "portada-web-de-la-coleccion/01-portada-16x9.jpg",
+     "label": "Portada web 16:9 · la imagen principal (sin texto: la tienda pone nombre y botón)"
+    },
+    {
+     "file": "portada-web-de-la-coleccion/02-portada-movil-4x5.jpg",
+     "label": "Portada en el celular 4:5 · la imagen principal"
+    }
+   ]
+  },
+  {
+   "title": "Carrusel Los 12",
+   "assets": [
+    {
+     "file": "carrusel-los-12/01-portada.jpg",
+     "label": "Slide 1 · ¿ERES DE TINTO, de siesta o de golazo?"
+    },
+    {
+     "file": "carrusel-los-12/02-let-it-float.jpg",
+     "label": "Slide 2 · 01 LET IT FLOAT · Suelta lo que te pesa."
+    },
+    {
+     "file": "carrusel-los-12/03-space-siesta.jpg",
+     "label": "Slide 3 · 02 SPACE SIESTA · Hoy no me molesten."
+    },
+    {
+     "file": "carrusel-los-12/04-from-here.jpg",
+     "label": "Slide 4 · 03 FROM HERE · De aquí para el mundo."
+    },
+    {
+     "file": "carrusel-los-12/05-floating-town.jpg",
+     "label": "Slide 5 · 04 FLOATING TOWN · Arma tu propio mundo."
+    },
+    {
+     "file": "carrusel-los-12/06-the-visitor.jpg",
+     "label": "Slide 6 · 05 THE VISITOR · Ser distinto está bien."
+    },
+    {
+     "file": "carrusel-los-12/07-long-distance.jpg",
+     "label": "Slide 7 · 06 LONG DISTANCE · Lejos, pero conectados."
+    },
+    {
+     "file": "carrusel-los-12/08-golazo.jpg",
+     "label": "Slide 8 · 07 GOLAZO · Un golazo de otro planeta."
+    },
+    {
+     "file": "carrusel-los-12/09-star-fisher.jpg",
+     "label": "Slide 9 · 08 STAR FISHER · Pesca tu propia estrella."
+    },
+    {
+     "file": "carrusel-los-12/10-ride-the-ring.jpg",
+     "label": "Slide 10 · 09 RIDE THE RING · Te caes, te paras, sigues."
+    },
+    {
+     "file": "carrusel-los-12/11-tinto.jpg",
+     "label": "Slide 11 · 10 TINTO · Primero el tinto, después todo."
+    },
+    {
+     "file": "carrusel-los-12/12-made-it-work.jpg",
+     "label": "Slide 12 · 11 MADE IT WORK · Con cinta y ganas, funciona."
+    },
+    {
+     "file": "carrusel-los-12/13-windows-down.jpg",
+     "label": "Slide 13 · 12 WINDOWS DOWN · Ventana abajo y a disfrutar."
+    }
+   ]
+  },
+  {
+   "title": "Historias del lanzamiento",
+   "assets": [
+    {
+     "file": "historias-del-lanzamiento/01-hoy.jpg",
+     "label": "Historia 1 · HOY. NO GRAVITY · YA DISPONIBLE"
+    },
+    {
+     "file": "historias-del-lanzamiento/02-tinto.jpg",
+     "label": "Historia 3 · PRIMERO EL TINTO, después todo. (espacio para la encuesta Tinto / Siesta)"
+    },
+    {
+     "file": "historias-del-lanzamiento/03-golazo.jpg",
+     "label": "Historia 4 · UN GOLAZO de otro planeta. (espacio para la mención: etiqueta a tu compañero de partido)"
+    },
+    {
+     "file": "historias-del-lanzamiento/04-colores.jpg",
+     "label": "Historia 5 · EN NEGRO y tres colores más. (10 beige, 07 vinotinto, 02 verde militar)"
+    },
+    {
+     "file": "historias-del-lanzamiento/05-como-comprar.jpg",
+     "label": "Historia 6 · CÓMO COMPRAR (espacio para el sticker de enlace; fijar en destacadas COMPRAR)"
+    }
+   ]
+  },
+  {
+   "title": "Catálogo de WhatsApp",
+   "assets": [
+    {
+     "file": "catalogo-de-whatsapp/01-let-it-float-1-ficha.jpg",
+     "label": "01 LET IT FLOAT · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/01-let-it-float-2-espalda.jpg",
+     "label": "01 LET IT FLOAT · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/01-let-it-float-3-azul-marino.jpg",
+     "label": "01 LET IT FLOAT · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/02-space-siesta-1-ficha.jpg",
+     "label": "02 SPACE SIESTA · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/02-space-siesta-2-espalda.jpg",
+     "label": "02 SPACE SIESTA · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/02-space-siesta-3-azul-marino.jpg",
+     "label": "02 SPACE SIESTA · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/03-from-here-1-ficha.jpg",
+     "label": "03 FROM HERE · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/03-from-here-2-espalda.jpg",
+     "label": "03 FROM HERE · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/03-from-here-3-beige.jpg",
+     "label": "03 FROM HERE · foto 3: camiseta beige"
+    },
+    {
+     "file": "catalogo-de-whatsapp/04-floating-town-1-ficha.jpg",
+     "label": "04 FLOATING TOWN · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/04-floating-town-2-espalda.jpg",
+     "label": "04 FLOATING TOWN · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/04-floating-town-3-azul-marino.jpg",
+     "label": "04 FLOATING TOWN · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/05-the-visitor-1-ficha.jpg",
+     "label": "05 THE VISITOR · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/05-the-visitor-2-espalda.jpg",
+     "label": "05 THE VISITOR · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/05-the-visitor-3-vinotinto.jpg",
+     "label": "05 THE VISITOR · foto 3: camiseta vinotinto"
+    },
+    {
+     "file": "catalogo-de-whatsapp/06-long-distance-1-ficha.jpg",
+     "label": "06 LONG DISTANCE · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/06-long-distance-2-espalda.jpg",
+     "label": "06 LONG DISTANCE · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/06-long-distance-3-gris-oxford.jpg",
+     "label": "06 LONG DISTANCE · foto 3: camiseta gris oxford"
+    },
+    {
+     "file": "catalogo-de-whatsapp/07-golazo-1-ficha.jpg",
+     "label": "07 GOLAZO · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/07-golazo-2-espalda.jpg",
+     "label": "07 GOLAZO · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/07-golazo-3-azul-marino.jpg",
+     "label": "07 GOLAZO · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/08-star-fisher-1-ficha.jpg",
+     "label": "08 STAR FISHER · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/08-star-fisher-2-espalda.jpg",
+     "label": "08 STAR FISHER · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/08-star-fisher-3-azul-marino.jpg",
+     "label": "08 STAR FISHER · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/09-ride-the-ring-1-ficha.jpg",
+     "label": "09 RIDE THE RING · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/09-ride-the-ring-2-espalda.jpg",
+     "label": "09 RIDE THE RING · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/09-ride-the-ring-3-azul-marino.jpg",
+     "label": "09 RIDE THE RING · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/10-tinto-1-ficha.jpg",
+     "label": "10 TINTO · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/10-tinto-2-espalda.jpg",
+     "label": "10 TINTO · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/10-tinto-3-beige.jpg",
+     "label": "10 TINTO · foto 3: camiseta beige"
+    },
+    {
+     "file": "catalogo-de-whatsapp/11-made-it-work-1-ficha.jpg",
+     "label": "11 MADE IT WORK · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/11-made-it-work-2-espalda.jpg",
+     "label": "11 MADE IT WORK · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/11-made-it-work-3-azul-marino.jpg",
+     "label": "11 MADE IT WORK · foto 3: camiseta azul marino"
+    },
+    {
+     "file": "catalogo-de-whatsapp/12-windows-down-1-ficha.jpg",
+     "label": "12 WINDOWS DOWN · foto 1: ficha (espalda, detalle, escudo, colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/12-windows-down-2-espalda.jpg",
+     "label": "12 WINDOWS DOWN · foto 2: espalda con modelo"
+    },
+    {
+     "file": "catalogo-de-whatsapp/12-windows-down-3-azul-marino.jpg",
+     "label": "12 WINDOWS DOWN · foto 3: camiseta azul marino"
+    }
+   ]
+  },
+  {
+   "title": "Marketplace y grupos de Facebook",
+   "assets": [
+    {
+     "file": "marketplace-y-grupos-de-facebook/01-let-it-float-1-ficha.jpg",
+     "label": "01 LET IT FLOAT · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/01-let-it-float-2-espalda.jpg",
+     "label": "01 LET IT FLOAT · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/01-let-it-float-3-frente.jpg",
+     "label": "01 LET IT FLOAT · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/01-let-it-float-4-azul-marino.jpg",
+     "label": "01 LET IT FLOAT · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/02-space-siesta-1-ficha.jpg",
+     "label": "02 SPACE SIESTA · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/02-space-siesta-2-espalda.jpg",
+     "label": "02 SPACE SIESTA · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/02-space-siesta-3-frente.jpg",
+     "label": "02 SPACE SIESTA · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/02-space-siesta-4-azul-marino.jpg",
+     "label": "02 SPACE SIESTA · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/03-from-here-1-ficha.jpg",
+     "label": "03 FROM HERE · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/03-from-here-2-espalda.jpg",
+     "label": "03 FROM HERE · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/03-from-here-3-frente.jpg",
+     "label": "03 FROM HERE · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/03-from-here-4-beige.jpg",
+     "label": "03 FROM HERE · 4 camiseta beige 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/04-floating-town-1-ficha.jpg",
+     "label": "04 FLOATING TOWN · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/04-floating-town-2-espalda.jpg",
+     "label": "04 FLOATING TOWN · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/04-floating-town-3-frente.jpg",
+     "label": "04 FLOATING TOWN · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/04-floating-town-4-azul-marino.jpg",
+     "label": "04 FLOATING TOWN · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/05-the-visitor-1-ficha.jpg",
+     "label": "05 THE VISITOR · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/05-the-visitor-2-espalda.jpg",
+     "label": "05 THE VISITOR · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/05-the-visitor-3-frente.jpg",
+     "label": "05 THE VISITOR · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/05-the-visitor-4-vinotinto.jpg",
+     "label": "05 THE VISITOR · 4 camiseta vinotinto 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/06-long-distance-1-ficha.jpg",
+     "label": "06 LONG DISTANCE · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/06-long-distance-2-espalda.jpg",
+     "label": "06 LONG DISTANCE · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/06-long-distance-3-frente.jpg",
+     "label": "06 LONG DISTANCE · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/06-long-distance-4-gris-oxford.jpg",
+     "label": "06 LONG DISTANCE · 4 camiseta gris oxford 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/07-golazo-1-ficha.jpg",
+     "label": "07 GOLAZO · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/07-golazo-2-espalda.jpg",
+     "label": "07 GOLAZO · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/07-golazo-3-frente.jpg",
+     "label": "07 GOLAZO · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/07-golazo-4-azul-marino.jpg",
+     "label": "07 GOLAZO · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/08-star-fisher-1-ficha.jpg",
+     "label": "08 STAR FISHER · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/08-star-fisher-2-espalda.jpg",
+     "label": "08 STAR FISHER · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/08-star-fisher-3-frente.jpg",
+     "label": "08 STAR FISHER · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/08-star-fisher-4-azul-marino.jpg",
+     "label": "08 STAR FISHER · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/09-ride-the-ring-1-ficha.jpg",
+     "label": "09 RIDE THE RING · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/09-ride-the-ring-2-espalda.jpg",
+     "label": "09 RIDE THE RING · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/09-ride-the-ring-3-frente.jpg",
+     "label": "09 RIDE THE RING · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/09-ride-the-ring-4-azul-marino.jpg",
+     "label": "09 RIDE THE RING · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/10-tinto-1-ficha.jpg",
+     "label": "10 TINTO · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/10-tinto-2-espalda.jpg",
+     "label": "10 TINTO · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/10-tinto-3-frente.jpg",
+     "label": "10 TINTO · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/10-tinto-4-beige.jpg",
+     "label": "10 TINTO · 4 camiseta beige 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/11-made-it-work-1-ficha.jpg",
+     "label": "11 MADE IT WORK · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/11-made-it-work-2-espalda.jpg",
+     "label": "11 MADE IT WORK · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/11-made-it-work-3-frente.jpg",
+     "label": "11 MADE IT WORK · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/11-made-it-work-4-azul-marino.jpg",
+     "label": "11 MADE IT WORK · 4 camiseta azul marino 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/12-windows-down-1-ficha.jpg",
+     "label": "12 WINDOWS DOWN · 1 ficha 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/12-windows-down-2-espalda.jpg",
+     "label": "12 WINDOWS DOWN · 2 espalda con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/12-windows-down-3-frente.jpg",
+     "label": "12 WINDOWS DOWN · 3 frente con modelo 1:1"
+    },
+    {
+     "file": "marketplace-y-grupos-de-facebook/12-windows-down-4-azul-marino.jpg",
+     "label": "12 WINDOWS DOWN · 4 camiseta azul marino 1:1"
+    }
+   ]
+  },
+  {
+   "title": "Lookbook de la sesión",
+   "assets": [
+    {
+     "file": "lookbook-de-la-sesion/00-portada.jpg",
+     "label": "Portada en redes · 12 CAMISETAS, cero gravedad. (reemplaza la foto 1 en Instagram y Facebook)"
+    },
+    {
+     "file": "lookbook-de-la-sesion/01-from-here-espalda.jpg",
+     "label": "Foto 1 · 03 FROM HERE espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/02-let-it-float-frente.jpg",
+     "label": "Foto 2 · 01 LET IT FLOAT frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/03-tinto-espalda.jpg",
+     "label": "Foto 3 · 10 TINTO espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/04-long-distance-frente.jpg",
+     "label": "Foto 4 · 06 LONG DISTANCE frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/05-star-fisher-espalda.jpg",
+     "label": "Foto 5 · 08 STAR FISHER espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/06-space-siesta-frente.jpg",
+     "label": "Foto 6 · 02 SPACE SIESTA frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/07-golazo-espalda.jpg",
+     "label": "Foto 7 · 07 GOLAZO espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/08-floating-town-frente.jpg",
+     "label": "Foto 8 · 04 FLOATING TOWN frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/09-ride-the-ring-espalda.jpg",
+     "label": "Foto 9 · 09 RIDE THE RING espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/10-windows-down-espalda.jpg",
+     "label": "Foto 10 · 12 WINDOWS DOWN espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/11-the-visitor-espalda.jpg",
+     "label": "Foto 11 · 05 THE VISITOR espalda · solo en la página"
+    },
+    {
+     "file": "lookbook-de-la-sesion/12-made-it-work-espalda.jpg",
+     "label": "Foto 12 · 11 MADE IT WORK espalda · solo en la página"
+    }
+   ]
+  },
+  {
+   "title": "Carrusel por diseño (plantilla x12)",
+   "assets": [
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-tinto/01-espalda.jpg",
+     "label": "10 TINTO · 1 espalda · PRIMERO EL TINTO, después todo."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-tinto/02-frente.jpg",
+     "label": "10 TINTO · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-tinto/03-detalle.jpg",
+     "label": "10 TINTO · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-tinto/04-colores.jpg",
+     "label": "10 TINTO · 4 colores · EN NEGRO Y tres colores más. (Blanco, Beige, Azul Marino)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/10-tinto/05-cierre.jpg",
+     "label": "10 TINTO · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-golazo/01-espalda.jpg",
+     "label": "07 GOLAZO · 1 espalda · UN GOLAZO de otro planeta."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-golazo/02-frente.jpg",
+     "label": "07 GOLAZO · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-golazo/03-detalle.jpg",
+     "label": "07 GOLAZO · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-golazo/04-colores.jpg",
+     "label": "07 GOLAZO · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Vinotinto)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/07-golazo/05-cierre.jpg",
+     "label": "07 GOLAZO · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-the-visitor/01-espalda.jpg",
+     "label": "05 THE VISITOR · 1 espalda · SER DISTINTO está bien."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-the-visitor/02-frente.jpg",
+     "label": "05 THE VISITOR · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-the-visitor/03-detalle.jpg",
+     "label": "05 THE VISITOR · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-the-visitor/04-colores.jpg",
+     "label": "05 THE VISITOR · 4 colores · EN NEGRO Y tres colores más. (Azul Marino, Vinotinto, Verde Botella)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/05-the-visitor/05-cierre.jpg",
+     "label": "05 THE VISITOR · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-from-here/01-espalda.jpg",
+     "label": "03 FROM HERE · 1 espalda · DE AQUÍ para el mundo."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-from-here/02-frente.jpg",
+     "label": "03 FROM HERE · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-from-here/03-detalle.jpg",
+     "label": "03 FROM HERE · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-from-here/04-colores.jpg",
+     "label": "03 FROM HERE · 4 colores · EN NEGRO Y tres colores más. (Blanco, Beige, Azul Marino)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/03-from-here/05-cierre.jpg",
+     "label": "03 FROM HERE · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-space-siesta/01-espalda.jpg",
+     "label": "02 SPACE SIESTA · 1 espalda · HOY NO me molesten."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-space-siesta/02-frente.jpg",
+     "label": "02 SPACE SIESTA · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-space-siesta/03-detalle.jpg",
+     "label": "02 SPACE SIESTA · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-space-siesta/04-colores.jpg",
+     "label": "02 SPACE SIESTA · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Verde Militar)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/02-space-siesta/05-cierre.jpg",
+     "label": "02 SPACE SIESTA · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-windows-down/01-espalda.jpg",
+     "label": "12 WINDOWS DOWN · 1 espalda · VENTANA ABAJO y a disfrutar."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-windows-down/02-frente.jpg",
+     "label": "12 WINDOWS DOWN · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-windows-down/03-detalle.jpg",
+     "label": "12 WINDOWS DOWN · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-windows-down/04-colores.jpg",
+     "label": "12 WINDOWS DOWN · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Vinotinto)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/12-windows-down/05-cierre.jpg",
+     "label": "12 WINDOWS DOWN · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-long-distance/01-espalda.jpg",
+     "label": "06 LONG DISTANCE · 1 espalda · LEJOS, PERO conectados."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-long-distance/02-frente.jpg",
+     "label": "06 LONG DISTANCE · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-long-distance/03-detalle.jpg",
+     "label": "06 LONG DISTANCE · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-long-distance/04-colores.jpg",
+     "label": "06 LONG DISTANCE · 4 colores · EN NEGRO Y tres colores más. (Blanco, Gris Oxford, Azul Marino)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/06-long-distance/05-cierre.jpg",
+     "label": "06 LONG DISTANCE · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-ride-the-ring/01-espalda.jpg",
+     "label": "09 RIDE THE RING · 1 espalda · TE CAES, te paras, sigues."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-ride-the-ring/02-frente.jpg",
+     "label": "09 RIDE THE RING · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-ride-the-ring/03-detalle.jpg",
+     "label": "09 RIDE THE RING · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-ride-the-ring/04-colores.jpg",
+     "label": "09 RIDE THE RING · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Vinotinto)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/09-ride-the-ring/05-cierre.jpg",
+     "label": "09 RIDE THE RING · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-made-it-work/01-espalda.jpg",
+     "label": "11 MADE IT WORK · 1 espalda · CON CINTA Y GANAS, funciona."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-made-it-work/02-frente.jpg",
+     "label": "11 MADE IT WORK · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-made-it-work/03-detalle.jpg",
+     "label": "11 MADE IT WORK · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-made-it-work/04-colores.jpg",
+     "label": "11 MADE IT WORK · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Verde Militar)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/11-made-it-work/05-cierre.jpg",
+     "label": "11 MADE IT WORK · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-star-fisher/01-espalda.jpg",
+     "label": "08 STAR FISHER · 1 espalda · PESCA TU propia estrella."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-star-fisher/02-frente.jpg",
+     "label": "08 STAR FISHER · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-star-fisher/03-detalle.jpg",
+     "label": "08 STAR FISHER · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-star-fisher/04-colores.jpg",
+     "label": "08 STAR FISHER · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Vinotinto)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/08-star-fisher/05-cierre.jpg",
+     "label": "08 STAR FISHER · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-let-it-float/01-espalda.jpg",
+     "label": "01 LET IT FLOAT · 1 espalda · SUELTA LO QUE te pesa."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-let-it-float/02-frente.jpg",
+     "label": "01 LET IT FLOAT · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-let-it-float/03-detalle.jpg",
+     "label": "01 LET IT FLOAT · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-let-it-float/04-colores.jpg",
+     "label": "01 LET IT FLOAT · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Vinotinto)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/01-let-it-float/05-cierre.jpg",
+     "label": "01 LET IT FLOAT · 5 cierre · CÓMPRALA EN toclex.com"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-floating-town/01-espalda.jpg",
+     "label": "04 FLOATING TOWN · 1 espalda · ARMA TU propio mundo."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-floating-town/02-frente.jpg",
+     "label": "04 FLOATING TOWN · 2 frente · ESCUDO EN el pecho."
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-floating-town/03-detalle.jpg",
+     "label": "04 FLOATING TOWN · 3 detalle de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-floating-town/04-colores.jpg",
+     "label": "04 FLOATING TOWN · 4 colores · EN NEGRO Y tres colores más. (Blanco, Azul Marino, Vinotinto)"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x12/04-floating-town/05-cierre.jpg",
+     "label": "04 FLOATING TOWN · 5 cierre · CÓMPRALA EN toclex.com"
+    }
+   ]
+  },
+  {
+   "title": "Los primeros en llevarla",
+   "assets": [
+    {
+     "file": "los-primeros-en-llevarla/01-tarjeta-entrega.jpg",
+     "label": "Tarjeta de entrega 1:1 · Gracias por tu compra."
+    },
+    {
+     "file": "los-primeros-en-llevarla/02-historia-invitacion.jpg",
+     "label": "Historia 9:16 · ¿YA TIENES LA TUYA? Muéstranos."
+    },
+    {
+     "file": "los-primeros-en-llevarla/03-post-invitacion.jpg",
+     "label": "Post 4:5 · ¿YA TIENES LA TUYA? Muéstranos."
+    },
+    {
+     "file": "los-primeros-en-llevarla/04-plantilla-foto-cliente.jpg",
+     "label": "Plantilla 9:16 · YA TIENE la suya. (poner encima la foto real del cliente, con su permiso, y su mención)"
+    }
+   ]
+  },
+  {
+   "title": "Del boceto a la prenda",
+   "assets": [
+    {
+     "file": "del-boceto-a-la-prenda/01-asi-nace.jpg",
+     "label": "Slide 1 · ASÍ NACE un diseño."
+    },
+    {
+     "file": "del-boceto-a-la-prenda/02-la-idea.jpg",
+     "label": "Slide 2 · La idea"
+    },
+    {
+     "file": "del-boceto-a-la-prenda/03-el-arte.jpg",
+     "label": "Slide 3 · El arte completo de la espalda"
+    },
+    {
+     "file": "del-boceto-a-la-prenda/04-la-prenda.jpg",
+     "label": "Slide 4 · La prenda: espalda, frente y escudo"
+    },
+    {
+     "file": "del-boceto-a-la-prenda/05-idea-propia.jpg",
+     "label": "Slide 5 · ¿TIENES UNA idea propia? HAZLO TUYO."
+    }
+   ]
+  }
+ ],
+ "copies": [
+  {
+   "src": "D:/laragon/www/project-marketplace/api/database/seeders/data/toclex/colecciones/no-gravity/imagen-principal-16x9.jpg",
+   "file": "portada-web-de-la-coleccion/01-portada-16x9.jpg"
+  },
+  {
+   "src": "D:/laragon/www/project-marketplace/api/database/seeders/data/toclex/colecciones/no-gravity/imagen-principal-4x5.jpg",
+   "file": "portada-web-de-la-coleccion/02-portada-movil-4x5.jpg"
+  }
+ ]
+}

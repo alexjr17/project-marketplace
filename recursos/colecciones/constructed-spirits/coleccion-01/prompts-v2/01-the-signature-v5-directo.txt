@@ -1,0 +1,38 @@
+01 THE SIGNATURE · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Relación figura-título: la figura escribe el título: la mano de mármol con la pluma acaba de terminar la última letra y la tinta sigue en una rúbrica.
+Pecho: el plumín con la gota lima · THE SIGNATURE · YOURS.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a large classical marble hand and forearm enter from the upper right holding an antique fountain pen in a firm writing grip; the nib has just finished the last letter of the title, as if the hand had written the word. From the end of that letter the ink continues as one long cobalt flourish that loops under the whole title like a signature underline and ends in halftone dots. A single drop of lime ink hangs from the tip of the nib.
+TYPOGRAPHY of the back (spell exactly):
+1. The word "THE" in small bold condensed capitals, cream, above the title on the left.
+2. Title "SIGNATURE" in huge bold condensed sans-serif capitals, cream, across the middle of the back design; the pen nib touches the end of the final "E".
+3. The word "yours" in an elegant bold italic serif, cobalt, at the lower left, written along the flourish.
+4. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+5. A vertical line of small bold capitals on the right side of the back design, top to bottom: "01 / 12  COLLECTION 01".
+6. At the bottom, centered, two short lines of small bold capitals in cream: "NO ONE CAN SIGN YOUR NAME FOR YOU." and "EVERY LINE IS PROOF YOU WERE HERE."; under them, one line of bold capitals in cobalt: "IDENTITY BUILT WITH INTENTION".
+7. A small solid lime circle seal with "01" cut out in black, on the marble wrist like a stamp.
+THE FIGURE: a classical marble right hand and forearm, a chunky modern chain bracelet carved in marble on the wrist, the forearm ending in a chipped marble edge that dissolves into halftone dots. Not resembling any famous statue; correct anatomy and balance for the action.
+THE HALO: one clean, perfectly round cobalt disc made only of round halftone dots behind the hand.
+THE SPARK: the drop of lime ink hanging from the nib. It is the only lime element besides the seal: small, sharp, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. a fountain pen nib pointing down with a solid lime drop at its tip and a short cobalt ink loop.
+2. Under it, "THE SIGNATURE" in bold condensed sans-serif capitals on one line, cream.
+3. Under it, one very short line of bold capitals in cobalt: "YOURS."
+4. A small solid lime circle with "01" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the lower parts dissolve into a halftone fade, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, t-shirt mockups, people wearing clothes, frames or rectangles, columns or ruins without function, copies of famous statues.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

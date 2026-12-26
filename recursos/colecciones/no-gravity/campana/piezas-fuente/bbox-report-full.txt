@@ -1,0 +1,102 @@
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/teaser-1-el-tinto/01-teaser.png encima:LOSDÍAS,/de otro planeta.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/teaser-2-la-hamaca/01-teaser.png encima:HOYNO/me molesten.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/teaser-2-la-hamaca/02-estado-whatsapp.png encima:HOYNO/me molesten.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-de-cuenta-regresiva-el-despegue/02-las-12.png encima:MAÑANASALEN/las 12.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-de-cuenta-regresiva-el-despegue/03-encuesta.png encima:TINTO,/de siesta o de golazo?
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-de-cuenta-regresiva-el-despegue/04-estado-whatsapp.png encima:MAÑANA/sale.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/01-portada.png encima:TINTO,/de siesta o de golazo?
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/02-let-it-float.png encima:LETITFLOAT/Suelta lo que te pesa.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/03-space-siesta.png encima:SPACESIESTA/Hoy no me molesten.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/04-from-here.png encima:FROMHERE/De aquí para el mundo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/05-floating-town.png encima:FLOATINGTOWN/Arma tu propio mundo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/06-the-visitor.png encima:THEVISITOR/Ser distinto está bien.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/07-long-distance.png encima:LONGDISTANCE/Lejos, pero conectados.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/08-golazo.png encima:GOLAZO/Un golazo de otro planeta.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/09-star-fisher.png encima:STARFISHER/Pesca tu propia estrella.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/10-ride-the-ring.png encima:RIDETHERING/Te caes, te paras, sigues.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/11-tinto.png encima:TINTO/Primero el tinto, después to
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/12-made-it-work.png encima:MADEITWORK/Con cinta y ganas, funciona.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-los-12/13-windows-down.png encima:WINDOWSDOWN/Ventana abajo y a disfrutar.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-del-lanzamiento/02-tinto.png encima:ELTINTO,/después todo. | sobre-caja:después todo./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-del-lanzamiento/03-golazo.png encima:UNGOLAZO/de otro planeta.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-del-lanzamiento/04-colores.png encima:ENNEGRO/y tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/historias-del-lanzamiento/05-como-comprar.png encima:CÓMO/comprar.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/01-let-it-float-1-ficha.png encima:LETITFLOAT/Suelta lo que te pesa.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/02-space-siesta-1-ficha.png encima:SPACESIESTA/Hoy no me molesten.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/03-from-here-1-ficha.png encima:FROMHERE/De aquí para el mundo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/04-floating-town-1-ficha.png encima:FLOATINGTOWN/Arma tu propio mundo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/05-the-visitor-1-ficha.png encima:THEVISITOR/Ser distinto está bien.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/06-long-distance-1-ficha.png encima:LONGDISTANCE/Lejos, pero conectados.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/07-golazo-1-ficha.png encima:GOLAZO/Un golazo de otro planeta.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/08-star-fisher-1-ficha.png encima:STARFISHER/Pesca tu propia estrella.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/09-ride-the-ring-1-ficha.png encima:RIDETHERING/Te caes, te paras, sigues.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/10-tinto-1-ficha.png encima:TINTO/Primero el tinto, después to
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/11-made-it-work-1-ficha.png encima:MADEITWORK/Con cinta y ganas, funciona.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/catalogo-de-whatsapp/12-windows-down-1-ficha.png encima:WINDOWSDOWN/Ventana abajo y a disfrutar.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/01-let-it-float-1-ficha.png encima:LETITFLOAT/Suelta lo que te pesa.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/02-space-siesta-1-ficha.png encima:SPACESIESTA/Hoy no me molesten.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/03-from-here-1-ficha.png encima:FROMHERE/De aquí para el mundo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/04-floating-town-1-ficha.png encima:FLOATINGTOWN/Arma tu propio mundo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/05-the-visitor-1-ficha.png encima:THEVISITOR/Ser distinto está bien.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/06-long-distance-1-ficha.png encima:LONGDISTANCE/Lejos, pero conectados.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/07-golazo-1-ficha.png encima:GOLAZO/Un golazo de otro planeta.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/08-star-fisher-1-ficha.png encima:STARFISHER/Pesca tu propia estrella.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/09-ride-the-ring-1-ficha.png encima:RIDETHERING/Te caes, te paras, sigues.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/10-tinto-1-ficha.png encima:TINTO/Primero el tinto, después to
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/11-made-it-work-1-ficha.png encima:MADEITWORK/Con cinta y ganas, funciona.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/marketplace-y-grupos-de-facebook/12-windows-down-1-ficha.png encima:WINDOWSDOWN/Ventana abajo y a disfrutar.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/lookbook-de-la-sesion/00-portada.png encima:12CAMISETAS,/cero gravedad. | sobre-caja:cero gravedad./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/10-tinto/01-espalda.png encima:PRIMEROELTINTO,/después todo.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/10-tinto/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/10-tinto/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/10-tinto/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/07-golazo/01-espalda.png encima:UNGOLAZO/de otro planeta. | sobre-caja:de otro planeta./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/07-golazo/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/07-golazo/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/07-golazo/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/05-the-visitor/01-espalda.png encima:SERDISTINTO/está bien. | sobre-caja:está bien./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/05-the-visitor/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/05-the-visitor/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/05-the-visitor/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/03-from-here/01-espalda.png encima:DEAQUÍ/para el mundo. | sobre-caja:para el mundo./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/03-from-here/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/03-from-here/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/03-from-here/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/02-space-siesta/01-espalda.png encima:HOYNO/me molesten. | sobre-caja:me molesten./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/02-space-siesta/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/02-space-siesta/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/02-space-siesta/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/12-windows-down/01-espalda.png encima:VENTANAABAJO/y a disfrutar.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/12-windows-down/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/12-windows-down/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/12-windows-down/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/06-long-distance/01-espalda.png encima:LEJOS,PERO/conectados. | sobre-caja:conectados./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/06-long-distance/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/06-long-distance/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/06-long-distance/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/09-ride-the-ring/01-espalda.png encima:TECAES,/te paras, sigues. | sobre-caja:te paras, sigues./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/09-ride-the-ring/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/09-ride-the-ring/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/09-ride-the-ring/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/11-made-it-work/01-espalda.png encima:CONCINTAYGANAS,/funciona.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/11-made-it-work/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/11-made-it-work/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/11-made-it-work/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/08-star-fisher/01-espalda.png encima:PESCATU/propia estrella. | sobre-caja:propia estrella./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/08-star-fisher/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/08-star-fisher/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/08-star-fisher/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/01-let-it-float/01-espalda.png encima:SUELTALOQUE/te pesa. | sobre-caja:te pesa./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/01-let-it-float/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/01-let-it-float/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/01-let-it-float/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/04-floating-town/01-espalda.png encima:ARMATU/propio mundo. | sobre-caja:propio mundo./foto
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/04-floating-town/02-frente.png encima:ESCUDOEN/el pecho.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/04-floating-town/04-colores.png encima:ENNEGROY/tres colores más.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/carrusel-por-diseno-plantilla-x12/04-floating-town/05-cierre.png encima:CÓMPRALAEN/toclex.com
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/los-primeros-en-llevarla/01-tarjeta-entrega.png encima:GRACIASPOR/tu compra.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/los-primeros-en-llevarla/02-historia-invitacion.png encima:LATUYA?/Muéstranos.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/los-primeros-en-llevarla/03-post-invitacion.png encima:LATUYA?/Muéstranos.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/los-primeros-en-llevarla/04-plantilla-foto-cliente.png encima:YATIENE/la suya. | sobre-caja:la suya./abs
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/del-boceto-a-la-prenda/01-asi-nace.png encima:ASÍNACE/un diseño.
+D:/laragon/www/project-marketplace/recursos/colecciones/no-gravity/campana/piezas-fuente/png/del-boceto-a-la-prenda/05-idea-propia.png encima:¿TIENESUNA/idea propia? | encima:idea propia?/La diseñamos contigo. Escríb

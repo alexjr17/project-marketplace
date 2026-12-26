@@ -1,0 +1,20 @@
+PAQUETE DE GENERACIÓN · 02 / 12 · ASCEND · ESPALDA
+Una carpeta = una imagen a generar. ChatGPT no ve imágenes dentro de un .zip: sube las imágenes SUELTAS, en este orden:
+  1. 01-referencia-estilo-THE-SIGNATURE.jpg
+  2. 02-paleta.png
+
+OPCIÓN A · ChatGPT (GPT-image):
+  1. Chat nuevo. Adjunta las imágenes en el orden de arriba.
+  2. Pega el texto completo de PROMPT-ChatGPT.txt.
+  3. Si sale texto, marco o degradado, pide: "Same image, remove all text/border/gradients, keep only the listed flat colors".
+  4. Descarga el PNG más grande que ofrezca.
+
+OPCIÓN B · Recraft (mejor si quieres SVG): sigue PROMPT-Recraft.txt.
+
+DESPUÉS:
+  5. Guarda la imagen como  02-ascend/salida/generado/espalda.png  (o .svg exportado a PNG de 2048 px).
+  6. Prepárala para DTF (desde constructed-spirits/):
+     python tools/preparar_dtf.py espalda --num 02 --img 02-ascend/salida/generado/espalda.png --titulo "ASCEND" --frase "ELEVATION THROUGH DISCIPLINE" --formato A --sin-lima
+  7. Revisa en 02-ascend/salida/dtf/ las vistas previas oscura y clara, y el qa-espalda.json (semitransparentes = 0; lima ≤ 15 %).
+  8. El texto (CONSTRUCTED SPIRITS, 02 / 12, ASCEND, ELEVATION THROUGH DISCIPLINE) lo pone la herramienta. La IA no lo escribe.
+Reglas DTF: ../../../GUIA-DTF.md · Dirección artística: ../../../ETAPA-3-DIRECCION-ARTISTICA.md

@@ -1,0 +1,70 @@
+PLANTILLA COMÚN · COLLECTION 01 v2 · GPT Image 2.6 Sunburst
+v2 (2026-12-23): semitono primero, halo cobalto, detalle streetwear tallado y rostro original.
+Ajustes fijos: Vertical 2:3 (1024x1536, retrato; si la interfaz tiene selector de tamaño, elegir el vertical, porque el texto del prompt solo no basta) · 2K · Quality High · 1 imagen (más créditos solo si la anterior falla).
+Se rellenan solo {subject}, {modern}, {spirit}, {spark}, {composition} y {extra}. Lo demás no se toca: es lo que hace que las 12 salgan del mismo artista.
+Desde la 2.ª pieza se adjunta la pieza piloto aprobada como referencia y se añade: "Same artist, same engraving technique, line weight, light and palette as the reference image."
+Revisión del director de cada resultado: ¿la figura tiene actitud y se entiende en 2 s? ¿hay solo crema, cobalto y lima? ¿el arriba queda libre para el título y el abajo para el texto? ¿nada se corta con el borde ni lo cruza? ¿al menos el 45 % de la figura deja ver la tela y los bordes se disuelven en puntos? ¿puntos de 0,4 mm o más? ¿el rostro es original (no el David)? ¿no hay letras, graffiti ni manga?
+
+=== v3 (2026-12-23): DISEÑO COMPLETO CON TIPOGRAFÍA DENTRO DE LA IMAGEN ===
+El dueño quiere ver el gráfico terminado, con sus letras. Ejemplo vigente: 11-leap-v3.txt.
+Bloque TYPOGRAPHY para cada pieza (máximo 7 textos, cortos, en inglés, entre comillas y con "spell every word exactly as written"):
+ 1. título "TÍTULO" grande, en condensada bold crema, detrás de la figura;
+ 2. palabra en cursiva serif cobalto (la de la biblia);
+ 3–4. columnas verticales "CONSTRUCTED SPIRITS" y "NN / 12  COLLECTION 01";
+ 5. manifiesto en 2 líneas cortas, en mayúsculas crema;
+ 6. lema en cobalto;
+ 7. sello lima con "NN".
+En la versión de producción, el director recompone esos textos en vector (Oswald, Cormorant e Inter) calcando la composición aprobada, para garantizar la ortografía exacta y los grosores DTF. El texto de la IA es la maqueta, no el archivo final.
+
+=== v4 (2026-12-23): ESTILO APROBADO POR EL DUEÑO (11 LEAP v3) + REGLAS DE SENTIDO PARA LAS 12 ===
+Este estilo es la BASE de la colección: tipografía dentro de la imagen, título grande detrás de la figura, cursiva cobalto, columnas verticales, manifiesto, lema y sello lima, más semitono y halo. Ejemplo vigente: 11-leap-v4.txt.
+Cada prompt lleva un bloque THE STORY antes de TYPOGRAPHY, y debe cumplir:
+ 1. La acción tiene origen, causa y destino: de dónde sale, por qué y hacia dónde va.
+ 2. Los contactos son físicamente reales: el pie apoya en algo, la mano agarra algo; nada flota sin motivo.
+ 3. Cada elemento cumple una función en la historia; se prohíben las ruinas, columnas u objetos decorativos sueltos.
+ 4. El cobalto (el espíritu) es un material de la escena (polvo, esquirlas, humo, tinta) que sale de una fuente real y sigue la física de la acción (los fragmentos caen al lado contrario del impulso).
+ 5. La tipografía participa en la historia cuando se puede (el título es destino, apoyo o superficie).
+ 6. Una sola luz desde arriba a la izquierda, coherente.
+ 7. El halo es un disco limpio y redondo hecho solo de puntos, nunca una nube difusa.
+ 8. La chispa lima es una forma nítida en el punto de máxima intención, sin resplandor.
+ 9. Rostro original con pelo corto contemporáneo; nunca rizos clásicos tipo David.
+FORMATO: la proporción se elige en el selector del nodo (2:3 o portrait); el texto del prompt no la controla.
+
+=== v5 (2026-12-23): ENTREGA ESTÁNDAR ESPALDA + PECHO EN UNA IMAGEN ===
+Cada pieza se genera en 2 pasos:
+ (1) la ESPALDA, sola, en vertical (bloque v4), hasta que el dueño la valide;
+ (2) una imagen 16:9 con la espalda aprobada como referencia a la izquierda (≈ 60 % del ancho) y el EMBLEMA DE PECHO a la derecha (≈ 1/3 del ancho de la espalda), separados por una franja negra de ≥ 10 % que permite recortar limpio. Ejemplo: 11-leap-v5-espalda-pecho.txt.
+Emblema de pecho (las 12 igual): 4 elementos como máximo:
+ a) el objeto o gesto clave de la espalda, simplificado y sin la figura completa, con la chispa lima;
+ b) el TÍTULO en condensada crema;
+ c) el lema en una línea, en cobalto;
+ d) el sello lima con NN.
+Formas planas y pocos puntos grandes: se imprime a 9–10 cm (y a 5,5 cm en gorra, solo a + d).
+Si la espalda se altera en el paso (2), se usa la espalda del paso (1) y del (2) solo el pecho.
+
+=== v5 DIRECTO (2026-12-23): ESTÁNDAR PARA TODAS LAS PIEZAS QUE QUEDAN (regla del dueño) ===
+Cada prompt entrega ESPALDA y PECHO en UNA sola imagen 16:9 desde el primer intento; ya no se valida antes la espalda sola en vertical. (Esto sustituye el paso 1 de la sección v5.)
+Estructura fija (modelos: 02-ascend-v5-directo.txt y 03-the-watcher-v5-directo.txt):
+ - cabecera: modelo de la 11 v4 · 16:9 · 2K · High · 1 imagen · adjuntar 29.png como referencia de ESTILO;
+ - LEFT SIDE = espalda (el 60 % izquierdo, composición vertical): THE STORY, TYPOGRAPHY (7 textos), THE FIGURE, THE HALO, THE SPARK;
+ - RIGHT SIDE = emblema de pecho (1/3 del ancho de la espalda, 4 elementos);
+ - RENDERING, SEPARATION (franja negra ≥ 10 %), TEXT RULES, DTF PRINT RULES, DO NOT INCLUDE;
+ - frase final: "Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose."
+Texto del PECHO: a 9 cm de ancho, una mayúscula de 5,5 mm admite unos 14 caracteres por línea. El título en 1 línea; el lema del pecho es una frase corta de 14 caracteres como máximo (03 "LOOK AGAIN."). Si el lema completo no cabe, va solo en la espalda.
+Recorte: por la franja negra central. Si una de las dos mitades falla, se repite la imagen completa con la misma referencia.
+---
+PORTRAIT ORIENTATION, vertical 2:3 (1024x1536), taller than wide. Artwork for a direct-to-film print on the back of a black oversize t-shirt and hoodie. Pure flat black background (#000000).
+
+SUBJECT: {subject} Contemporary streetwear detail: {modern}. The face is original and contemporary, not a copy of any famous statue.
+
+RENDERING, HALFTONE FIRST (same artist for the whole collection): a bold commercial streetwear illustration of a marble statue, printed in one cream ink (#F4F3EE) on black. Strong confident outlines and a few engraved lines for folds and muscles, but the volume is built mainly with COARSE ROUND HALFTONE DOTS, not with dense hatching: highlights are solid cream, mid tones are large separated dots, shadows are small dots and open black. At least 45 percent of the figure area lets the black shirt show through. The lower third of the figure and all outer edges dissolve into a halftone fade (dots getting smaller and further apart until they disappear into the black), so the print breathes. No gray tones: only cream dots and lines on black.
+
+THE HALO (collection signature): one large flat cobalt blue (#3A62F0) halftone disc behind the head and shoulders, dense dots at its center becoming smaller toward its edge, partly hidden by the figure.
+THE SPIRIT (accent): {spirit} Painted in flat cobalt blue ink, solid where dense and breaking into round cobalt halftone dots at its ends. Cobalt never colors the stone.
+THE SPARK: {spark} It is the only lime green (#ACCF4D) element, small and flat.
+
+COMPOSITION: {composition} Strong, simple, iconic silhouette that reads from three meters away. The figure fills about 65 percent of the canvas height in the lower-middle area. Keep the top 22 percent mostly empty black (only the top of the head or the halo may rise into it) for a large title placed behind the figure, and a clean empty black band in the bottom 15 percent for text. Everything stays inside the canvas with at least 6 percent margin; nothing touches or is cut by the edges, nothing crosses from side to side.
+
+DTF PRINT RULES: exactly three flat ink colors on black (cream, cobalt, lime); halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm at a 30 cm print width; no gradients, no gray, no airbrush, no glow, no blur, no soft shadows, no noise or grain specks; no large solid cream areas bigger than a palm.
+
+DO NOT INCLUDE: any text, letters, numbers, signatures or logos; frames, borders, panels or a rectangle behind the subject; ground plane, horizon line or landscape outside the subject; graffiti, paint drips, manga or anime style; copies of famous statues (no Michelangelo's David); brand names or logos on clothing.{extra}

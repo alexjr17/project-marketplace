@@ -1,0 +1,20 @@
+06 UNFINISHED · GPT Image 2.6 Sunburst · Vertical 2:3 (1024x1536, retrato) · 2K · High · 1 imagen · v2: semitono primero + halo cobalto
+Sin referencia (pieza piloto).
+Se pega TODO el bloque en inglés. El texto lo compone el director: la imagen no lleva ninguna letra.
+Chispa lima de esta pieza: el filo del cincel clavado
+---
+PORTRAIT ORIENTATION, vertical 2:3 (1024x1536), taller than wide. Artwork for a direct-to-film print on the back of a black oversize t-shirt and hoodie. Pure flat black background (#000000).
+
+SUBJECT: a powerful young figure with an original contemporary face (not resembling Michelangelo's David or any famous statue) emerging from a rough, unfinished block of marble: the head, the chest and one arm are fully carved and polished, the rest of the body is still raw stone with visible chisel marks; with the finished hand the figure breaks the rough stone away from its own shoulder, chin up, determined, as if carving itself free. Contemporary streetwear detail: an oversized hoodie carved in marble, draped and half pulled down over the finished shoulders, and a short modern fade haircut. The face is original and contemporary, not a copy of any famous statue.
+
+RENDERING, HALFTONE FIRST (same artist for the whole collection): a bold commercial streetwear illustration of a marble statue, printed in one cream ink (#F4F3EE) on black. Strong confident outlines and a few engraved lines for folds and muscles, but the volume is built mainly with COARSE ROUND HALFTONE DOTS, not with dense hatching: highlights are solid cream, mid tones are large separated dots, shadows are small dots and open black. At least 45 percent of the figure area lets the black shirt show through. The lower third of the figure and all outer edges dissolve into a halftone fade (dots getting smaller and further apart until they disappear into the black), so the print breathes. No gray tones: only cream dots and lines on black.
+
+THE HALO (collection signature): one large flat cobalt blue (#3A62F0) halftone disc behind the head and shoulders, dense dots at its center becoming smaller toward its edge, partly hidden by the figure.
+THE SPIRIT (accent): chips and splinters of marble bursting outward from the rough part of the block as flying cobalt fragments and halftone dots. Painted in flat cobalt blue ink, solid where dense and breaking into round cobalt halftone dots at its ends. Cobalt never colors the stone.
+THE SPARK: the steel edge of a chisel stuck in the raw stone. It is the only lime green (#ACCF4D) element, small and flat.
+
+COMPOSITION: the block is centered and slightly turned in three-quarter view; the finished head rises into the upper area. Strong, simple, iconic silhouette that reads from three meters away. The figure fills about 65 percent of the canvas height in the lower-middle area. Keep the top 22 percent mostly empty black (only the top of the head or the halo may rise into it) for a large title placed behind the figure, and a clean empty black band in the bottom 15 percent for text. Everything stays inside the canvas with at least 6 percent margin; nothing touches or is cut by the edges, nothing crosses from side to side.
+
+DTF PRINT RULES: exactly three flat ink colors on black (cream, cobalt, lime); halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm at a 30 cm print width; no gradients, no gray, no airbrush, no glow, no blur, no soft shadows, no noise or grain specks; no large solid cream areas bigger than a palm.
+
+DO NOT INCLUDE: any text, letters, numbers, signatures or logos; frames, borders, panels or a rectangle behind the subject; ground plane, horizon line or landscape outside the subject; graffiti, paint drips, manga or anime style; copies of famous statues (no Michelangelo's David); brand names or logos on clothing.

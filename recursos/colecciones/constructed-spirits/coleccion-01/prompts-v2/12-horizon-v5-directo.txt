@@ -1,0 +1,37 @@
+12 HORIZON · v5 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · mismo modelo que la 11 v4 · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE ESTILO: adjuntar 29.png (11 LEAP v4 aprobada). Solo estilo; la escena es nueva (frase al final).
+Relación figura-título: el título es la línea del horizonte: las colinas de los Montes de María se apoyan sobre las letras dentro del disco del sol, y la figura de espaldas las mira.
+Pecho: el disco del sol con las colinas y el sendero lima · HORIZON · LOOK FAR.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Only three flat ink colors: cream (#F4F3EE), cobalt blue (#3A62F0) and lime green (#ACCF4D).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): a marble figure seen from behind stands on a rough rock in the lower part of the back design, the cloak moving in the wind, looking at a large sun disc in front of it. Inside the disc, and only inside it, the title sits as the horizon line and the soft rolling hills of the Montes de Maria rise on top of the letters. A bold winding path leads from the figure's rock up through the hills toward the letters. A few flat solid cobalt wind streams (clean edges, no blur) flow around the cloak.
+TYPOGRAPHY of the back (spell exactly):
+1. Title "HORIZON" in huge bold condensed sans-serif capitals, cream, across the middle of the sun disc as the horizon line, with the hills resting on its top edge.
+2. The word "far" in an elegant bold italic serif, cobalt, at the upper right outside the disc.
+3. A vertical line of small bold capitals on the left side of the back design, top to bottom: "CONSTRUCTED SPIRITS".
+4. A vertical line of small bold capitals on the right side of the back design, top to bottom: "12 / 12  COLLECTION 01".
+5. At the bottom, centered, two short lines of small bold capitals in cream: "THE LONG VIEW IS A PROMISE" and "YOU MAKE TO YOURSELF."; under them, one line of bold capitals in cobalt: "THE LONG VIEW".
+6. A small solid lime circle seal with "12" cut out in black, on the rock under the figure's feet.
+THE FIGURE: a calm marble figure seen strictly from behind, wearing a long modern coat carved in marble. Not resembling any famous statue; correct anatomy and balance for the action.
+THE HALO: the sun disc itself, one large clean round disc made only of cobalt halftone dots, dense at its center.
+THE SPARK: the bold winding path through the hills, in lime. It is the only lime element besides the seal: small, sharp, flat, no glow.
+
+RIGHT SIDE, the CHEST design: a small, simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas, made of only four elements, from top to bottom:
+1. a small round cobalt halftone sun disc with three soft cream hills inside and a short solid lime path.
+2. Under it, "HORIZON" in bold condensed sans-serif capitals on one line, cream.
+3. Under it, one very short line of bold capitals in cobalt: "LOOK FAR."
+4. A small solid lime circle with "12" cut out in black, at the lower right of the badge.
+Flat solid shapes and only a few large halftone dots, bold enough to print at 9 cm wide: no thin lines, no tiny dots.
+
+RENDERING, HALFTONE FIRST (both designs): bold commercial illustration in one cream ink, strong outlines, a few engraved lines for muscles and folds, volume built mainly with coarse round halftone dots; at least 45 percent of the figure lets the black shirt show through; the lower parts dissolve into a halftone fade, so the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame, no box. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English, crisp and legible; no other words anywhere.
+DTF PRINT RULES: flat colors only; no gradients, no airbrush, no glow, no blur, no gray, no fine speckle; halftone dots no smaller than 0.4 mm and lines no thinner than 0.6 mm.
+DO NOT INCLUDE: logos or brand names, graffiti or paint drips, manga or anime style, t-shirt mockups, people wearing clothes, frames or rectangles, columns or ruins without function, copies of famous statues. The hills appear only inside the disc; no horizon line outside it.
+
+Match the illustration style, halftone treatment, typography style and colors of the reference image, but create these new designs; do not copy the reference figure or its pose.

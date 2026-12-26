@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373, #ACCF4D.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the BACK illustration (the main artwork of the t-shirt).
+Still life of a tall archive cabinet made of many identical small drawers in a 6 by 7 grid, seen in three-quarter perspective with strong side light from the left. All drawers are closed and identical except ONE, placed off-center, which is pulled out toward the viewer; it casts a long clean shadow across the drawers below. A simple round stool stands at the foot of the cabinet as the curved counterpoint. Calm, precise, Swiss-grid order broken by a single choice.
+Color roles: - #F4F3EE Off White: the lit top and side edges of the cabinet and of the drawers, the stool top. - #737373 Graphite: all identical drawer fronts and the cabinet body. - #ACCF4D Elegant Lime: ONLY the one pulled-out drawer's front (about 3-6 % of the painted area).
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: labels with writing, handles drawn as thin lines, papers flying, people, office clutter, barcodes.

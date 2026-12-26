@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ubicación de estampados · CONSTRUCTED SPIRITS</title>
+<style>
+  :root { --bg:#15161a; --panel:#1e2026; --line:#30333b; --txt:#e8e8ea; --sub:#9a9ca5; --acc:#4d6bff; --ok:#3fb27f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--txt); display:grid; grid-template-columns:330px 1fr; height:100vh; overflow:hidden; }
+  aside { background:var(--panel); border-right:1px solid var(--line); padding:16px; overflow:auto; }
+  h1 { font-size:15px; margin:0 0 2px; letter-spacing:.02em; }
+  .sub { color:var(--sub); font-size:12px; }
+  label { display:block; font-size:12px; color:var(--sub); margin:12px 0 4px; }
+  select, input[type=number] { width:100%; background:#121317; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:7px 9px; font:inherit; }
+  .seg { display:flex; gap:4px; background:#121317; border:1px solid var(--line); border-radius:10px; padding:3px; }
+  .seg button { flex:1; border:0; background:transparent; color:var(--sub); padding:7px 6px; border-radius:7px; cursor:pointer; font:inherit; }
+  .seg button[aria-pressed=true] { background:var(--acc); color:#fff; }
+  .fila { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .ctl { display:grid; grid-template-columns:1fr 74px; gap:8px; align-items:center; }
+  input[type=range] { width:100%; accent-color:var(--acc); }
+  .btn { width:100%; margin-top:8px; padding:9px 10px; border-radius:9px; border:1px solid var(--line); background:#272a32; color:var(--txt); cursor:pointer; font:inherit; }
+  .btn:hover { border-color:#4a4f5c; }
+  .btn.pri { background:var(--acc); border-color:var(--acc); color:#fff; }
+  .btn:disabled { opacity:.5; cursor:wait; }
+  .tag { display:inline-block; font-size:11px; padding:2px 8px; border-radius:99px; border:1px solid var(--line); color:var(--sub); margin-top:8px; }
+  .tag.propia { border-color:var(--ok); color:var(--ok); }
+  hr { border:0; border-top:1px solid var(--line); margin:16px 0; }
+  main { position:relative; overflow:auto; display:flex; align-items:flex-start; justify-content:center; padding:16px; }
+  canvas { background:#000; border-radius:6px; cursor:default; touch-action:none; }
+  #res { display:none; max-height:calc(100vh - 32px); border-radius:6px; }
+  .barra { position:sticky; top:0; display:flex; gap:8px; align-items:center; }
+  #msg { position:fixed; bottom:16px; right:16px; background:#272a32; border:1px solid var(--line); padding:10px 14px; border-radius:10px; display:none; max-width:420px; }
+  .ayuda { font-size:12px; color:var(--sub); margin-top:10px; }
+  kbd { background:#121317; border:1px solid var(--line); border-radius:4px; padding:0 4px; font-size:11px; }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Ubicación de estampados</h1>
+  <div class="sub">CONSTRUCTED SPIRITS · fotos en pareja</div>
+
+  <label for="dis">Diseño</label>
+  <select id="dis"></select>
+
+  <label>Vista</label>
+  <div class="seg" id="vista">
+    <button data-v="frente" aria-pressed="true">Frente · escudo</button>
+    <button data-v="espalda" aria-pressed="false">Espalda</button>
+  </div>
+
+  <label for="pose">Pose de esta vista</label>
+  <select id="pose">
+    <option value="a">A · de pie (la aprobada)</option>
+    <option value="b">B · sentado / caminando</option>
+    <option value="c">C · de cerca / sentados</option>
+  </select>
+
+  <label>Modelo que estás moviendo</label>
+  <div class="seg" id="modelo">
+    <button data-m="m" aria-pressed="true">Mateo</button>
+    <button data-m="v" aria-pressed="false">Valentina</button>
+  </div>
+  <span class="tag" id="origen">Ubicación de la pose</span>
+
+  <hr>
+  <div class="fila">
+    <div><label for="cx">Centro X (px)</label><input type="number" id="cx" step="1"></div>
+    <div><label for="top">Borde de arriba (px)</label><input type="number" id="top" step="1"></div>
+  </div>
+  <label for="w">Tamaño · ancho de la caja</label>
+  <div class="ctl"><input type="range" id="wR" min="30" max="600" step="1"><input type="number" id="w" step="1"></div>
+  <div class="sub" id="cm"></div>
+  <label for="rot">Inclinación (grados)</label>
+  <div class="ctl"><input type="range" id="rotR" min="-20" max="20" step="0.5"><input type="number" id="rot" step="0.5"></div>
+  <label for="alfa">Curva sobre el cuerpo (0 = plano)</label>
+  <div class="ctl"><input type="range" id="alfaR" min="0" max="1.3" step="0.05"><input type="number" id="alfa" step="0.05"></div>
+  <label for="giro">Giro del torso (− izquierda se aleja · + derecha)</label>
+  <div class="ctl"><input type="range" id="giroR" min="-0.6" max="0.6" step="0.02"><input type="number" id="giro" step="0.02"></div>
+  <label for="op">Transparencia de la vista previa</label>
+  <input type="range" id="op" min="0.3" max="1" step="0.05" value="0.9">
+
+  <hr>
+  <div class="sub">Cada cambio se guarda solo en este diseño apenas sueltas el estampado.</div>
+  <button class="btn pri" id="bVer">Ver estampado real</button>
+  <button class="btn" id="bPose">Usar esta ubicación en todos los diseños con esta pose</button>
+  <button class="btn" id="bDesh">Volver a la ubicación de la pose</button>
+
+  <div class="ayuda">
+    Arrastra el estampado para moverlo y la esquina de abajo a la derecha para agrandarlo.
+    Haz clic sobre el otro modelo para cambiarlo.
+    <kbd>←↑→↓</kbd> mueve 1 px (con <kbd>Shift</kbd> 10) · <kbd>+</kbd> <kbd>−</kbd> tamaño.
+  </div>
+</aside>
+<main>
+  <div>
+    <div class="barra">
+      <div class="seg" id="modo" style="margin-bottom:10px;width:280px">
+        <button data-x="ed" aria-pressed="true">Editor</button>
+        <button data-x="res" aria-pressed="false">Estampado real</button>
+      </div>
+      <div class="seg" id="zoom" style="margin-bottom:10px;width:200px">
+        <button data-z="1" aria-pressed="true">Ajustar</button>
+        <button data-z="2" aria-pressed="false">Zoom 2×</button>
+      </div>
+    </div>
+    <canvas id="cv"></canvas>
+    <img id="res" alt="Estampado real">
+  </div>
+</main>
+<div id="msg" role="status"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+const RATIO = { frente: 1, espalda: 38 / 30 };   // alto / ancho de la caja
+const CM = { frente: 9, espalda: 30 };            // ancho real de la caja
+let E = null;                                     // estado del servidor
+let st = { n: 2, vista: 'frente', modelo: 'm', pose: 'a', zoom: 1 };
+let cur = null;                                   // {m:{...}, v:{...}} que se está editando
+let base = new Image(), arte = {}, cache = {};
+const cv = $('cv'), ctx = cv.getContext('2d');
+
+function msg(t, ms = 2500) { const m = $('msg'); m.textContent = t; m.style.display = 'block'; clearTimeout(msg.t); msg.t = setTimeout(() => m.style.display = 'none', ms); }
+const nn = n => String(n).padStart(2, '0');
+const clave = () => `${st.vista}-${st.pose}`;
+const combo = () => E.disenos.find(d => d.n === st.n).combo;
+
+async function api(ruta, cuerpo) {
+  const r = await fetch(ruta, cuerpo ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) } : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.status);
+  return j;
+}
+
+function cargarImg(src) { return new Promise((ok, mal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = mal; i.src = src; }); }
+
+// el arte recortado a lo que tiene tinta (igual que estampar.py)
+async function arteRecortado(n, vista) {
+  const k = `${n}-${vista}`;
+  if (cache[k]) return cache[k];
+  const im = await cargarImg(`/arte/${n}/${vista}`);
+  const c = document.createElement('canvas'); c.width = im.width; c.height = im.height;
+  const x = c.getContext('2d'); x.drawImage(im, 0, 0);
+  const d = x.getImageData(0, 0, c.width, c.height).data;
+  let x0 = c.width, y0 = c.height, x1 = -1, y1 = -1;
+  for (let y = 0; y < c.height; y++) for (let i = 0; i < c.width; i++) if (d[(y * c.width + i) * 4 + 3] > 0) { if (i < x0) x0 = i; if (i > x1) x1 = i; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  const o = document.createElement('canvas'); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
+  o.getContext('2d').drawImage(c, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
+  return cache[k] = o;
+}
+
+function ubicGuardada(modelo) {
+  const propia = (E.propias[nn(st.n)] || {})[clave()];
+  return JSON.parse(JSON.stringify((propia && propia[modelo]) || E.poses[clave()][modelo]));
+}
+
+async function abrir() {
+  const c = combo();
+  st.pose = st.vista === 'frente' ? c[0] : c[1];
+  $('pose').value = st.pose;
+  await cargarVista();
+}
+
+let tGuardar = null;
+function etiqueta(t, ok) { $('origen').textContent = t; $('origen').className = 'tag' + (ok ? ' propia' : ''); }
+function programarGuardado() {
+  if (st.n === 1) { etiqueta('01 aprobado · los cambios no se guardan', false); return; }
+  etiqueta('Guardando…', false);
+  clearTimeout(tGuardar);
+  tGuardar = setTimeout(guardarYa, 400);
+}
+async function guardarYa() {
+  if (!tGuardar) return;
+  clearTimeout(tGuardar); tGuardar = null;
+  try { await guardar('diseno'); etiqueta('Guardado ✓ · ubicación propia de este diseño', true); }
+  catch (e) { etiqueta('No se guardó', false); msg('Error al guardar: ' + e.message, 8000); }
+}
+
+async function cargarVista() {
+  cur = { m: ubicGuardada('m'), v: ubicGuardada('v') };
+  const propia = ((E.propias[nn(st.n)] || {})[clave()]);
+  if (st.n === 1) etiqueta('01 aprobado · no se cambia', false);
+  else etiqueta(propia ? 'Guardado ✓ · ubicación propia de este diseño' : 'Ubicación de la pose (compartida)', !!propia);
+  [base, arte] = await Promise.all([cargarImg(`/base/${clave()}`), arteRecortado(st.n, st.vista)]);
+  ajustarCanvas(); pintarCtl(); dibujar();
+}
+
+function ajustarCanvas() {
+  const alto = (window.innerHeight - 80) * st.zoom;
+  const esc = alto / base.height;
+  cv.width = Math.round(base.width * esc); cv.height = Math.round(alto);
+  cv.esc = esc;
+}
+
+// geometría del arte dentro de la caja (misma cuenta que lote_pareja.py)
+function geo(u) {
+  const aw = arte.width, ah = arte.height;
+  const s = Math.min(u.w / aw, u.h / ah);
+  const tw = aw * s, th = ah * s;
+  let W = tw, a = 0;
+  if (u.alfa > 0) {
+    a = u.alfa * tw / u.w;
+    W = tw * (Math.sin(a + u.giro) - Math.sin(-a + u.giro)) / (2 * a);
+  }
+  return { tw, th, W, a, cx: u.cx, cy: u.top + th / 2 };
+}
+
+function dibujarArte(u, alpha) {
+  const g = geo(u), aw = arte.width, ah = arte.height;
+  ctx.save();
+  ctx.translate(g.cx, g.cy); ctx.rotate(u.rot * Math.PI / 180);
+  ctx.globalAlpha = alpha;
+  if (!g.a) ctx.drawImage(arte, -g.W / 2, -g.th / 2, g.W, g.th);
+  else {
+    const R = (aw / 2) / g.a, t0 = -g.a + u.giro, t1 = g.a + u.giro;
+    const x0 = R * Math.sin(t0), x1 = R * Math.sin(t1), N = 140;
+    for (let k = 0; k < N; k++) {
+      const xa = x0 + k * (x1 - x0) / N, xb = x0 + (k + 1) * (x1 - x0) / N;
+      const ua = (Math.asin(Math.max(-1, Math.min(1, xa / R))) - t0) / (t1 - t0) * aw;
+      const ub = (Math.asin(Math.max(-1, Math.min(1, xb / R))) - t0) / (t1 - t0) * aw;
+      ctx.drawImage(arte, ua, 0, Math.max(ub - ua, 0.5), ah, -g.W / 2 + k * g.W / N, -g.th / 2, g.W / N + 0.6, g.th);
+    }
+  }
+  ctx.restore();
+}
+
+function dibujar() {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.drawImage(base, 0, 0, cv.width, cv.height);
+  ctx.setTransform(cv.esc, 0, 0, cv.esc, 0, 0);
+  const op = +$('op').value;
+  for (const k of ['m', 'v']) {
+    const u = cur[k];
+    dibujarArte(u, op);
+    // caja de impresión
+    const sel = k === st.modelo;
+    ctx.save();
+    ctx.translate(u.cx, u.top + u.h / 2); ctx.rotate(u.rot * Math.PI / 180);
+    ctx.lineWidth = (sel ? 2 : 1) / cv.esc;
+    ctx.setLineDash(sel ? [8 / cv.esc, 5 / cv.esc] : [3 / cv.esc, 4 / cv.esc]);
+    ctx.strokeStyle = sel ? '#6f8bff' : 'rgba(255,255,255,.35)';
+    ctx.strokeRect(-u.w / 2, -u.h / 2, u.w, u.h);
+    if (sel) {
+      ctx.setLineDash([]); ctx.fillStyle = '#6f8bff';
+      const r = 7 / cv.esc; ctx.fillRect(u.w / 2 - r, u.h / 2 - r, 2 * r, 2 * r);
+    }
+    ctx.restore();
+  }
+}
+
+function pintarCtl() {
+  const u = cur[st.modelo];
+  for (const k of ['cx', 'top', 'w', 'rot', 'alfa', 'giro']) { $(k).value = +(+u[k]).toFixed(k === 'alfa' || k === 'giro' ? 2 : 1); if ($(k + 'R')) $(k + 'R').value = u[k]; }
+  $('cm').textContent = `Caja ${CM[st.vista]} × ${st.vista === 'frente' ? 9 : 38} cm · 1 cm = ${(u.w / CM[st.vista]).toFixed(1)} px`;
+}
+
+function set(k, v) {
+  const u = cur[st.modelo];
+  u[k] = +v;
+  if (k === 'w') u.h = Math.round(u.w * RATIO[st.vista] * 10) / 10;
+  pintarCtl(); dibujar(); programarGuardado();
+}
+
+for (const k of ['cx', 'top', 'w', 'rot', 'alfa', 'giro']) {
+  $(k).addEventListener('input', e => set(k, e.target.value));
+  if ($(k + 'R')) $(k + 'R').addEventListener('input', e => set(k, e.target.value));
+}
+$('op').addEventListener('input', dibujar);
+
+// ---- ratón: mover y agrandar ----
+function local(u, px, py) {   // punto de la foto en coordenadas de la caja (sin giro)
+  const r = -u.rot * Math.PI / 180, dx = px - u.cx, dy = py - (u.top + u.h / 2);
+  return { x: dx * Math.cos(r) - dy * Math.sin(r), y: dx * Math.sin(r) + dy * Math.cos(r) };
+}
+let drag = null;
+cv.addEventListener('pointerdown', e => {
+  const b = cv.getBoundingClientRect();
+  const px = (e.clientX - b.left) / cv.esc, py = (e.clientY - b.top) / cv.esc;
+  const orden = [st.modelo, st.modelo === 'm' ? 'v' : 'm'];
+  for (const k of orden) {
+    const u = cur[k], p = local(u, px, py), tol = 12 / cv.esc;
+    const esquina = Math.abs(p.x - u.w / 2) < tol && Math.abs(p.y - u.h / 2) < tol;
+    if (esquina || (Math.abs(p.x) <= u.w / 2 && Math.abs(p.y) <= u.h / 2)) {
+      if (k !== st.modelo) elegirModelo(k);
+      drag = { tipo: esquina && k === st.modelo ? 'tam' : 'mover', px, py, u0: { ...u } };
+      cv.setPointerCapture(e.pointerId);
+      return;
+    }
+  }
+});
+cv.addEventListener('pointermove', e => {
+  const b = cv.getBoundingClientRect();
+  const px = (e.clientX - b.left) / cv.esc, py = (e.clientY - b.top) / cv.esc;
+  if (!drag) {
+    const u = cur[st.modelo], p = local(u, px, py), tol = 12 / cv.esc;
+    cv.style.cursor = (Math.abs(p.x - u.w / 2) < tol && Math.abs(p.y - u.h / 2) < tol) ? 'nwse-resize'
+      : (Math.abs(p.x) <= u.w / 2 && Math.abs(p.y) <= u.h / 2) ? 'move' : 'default';
+    return;
+  }
+  const u = cur[st.modelo];
+  if (drag.tipo === 'mover') { u.cx = Math.round(drag.u0.cx + px - drag.px); u.top = Math.round(drag.u0.top + py - drag.py); }
+  else {
+    const p = local(drag.u0, px, py);
+    const w = Math.max(30, Math.round(Math.max(p.x * 2, (p.y + drag.u0.h / 2) / RATIO[st.vista])));
+    u.w = w; u.h = Math.round(w * RATIO[st.vista] * 10) / 10;
+  }
+  pintarCtl(); dibujar();
+});
+cv.addEventListener('pointerup', () => { if (drag) programarGuardado(); drag = null; });
+
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+  const u = cur && cur[st.modelo]; if (!u) return;
+  const d = e.shiftKey ? 10 : 1;
+  const m = { ArrowLeft: ['cx', -d], ArrowRight: ['cx', d], ArrowUp: ['top', -d], ArrowDown: ['top', d], '+': ['w', d], '=': ['w', d], '-': ['w', -d] }[e.key];
+  if (!m) return;
+  e.preventDefault(); set(m[0], u[m[0]] + m[1]);
+});
+
+// ---- controles de arriba ----
+function seg(id, attr, fn) {
+  $(id).addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    for (const x of $(id).querySelectorAll('button')) x.setAttribute('aria-pressed', x === b);
+    fn(b.dataset[attr]);
+  });
+}
+function elegirModelo(k) {
+  st.modelo = k;
+  for (const x of $('modelo').querySelectorAll('button')) x.setAttribute('aria-pressed', x.dataset.m === k);
+  pintarCtl(); dibujar();
+}
+seg('vista', 'v', async v => { await guardarYa(); st.vista = v; verEditor(); abrir(); });
+seg('modelo', 'm', elegirModelo);
+seg('zoom', 'z', z => { st.zoom = +z; ajustarCanvas(); dibujar(); });
+seg('modo', 'x', x => x === 'ed' ? verEditor() : verResultado());
+$('dis').addEventListener('change', async e => { await guardarYa(); st.n = +e.target.value; verEditor(); abrir(); });
+$('pose').addEventListener('change', async e => {
+  await guardarYa();
+  if (st.n === 1) { e.target.value = st.pose; msg('El 01 ya está aprobado'); return; }
+  st.pose = e.target.value;
+  const c = combo().split('');
+  c[st.vista === 'frente' ? 0 : 1] = st.pose;
+  E.disenos.find(d => d.n === st.n).combo = c.join('');
+  try { await api('/api/guardar', { n: st.n, clave: clave(), alcance: 'combo', combo: combo() }); E = await api('/api/estado'); }
+  catch (err) { msg('Error: ' + err.message, 6000); }
+  cargarVista();
+});
+
+function verEditor() {
+  $('res').style.display = 'none'; cv.style.display = '';
+  for (const x of $('modo').querySelectorAll('button')) x.setAttribute('aria-pressed', x.dataset.x === 'ed');
+}
+function verResultado() {
+  const foto = st.vista === 'frente' ? '01-principal' : '02-espalda';
+  $('res').src = `/salida/${st.n}/${foto}?t=${Date.now()}`;
+  $('res').style.display = 'block'; cv.style.display = 'none';
+  for (const x of $('modo').querySelectorAll('button')) x.setAttribute('aria-pressed', x.dataset.x === 'res');
+}
+
+async function guardar(alcance) {
+  if (st.n === 1) throw new Error('El 01 ya está aprobado: no se cambia desde aquí');
+  await api('/api/guardar', { n: st.n, clave: clave(), alcance, m: cur.m, v: cur.v, combo: combo() });
+  E = await api('/api/estado');
+}
+function ocupado(si) { for (const b of document.querySelectorAll('.btn')) b.disabled = si; }
+
+$('bPose').addEventListener('click', async () => {
+  const usan = E.disenos.filter(d => (st.vista === 'frente' ? d.combo[0] : d.combo[1]) === st.pose).map(d => nn(d.n));
+  if (st.n === 1) return msg('El 01 ya está aprobado');
+  if (!confirm(`Esta ubicación se usará en ${st.vista} pose ${st.pose.toUpperCase()} de los diseños ${usan.join(', ')}, y reemplaza los ajustes propios de esa pose. ¿Seguir?`)) return;
+  ocupado(true);
+  try { await guardar('pose'); await cargarVista(); msg('Guardado para la pose ' + st.pose.toUpperCase()); } catch (e) { msg('Error: ' + e.message, 6000); }
+  ocupado(false);
+});
+$('bVer').addEventListener('click', async () => {
+  ocupado(true); msg('Estampando… (unos segundos)', 20000);
+  try {
+    if (st.n !== 1) { tGuardar = tGuardar || 1; await guardarYa(); }
+    await api('/api/estampar', { n: [st.n] });
+    await cargarVista(); verResultado(); msg('Listo: así queda estampado');
+  } catch (e) { msg('Error: ' + e.message, 8000); }
+  ocupado(false);
+});
+$('bDesh').addEventListener('click', async () => {
+  if (st.n === 1) return;
+  if (!confirm('Se borra la ubicación propia de este diseño en esta vista y vuelve a la de la pose. ¿Seguir?')) return;
+  clearTimeout(tGuardar); tGuardar = null;
+  try { await api('/api/guardar', { n: st.n, clave: clave(), alcance: 'quitar' }); E = await api('/api/estado'); await cargarVista(); msg('Volvió a la ubicación de la pose'); }
+  catch (e) { msg('Error: ' + e.message, 6000); }
+});
+window.addEventListener('beforeunload', e => { if (tGuardar) { guardarYa(); e.preventDefault(); } });
+window.addEventListener('resize', () => { if (base.width) { ajustarCanvas(); dibujar(); } });
+
+(async () => {
+  E = await api('/api/estado');
+  $('dis').innerHTML = E.disenos.map(d => `<option value="${d.n}">${nn(d.n)} · ${d.nombre}${d.n === 1 ? ' (aprobado)' : ''}</option>`).join('');
+  $('dis').value = st.n;
+  abrir();
+})();
+</script>
+</body>
+</html>

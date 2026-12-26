@@ -1,0 +1,25 @@
+02 ASCEND · PLAN DE ITERACIÓN (director). Estado: PROPUESTA; no se ha generado nada todavía.
+
+Idea de la pieza: la disciplina es construir cada escalón uno mismo. La figura sube cargando el siguiente bloque, y los últimos escalones aún no existen.
+Paleta desde el origen: Cobalt #3A62F0 + Off White #F4F3EE sobre tela negra. Sin lima (decisión 9).
+
+Cómo se revisa cada intento (si una respuesta es "no", se anota y se corrige en el prompt siguiente):
+ 1. Sentido: ¿se ve que la figura carga un bloque y que falta el tramo final? ¿Hay una sola luna? ¿La escalera se apoya en las nubes y no está cortada?
+ 2. Forma en 2 segundos: ¿la silueta de escalera, figura y luna se lee a 3 m?
+ 3. Aire: ¿hay ≈ 30–40 % de negro alrededor? ¿Los bordes se disuelven en puntos, sin rectángulo?
+ 4. Textura: ¿hay semitono de puntos gruesos y no un degradado?
+ 5. Color: ¿solo cobalto y hueso? ¿El cobalto da carácter sin ensuciar?
+ 6. ¿Se vende? ¿Una persona de 18 a 35 años se la pondría?
+ 7. DTF: ¿hay líneas finísimas, motas o textos falsos? ¿Las masas son demasiado grandes?
+
+Palancas por intento (se cambia 1–2 cosas cada vez, no todo):
+ - Si la figura no se lee o no carga el bloque: acercar el encuadre (la figura más grande, a 1/5 del alto) y describir el bloque "held with both hands on the right shoulder".
+ - Si la escalera sale recta y aburrida: "zigzag staircase" o "spiral of floating blocks", con la luna detrás de la cima.
+ - Si sale saturada o sin aire: "the scene occupies only the central 60 percent" y "large empty black sky".
+ - Si sale degradado en lugar de puntos: "screen print with only two flat inks, halftone dots instead of any gradient".
+ - Si aparecen colores extra: repetir "only two inks: cobalt blue and off-white" al inicio y al final.
+ - Si inventa texto: quitar la palabra "poster" y usar "artwork".
+
+Presupuesto: 3–4 intentos. Si en el 4.º no está bien, se cambia de enfoque (vista lateral de la escalera contra la luna llena, en silueta) en lugar de seguir puliendo.
+Cada intento se guarda aquí como intento-N.png + que-cambio-N.txt.
+Preparación DTF al final (mínima): solo se fijan las tintas a los dos hex, se reconstruye la trama donde el punto de la IA sea irregular o menor de 0,4 mm, y se limpian motas y artefactos. No se retiñe.

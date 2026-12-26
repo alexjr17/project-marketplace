@@ -1,0 +1,10 @@
+RECRAFT · estilo "Vector art" (o "Digital illustration > flat"), 1:1, exporta SVG.
+Sube como referencia de estilo la imagen 01-referencia-estilo-THE-SIGNATURE.jpg (Style > Image reference).
+Fija la paleta en Recraft con exactamente: #1D1D1D (fondo), #F4F3EE, #737373, #ACCF4D.
+
+Prompt (en inglés):
+Flat-ink modernist editorial poster illustration in the exact style of the reference image, the BACK illustration (the main artwork of the t-shirt).
+A massive round stone arch with real volume, seen in a slight three-quarter view, standing on a ground line. Seven thick chamfered voussoirs with clean joints between them; the central keystone slightly taller. Stepped stone buttresses at both feet. OUTSIDE the arch: wind and rain as bold parallel diagonal strokes coming from the upper left that stop exactly at the arch's outline. INSIDE, sheltered in the calm dark chamber: a small simple oil lamp on a low stone plinth, its flame a still, upright teardrop. Pressure outside, stillness inside. Serene and monumental.
+Color roles: - #F4F3EE Off White: the lit front faces of the stones and the small still flame. - #737373 Graphite: the chamfered side faces of the stones, the buttresses, the lamp, the plinth, the rain/wind strokes. - #ACCF4D Elegant Lime: ONLY the keystone (about 5-8 % of the painted area).
+Solid #1D1D1D background. Flat opaque colors, hard vector edges, bold lines only, no gradients, no halftone, no texture, no text, no letters, no logo, no border.
+Avoid: crosses, churches, tombstones, shields, swords, lions, armor, aggressive shapes, people.

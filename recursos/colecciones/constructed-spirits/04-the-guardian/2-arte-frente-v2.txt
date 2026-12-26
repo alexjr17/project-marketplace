@@ -1,0 +1,9 @@
+ARTE DE FRENTE — 04 / 12 · THE GUARDIAN
+
+El ARCHIVO MAESTRO de esta pieza es el SVG vectorial generado en local (`salida/v2/2-frente-20cm.svg`, con `tools/build_lote1.py`). NO hace falta un generador externo.
+Este prompt solo sirve para explorar una variante o para rehacer el arte si se pierde el script.
+
+Recraft (Vector illustration), SVG, 1:1, one image only.
+Front emblem: the #ACCF4D keystone locked between two #F4F3EE arch shoulders, a small #F4F3EE sphere below inside the arch.
+Exact flat inks on a solid #1D1D1D background: #F4F3EE, #737373, #ACCF4D.
+Strict print rules: flat opaque spot inks only, hard vector edges, no gradients, no halftones, no textures, no grain, no glow, no shadows, no mockup, no fabric. Minimum line 1.4 mm at 30 cm wide. Do NOT draw any logo, icon mark, brand mark or signature. Do NOT write any text: typography is added later in vector by a person.

@@ -1,0 +1,56 @@
+> AVISO (2026-12-23): el arte descrito aquí (salida/v2) fue RECHAZADO por el dueño. La composición nueva está en ETAPA-3-DIRECCION-ARTISTICA.md; concepto, frase, paleta y aplicación siguen valiendo.
+
+FICHA DE ESTAMPADO v2 — 10 / 12 · SIGNAL
+Colección: COLLECTION 01 — CONSTRUCTED SPIRITS · TOCLEX
+Estado: Propuesta anterior (antes 11), ajustada. Concepto y composición: Decidido por el director. Arte v2: vector final · En revisión.
+Sustituye a FICHA-ESTAMPADO.txt, que se conserva como histórico. Fuentes: DECISIONES-ETAPA-1.md, DECISIONES-ETAPA-2.md, ETAPA-2-DESARROLLO-CONCEPTUAL.md
+
+CONCEPTO: Discernimiento: elegir lo esencial. No es ver lo oculto (eso es 03): es elegir.
+SIGNIFICADO: Un orden perfecto de piezas iguales y una sola que alguien decidió sacar de la fila.
+INSPIRACIÓN: La retícula de la gráfica suiza como método de orden, no como copia de un cartel concreto.
+FRASE IMPRESA (inglés): "ONE CLEAR CHOICE"
+
+ELEMENTOS GRÁFICOS Y SU SIGNIFICADO
+  - Retícula de 8 × 8 bloques iguales de 12 × 20 mm: El ruido: lo constante y repetido [Graphite Gray #737373]
+  - Un bloque desplazado medio módulo a la derecha, con su sitio vacío (gesto único): La decisión que sale de la norma [Lima #ACCF4D]
+  - Título y caption: [Off White / Grafito]
+
+COMPOSICIÓN POSTERIOR: Composición libre (formato C): la retícula ocupa todo el campo, sin marco. El bloque lima está en la fila 5, columna 6. Se quitó el punto focal de la versión anterior.
+COMPOSICIÓN FRONTAL: Retícula de 3 × 3 con el bloque central lima desplazado medio módulo.
+
+PALETA DE LA COLECCIÓN (solo para este diseño; la web y los logos conservan los colores de la marca)
+- Prenda oscura (negra): Graphite Gray #737373 · Elegant Lime #ACCF4D · Off White #F4F3EE (título)
+- Prenda clara (blanco y hueso: supuesto comercial a confirmar): Graphite Gray #737373 · Elegant Lime #ACCF4D · Charcoal Black #1D1D1D (título). El desplazamiento hace que el gesto se lea aunque el lima pierda contraste.
+- Tinta medida en la espalda adulta (oscura): #737373 90,38 %, #ACCF4D 1,32 %, #F4F3EE 8,3 %
+
+TIPOGRAFÍA
+- Título: Oswald Medium, mayúscula de 30 mm, alineado a la izquierda (sello de las 12 láminas).
+- Cabecera "CONSTRUCTED SPIRITS", "10 / 12" y frase: Inter SemiBold, mayúscula de 5,5 mm.
+- Fuentes en tools/fonts/ (licencia SIL OFL).
+
+ARCHIVOS (salida/v2/; cada uno con .svg maestro, .png a 300 ppp, -clara.svg/.png y vistas previas .jpg)
+  - 1-espalda-adulto-M: espalda adulto M — 30,0 × 37,2 cm (3543 × 4390 px)
+  - Infantil 14: 25,0 × 30,1 cm (2953 × 3554 px)
+  - Infantil 12: 22,0 × 26,6 cm (2598 × 3147 px)
+  - 2-frente-20cm: Frente, 20 cm de ancho — 14,0 × 13,4 cm (1654 × 1583 px) · tintas: #737373 88,83 %, #ACCF4D 11,17 %
+  - 3-emblema-pecho-10cm: Pecho izquierdo, 10 cm — 10,0 × 9,6 cm (1181 × 1130 px) · tintas: #737373 88,8 %, #ACCF4D 11,2 %
+  - 4-emblema-gorra-5_5cm: Gorra, 5,5 cm — 5,5 × 5,3 cm (650 × 622 px) · tintas: #737373 88,85 %, #ACCF4D 11,15 %
+
+APLICACIÓN POR PRENDA Y TALLA
+- Suéter básico (~180 GSM, tipo G5000): espalda adulto M de 30 cm de ancho, centrada; la distancia al cuello se fija en la Etapa 4. Frente según los archivos de arriba.
+- Buzo: la misma espalda, más baja para que no la tape la capucha (medida en la Etapa 4).
+- Infantil 14 y 12: espalda de 25 y 22 cm; frente en la medida de pecho (10 cm).
+- Gorra: solo el emblema.
+- Manga izquierda: Icon Mark OFICIAL desde `web/public/brand/toclex-icon-light.svg` (prenda oscura) o `toclex-icon.svg` (prenda clara). Va a 6–7 cm en adulto y a 5 cm en infantil. Nunca se redibuja ni lo genera una IA. Es un transfer aparte, con los colores de la marca.
+- Etiqueta bordada: HAZLO TUYO.
+- Hang tag: el definido por la marca (55 × 90 mm, "Hecho en Colombia").
+
+CONSIDERACIONES DTF (verificadas en los PNG de salida/v2/)
+- PNG RGBA a 300 ppp, con alfa binario: 0 píxeles semitransparentes en todos los archivos, así que no hay halo.
+- Tintas planas exactas de la paleta de la colección. Sin degradados, halftones ni texturas.
+- Texto: Inter SemiBold con mayúscula de 5,5 mm (asta ≈ 1 mm) y título en Oswald Medium. El texto está convertido a vector y no depende de fuentes instaladas.
+- El SVG tiene una capa (un <path>) por tinta. Es el archivo maestro para el proveedor; el PNG es la copia rasterizada.
+- Infantil: lleva solo `NN / 12` en la cabecera y no lleva caption. El arte se escala, pero el texto sigue a 5,5 mm.
+- Antes de producir: hay que hacer una prueba física en una prenda real (lavado y estiramiento).
+
+

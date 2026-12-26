@@ -1,0 +1,33 @@
+06 LONG DISTANCE · NO GRAVITY · v3 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA DE TÉCNICA: adjuntar el 10 TINTO ya generado (solo técnica). Nunca adjuntar 03 FROM HERE v2 ni nada de la Collection 01.
+Vuelve la escena que el dueño prefirió (astronauta en la Luna con teléfono de latas hasta la Tierra), adaptada a NO GRAVITY v2: sin "COLLECTION" ni números, tintas crema + violeta + teal, serif suave de los 70 y silueta cerrada. Es la única pieza con astronauta de la colección.
+Pecho: dos latas unidas por la cuerda · LONG DISTANCE.
+Tras generar: recortar por la franja negra central. Revisar que en la espalda nada termine en un corte recto.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt, sweater and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration: flat shapes, bold confident cream outlines and volume shaded with solid parallel carved lines like a woodcut, never with dots. Tender and clever. Only three flat ink colors on black: cream (#F4EEDF), electric violet (#7A5CFF) and space teal (#2EC4B6).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition with a long diagonal):
+THE STORY (it must make physical sense): a lone astronaut sits on a small rock on a small rounded piece of the Moon at the upper left of the scene (the piece of Moon ground is a complete rounded island with its own curved bottom edge and a few carved craters). The astronaut holds a tin-can telephone against the side of the helmet with one hand. The tight string of the tin-can telephone leaves the can and travels in one long, smooth curve down across the scene to a small planet Earth at the lower right, where it ends at a tiny second tin can resting on top of the Earth. The Earth is simple: cream continents on an electric violet ocean, a complete closed circle. The astronaut leans slightly toward the Earth, listening. A few four-pointed stars float in the black. Far from home, but still connected.
+TYPOGRAPHY of the back (spell exactly, only these two texts):
+1. Above the Moon and the astronaut, the title "LONG DISTANCE" in a heavy, soft, rounded 1970s serif typeface (warm and chunky like a vintage book cover), cream, stacked on two lines ("LONG" above "DISTANCE"), with a solid electric violet offset drop shadow.
+2. At the bottom, centered under the Earth, one line of small bold monospaced capitals, cream: "STILL CONNECTED".
+THE FIGURE: a gender-neutral astronaut in a chunky retro 1970s space suit (rounded helmet, bulky backpack, thick gloves, ribbed joints, boots), cream with violet carved shading. The visor is CLOSED and opaque, showing a small teal reflection of the Earth; no face visible. Correct seated pose, one arm raised holding the can to the helmet.
+THE SCENE: the piece of Moon ground in cream with violet carved craters and a rounded bottom edge; the Earth small and round; the stars in cream; shading made with bold parallel carved lines and flat shapes, never with dots.
+THE ACCENT: the tin-can telephone string, one continuous bold solid teal line (clearly thicker than a hairline) from the astronaut's can to the can on Earth; both tin cans in teal with cream highlights.
+
+SILHOUETTE RULES FOR THE BACK DESIGN (very important: it is printed by direct-to-film on t-shirts, sweaters and hoodies, so nothing can look cut): the back design is ONE complete, closed, freestanding silhouette floating on the black background, like a die-cut sticker. Every element is fully drawn to its own natural end: clouds, smoke and steam close in round curls; any ground ends as a small rounded island with its own drawn bottom edge; water ends in curled wave tips; houses, roofs and objects are complete, with their side walls and ends drawn. No element is cut by a straight line, no element touches or is clipped by an invisible box, no flat horizontal cut at the bottom and no straight vertical cut at the sides. The outer contour of the back design is organic and rounded, with generous black space all around it.
+
+RIGHT SIDE, the CHEST design: a small simple emblem about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. Two teal tin cans joined by one bold teal string that makes a single loop between them, with one small cream four-pointed star beside them.
+2. Under it, "LONG DISTANCE" in the same heavy soft 1970s serif, cream.
+Nothing else. Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details.
+
+RENDERING (both designs): flat poster illustration, crisp solid edges everywhere, open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows all around it and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 6 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, crisp and legible; no other words, letters or numbers anywhere.
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle, star dust or haze; every line bold (never hairline), every star and small detail at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: in the back design, cropped elements, straight cut edges, a scene clipped by an invisible box or rectangular vignette, a flat horizontal bottom cut, elements touching the edge of the design area; visible faces or bodies; hearts; the words "COLLECTION" or any series numbers; logos, brand names, flags, NASA or any real space agency insignia; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.
+
+If a reference image is attached: match only its illustration technique, line work and finish; use exactly these three colors and create this new design; do not copy its subject, characters or composition.

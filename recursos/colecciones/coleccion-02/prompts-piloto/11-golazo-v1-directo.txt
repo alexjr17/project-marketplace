@@ -1,0 +1,35 @@
+11 GOLAZO · COLECCIÓN 02 · v1 DIRECTO · ESPALDA + PECHO EN UNA SOLA IMAGEN · ElevenLabs Image & Video · GPT Image 2.6 Sunburst (el mismo de la 01) · 16:9 · 2K · High · 1 imagen
+REFERENCIA: si existe, adjuntar REF-ESTILO-3-retro-scifi.png (solo el panel 3 de la muestra). Si el piloto 01 NO GRAVITY ya está validado, adjuntar ese en su lugar. Si no hay ninguno, SIN REFERENCIA. Nunca se adjunta nada de la Collection 01.
+Relación figura-título: el planeta-balón atraviesa la última "O" del título.
+Pecho: parche de misión con el planeta-balón en vuelo · GOLAZO · 11.
+Tras generar: recortar por la franja negra central.
+---
+Wide 16:9 canvas, pure flat black background (#000000), containing TWO separate print designs side by side for the same black oversize t-shirt and hoodie, designed for direct-to-film printing. Style: a 1970s science-fiction paperback cover illustration, flat and bold, energetic and funny. Only three flat ink colors on black: cream (#F4EEDF), tangerine (#F07A2B) and electric violet (#7A5CFF).
+
+LEFT SIDE, the BACK design (left 60 percent of the canvas, almost full height, vertical composition):
+THE STORY (it must make physical sense): on the curved surface of the Moon at the bottom of the scene, a lone astronaut strikes a powerful volley: the supporting boot is planted on the ground, the kicking leg is fully extended upward and the arms are open for balance. The "ball" is a small round planet with a ring, and it has just left the boot: it flies up and to the right on a clear diagonal, leaving three bold solid motion trails behind it, and smashes THROUGH the last letter "O" of the title, breaking it open with a few cream fragments flying away from the impact in the direction of the shot. Moon dust from the kick is drawn as a few large solid cream chunks near the planted boot. A goal from another planet.
+TYPOGRAPHY of the back (spell exactly):
+1. At the top left, small bold monospaced capitals, cream: "COLLECTION 02".
+2. At the top right, small bold monospaced capitals, cream: "11 / 12".
+3. Under them, the title "GOLAZO" in a big bold rounded retro-futuristic display font, cream, on one line across the width of the design, with a solid electric violet offset drop shadow under and to the right of each letter; the final "O" is broken open by the flying planet-ball.
+4. At the bottom, centered under the Moon surface, one line of bold monospaced capitals, cream: "FROM ANOTHER PLANET".
+THE FIGURE: a gender-neutral astronaut in a chunky retro 1970s space suit (rounded helmet, bulky backpack, thick gloves, ribbed joints, boots), cream with violet shading. The visor is always CLOSED and opaque, showing a small tangerine reflection of the ball; no face visible. Correct, athletic, balanced anatomy for a volley kick.
+THE SCENE: the Moon surface as a curved cream ground with a few carved craters; a big electric violet planet low in the background behind the astronaut; shading made with bold parallel carved lines and flat shapes, like a woodcut, never with dots.
+THE ACCENT: the planet-ball, solid tangerine with a cream ring and violet carved shading, the brightest shape in the design. It must not look like any real football or club badge.
+
+RIGHT SIDE, the CHEST design: a round mission patch about one third of the width of the back design, centered vertically in the right part of the canvas:
+1. A solid electric violet ring with a thin cream outer edge.
+2. Inside the ring, on black: the tangerine ringed planet-ball flying diagonally up to the right with three bold cream motion trails (without the astronaut).
+3. Inside the ring, under the ball, "GOLAZO" in bold rounded retro capitals, cream, on one line.
+4. At the bottom of the ring, a small solid tangerine circle with "11" cut out in black.
+Flat solid shapes only, bold enough to print at 9 cm wide: no thin lines, no tiny details. It must not resemble any real space agency patch, club crest or logo.
+
+RENDERING (both designs): flat vector-like poster illustration with bold confident cream outlines, flat color fills and shading made of solid parallel carved lines; crisp solid edges everywhere; open composition with no frame, no box and no rectangle behind the scene, so the black shirt shows around the illustration and the print breathes.
+
+SEPARATION: a wide empty pure black gap of at least 10 percent of the canvas width between the two designs; nothing crosses from one to the other, no divider line, no frame. Each design keeps at least 5 percent black margin from the canvas edges.
+
+TEXT RULES: spell every word exactly as written, all in English except the title "GOLAZO", crisp and legible; no other words, letters or numbers anywhere.
+DTF PRINT RULES: exactly three flat ink colors on black; no halftone dots, no gradients, no airbrush, no glow, no blur, no gray, no fine speckle or star dust; every line bold (never hairline) and every fragment at least as big as a fingernail at print size; no solid area larger than a palm without a cut or line.
+DO NOT INCLUDE: visible faces or bodies; goal posts or nets; logos, brand names, club crests, NASA or any real space agency insignia, flags; marble statues; manga or anime; graffiti or paint drips; skulls; mockups, t-shirts, people wearing clothes; frames, rectangles or panels; photographic or 3D render look.
+
+If a reference image is attached: match its illustration style, line work and finish, but use exactly these three colors and create this new design; do not copy the reference composition.
