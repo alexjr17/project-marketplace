@@ -54,15 +54,15 @@ Escoge la tuya. **HAZLO TUYO.**
 
 ## 2. Captions de expectativa y lanzamiento
 
-**Teaser 1 · El tinto (D-7, IG, TikTok, FB)** · placa: LO DE TODOS LOS DÍAS, / *de otro planeta.* + NO GRAVITY · FALTAN 7 DÍAS
+**Teaser 1 · El tinto (D-2, IG, TikTok, FB)** · placa: LO DE TODOS LOS DÍAS, / *de otro planeta.* + NO GRAVITY · FALTAN 2 DÍAS
 Tu tinto de todos los días, de otro planeta.
-En 7 días sale NO GRAVITY, la nueva colección de TOCLEX: 12 camisetas donde lo de todos los días se va al espacio. Este pocillo que se vuelve galaxia es de una de ellas.
+En 2 días sale NO GRAVITY, la nueva colección de TOCLEX: 12 camisetas donde lo de todos los días se va al espacio. Este pocillo que se vuelve galaxia es de una de ellas.
 Activa las notificaciones para verla primero.
 #TOCLEX #HazloTuyo #NoGravity
 
-**Reel 1 · Teaser (D-5, IG, TikTok, FB)** · portada: LO DE TODOS LOS DÍAS, / *de otro planeta.* + Faltan 5 días
+**Reel 1 · Teaser (D-2, IG, TikTok, FB)** · portada: LO DE TODOS LOS DÍAS, / *de otro planeta.* + Faltan 2 días
 El tinto, la siesta, el fútbol. De otro planeta.
-En 5 días sale NO GRAVITY: 12 camisetas de TOCLEX con lo de todos los días convertido en algo fuera de este mundo. Hechas en Sucre.
+En 2 días sale NO GRAVITY: 12 camisetas de TOCLEX con lo de todos los días convertido en algo fuera de este mundo. Hechas en Sucre.
 ¿Tú eres de tinto, de siesta o de golazo? Cuéntanos y activa las notificaciones.
 #TOCLEX #HazloTuyo #NoGravity
 
@@ -247,8 +247,8 @@ Portada del carrusel: la imagen principal 4:5 (Samuel sostiene a Sara en el aire
 Reglas para todos: 9:16 (1080×1920), texto en zona segura (libres 250 px arriba, 340 px abajo y 120 px a la derecha), **máximo 5 palabras por toma** y los primeros 2 s dicen de qué va. Unbounded bold en mayúsculas, centrada, y una palabra en Instrument Serif itálica mandarina `#A63A12` (sobre la arena) o crema `#F4EEDF` (sobre foto o panel noche). Anillo violeta como firma. Cierre de 2 s con el logo TOCLEX + HAZLO TUYO sobre el set y «toclex.com».
 **Sin voz y sin clips de IA**: solo fotos reales, arte exacto (PNG aprobado), láminas, camisetas de color, tipografía y movimiento de cámara (zoom lento, paneo, y el movimiento propio de la colección: **flotar**, subir y bajar 6 a 10 px en ciclos de 3 s). Nada de golpes de zoom bruscos. Pista libre de derechos tranquila con un pulso suave; al publicar en TikTok e Instagram se cambia por un audio en tendencia. Se suben nativos en cada red. Portada: 4:5 centrada.
 
-### Reel 1 · Teaser (12 s) · D-5
-Portada 4:5: LO DE TODOS LOS DÍAS, / *de otro planeta.* + Faltan 5 días
+### Reel 1 · Teaser (12 s) · D-2
+Portada 4:5: LO DE TODOS LOS DÍAS, / *de otro planeta.* + Faltan 2 días
 
 | Tiempo | Imagen | Texto en pantalla | Sonido |
 |---|---|---|---|
@@ -257,7 +257,7 @@ Portada 4:5: LO DE TODOS LOS DÍAS, / *de otro planeta.* + Faltan 5 días
 | 4–6 s | La luna dormida en su hamaca (SPACE SIESTA), flotando | LA SIESTA. | Pulso |
 | 6–8 s | El guayo y la O rota (GOLAZO), flotando | EL FÚTBOL. | Pulso |
 | 8–10 s | Foto de espalda de 03 FROM HERE (Sara en el aire), zoom lento hacia atrás | *…de otro planeta.* | Silencio corto |
-| 10–12 s | Set + logo | NO GRAVITY · FALTAN 5 DÍAS | Cierre |
+| 10–12 s | Set + logo | NO GRAVITY · FALTAN 2 DÍAS | Cierre |
 
 ### Reel 2 · Lanzamiento (25 s) · D0
 Portada 4:5: LO DE TODOS LOS DÍAS, / *de otro planeta.* + YA DISPONIBLE

@@ -59,15 +59,15 @@ Cómprala en toclex.com. ¿Prefieres el chat? Escríbenos por WhatsApp y te mand
 
 ## 2. Captions de expectativa y lanzamiento
 
-**Teaser 1 · La grieta (D-7, IG, TikTok, FB)** · placa: ¿QUÉ TE / *construye a ti?* + CONSTRUCTED SPIRITS · FALTAN 7 DÍAS
+**Teaser 1 · La grieta (D-2, IG, TikTok, FB)** · placa: ¿QUÉ TE / *construye a ti?* + CONSTRUCTED SPIRITS · FALTAN 2 DÍAS
 ¿Qué te construye a ti?
-En 7 días sale CONSTRUCTED SPIRITS: 12 camisetas de TOCLEX, cada una con una virtud en la espalda. Esta costura es de una de ellas.
+En 2 días sale CONSTRUCTED SPIRITS: 12 camisetas de TOCLEX, cada una con una virtud en la espalda. Esta costura es de una de ellas.
 Síguenos para verlas primero.
 #TOCLEX #HazloTuyo #ConstructedSpirits
 
-**Reel 1 · Teaser (D-5, IG, TikTok, FB):**
+**Reel 1 · Teaser (D-2, IG, TikTok, FB):**
 12 virtudes para llevar puestas.
-En 5 días sale CONSTRUCTED SPIRITS, la primera colección de TOCLEX: camisetas con una virtud en la espalda, hechas en Sucre. ¿Cuál es la que te construye a ti?
+En 2 días sale CONSTRUCTED SPIRITS, la primera colección de TOCLEX: camisetas con una virtud en la espalda, hechas en Sucre. ¿Cuál es la que te construye a ti?
 Síguenos para verla primero.
 #TOCLEX #HazloTuyo #ConstructedSpirits
 
@@ -240,14 +240,14 @@ Portada del carrusel: «12 VIRTUDES, / *puestas.*» sobre el papel del set con l
 
 Reglas para todos: 9:16 (1080×1920), texto en zona segura (libres 250 px arriba, 340 px abajo y 120 px a la derecha), máximo 5 palabras por toma y los primeros 2 s dicen de qué va. Condensada bold y una palabra en serif itálica cobalto; cierre de 2 s con el logo TOCLEX + HAZLO TUYO sobre el set y «toclex.com». **Sin voz**. Pista libre de derechos de base lenta y golpe seco; al publicar en TikTok e Instagram se cambia por un **audio en tendencia**. Se suben nativos en Instagram, TikTok y la página de Facebook. Portada: 4:5 centrada.
 
-### Reel 1 · Teaser (12 s) · D-5 · portada: 12 VIRTUDES / *para llevar puestas.* + Faltan 5 días
+### Reel 1 · Teaser (12 s) · D-2 · portada: 12 VIRTUDES / *para llevar puestas.* + Faltan 2 días
 | Tiempo | Imagen | Texto en pantalla | Sonido |
 |---|---|---|---|
 | 0–2 s | Set vacío; zoom lento hacia el bloque de yeso | — | Ambiente bajo |
 | 2–5 s | Corte al detalle de las costuras lima de MENDED | ¿QUÉ TE CONSTRUYE? | Golpe |
 | 5–8 s | Halo cobalto de THE WATCHER; el arte entra por capas | *12 virtudes.* | Dos golpes |
 | 8–10 s | Silueta oscurecida de la pareja de espaldas | CONSTRUCTED SPIRITS | Silencio |
-| 10–12 s | Set + logo | FALTAN 5 DÍAS | Golpe final |
+| 10–12 s | Set + logo | FALTAN 2 DÍAS | Golpe final |
 
 ### Reel 2 · Lanzamiento (25 s) · D0 · portada: LO QUE TE CONSTRUYE, / *llévalo puesto.*
 | Tiempo | Imagen | Texto | Sonido |

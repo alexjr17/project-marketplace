@@ -49,8 +49,8 @@ Caja en **porcentaje del ancho y alto del PNG** (x0, y0, x1, y1), comprobada a o
 ### 1. Teaser 1 · El tinto (4:5, 1080×1350)
 - Panel noche arriba (72 px de margen, 720 px de alto) con `ARTE-E(10)` recorte principal (el vapor-galaxia).
 - Debajo, sobre `SET`: LO DE TODOS LOS DÍAS, / *de otro planeta.*
-- Microtexto con anillo: NO GRAVITY · FALTAN 7 DÍAS. `LOGO` oscuro.
-- En la app: plantilla Teaser, diseño 10, línea 1 «Lo de todos los días,», línea 2 «de otro planeta.», microtexto «NO GRAVITY · FALTAN 7 DÍAS».
+- Microtexto con anillo: NO GRAVITY · FALTAN 2 DÍAS. `LOGO` oscuro.
+- En la app: plantilla Teaser, diseño 10, línea 1 «Lo de todos los días,», línea 2 «de otro planeta.», microtexto «NO GRAVITY · FALTAN 2 DÍAS».
 - TikTok: la misma imagen como foto con audio.
 
 ### 2. Reel 1 · Teaser (9:16, 12 s)
@@ -63,7 +63,7 @@ Remotion. Tomas y textos en `TEXTOS-Y-GUIONES.md` §6.
 | 6–8 s | `ARTE-E(07)` alterno (guayo) y luego principal (la O rota) |
 | 8–10 s | `V916-E(03)` (Sara en el aire) |
 | 10–12 s | `SET` + `LOGO` |
-| Portada 4:5 | `SET` + titular de la frase de campaña + «Faltan 5 días» |
+| Portada 4:5 | `SET` + titular de la frase de campaña + «Faltan 2 días» |
 
 ### 3. Teaser 2 · La hamaca (4:5 + estado 9:16)
 - 4:5: panel con `ARTE-E(02)` recorte principal + HOY NO / *me molesten.* + NO GRAVITY · FALTAN 3 DÍAS.

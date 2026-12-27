@@ -130,7 +130,7 @@ s = piece('Teaser 1 · La grieta')
 page(s, '01-teaser', 'Post 4:5 · ¿QUÉ TE construye a ti?', 1080, 1350,
      bg(IMG + 'paper-4x5.jpg') + win(IMG + 'teaser1-grieta.jpg', 80, 80, 920, 780)
      + head('¿QUÉ TE', 'construye a ti?', 74, 900, 168, 132, 930)
-     + micro('CONSTRUCTED SPIRITS · FALTAN 7 DÍAS', 80, 1252, dot=True) + logo())
+     + micro('CONSTRUCTED SPIRITS · FALTAN 2 DÍAS', 80, 1252, dot=True) + logo())
 
 s = piece('Teaser 2 · La luz')
 page(s, '01-teaser', 'Post 4:5 · UNA VIRTUD en cada detalle.', 1080, 1350,

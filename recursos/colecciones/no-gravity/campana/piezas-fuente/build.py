@@ -243,7 +243,7 @@ page(s, '01-teaser', 'Post 4:5 · LO DE TODOS LOS DÍAS, de otro planeta.', 1080
      bg(P45)
      + head(['LO DE TODOS', 'LOS DÍAS,'], 'de otro planeta.', 92, 80, 112)
      + planet(P(10), 540, 786, 730, 1080, 1350, floor=1172, orx=1.3, orot=-14, dot=40)
-     + micro('NO GRAVITY · FALTAN 7 DÍAS', 1196) + LG(bottom=50))
+     + micro('NO GRAVITY · FALTAN 2 DÍAS', 1196) + LG(bottom=50))
 
 s = piece('Teaser 2 · La hamaca')
 page(s, '01-teaser', 'Post 4:5 · HOY NO me molesten.', 1080, 1350,
