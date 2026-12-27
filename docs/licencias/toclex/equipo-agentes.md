@@ -18,6 +18,8 @@ Quién hace qué para que la marca funcione por todos los lados. Los agentes de 
 | `estudio-video-toclex` | Video | Reels de campaña en Remotion (con IA de video solo con monto autorizado) |
 | `campana-toclex` | Lanzamientos | Plan de campaña de cada colección, fechas según festivos y quincenas, calendario que la app programa sola |
 | `community-toclex` | Marca y comunidad | Plan semanal de contenido de marca sin depender de productos, piezas listas, rutina de interacción, aliados locales e informe de resultados |
+| `auditor-tienda-toclex` | Tienda online | Recorre toclex.com como comprador (celular y computador): camino de compra, productos, velocidad, Google, confianza y tienda lista antes de cada lanzamiento |
+| `auditor-seguridad` | Seguridad | Permisos, datos de clientes, inyecciones, pagos; cada 3 meses o tras un cambio grande |
 | `atencion-toclex` | Atención y postventa | Revisa conversaciones y comentarios reales, mantiene la base de conocimiento, propone mejoras a los agentes de la app y escribe los mensajes de postventa |
 
 ## Cómo se conectan
@@ -25,6 +27,10 @@ Quién hace qué para que la marca funcione por todos los lados. Los agentes de 
 - **Colección nueva:** director de colección → fotógrafo → campaña (+ estudio de video) → «Programar en redes» en la app.
 - **Semana a semana:** community arma el contenido de marca; no pisa los días de lanzamiento de campaña.
 - **Atención:** los agentes de la app responden; atención revisa lo que respondieron y corrige la base de conocimiento y sus reglas; las preguntas repetidas en redes pasan de community a atención y vuelven como contenido útil.
+
+## Cuándo trabaja cada uno
+
+No arrancan solos: el dueño dice «arranquemos la semana» y la sesión principal sigue [operaciones.md](operaciones.md).
 
 ## Reglas de todos
 
