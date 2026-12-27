@@ -1,6 +1,6 @@
 # Campaña de lanzamiento: NO GRAVITY
 
-> Propuesta del director de campaña, 2026-12-26. **No está aprobada**: el dueño decide la idea central, la frase y el calendario.
+> Propuesta del director de campaña, 2026-12-26; fecha y calendario replaneados el mismo día junto con CS. **No está aprobada**: el dueño decide la idea central, la frase y el calendario.
 > Fuente de verdad: `design_collections` id 2 (NO GRAVITY · Collection 02), sus 12 `design_collection_pieces` (ids 13 a 24) y los 12 productos de la tienda (ids 80 a 91, base local).
 > Lo que carga la app: `api/database/seeders/data/toclex/colecciones/no-gravity-campana.json` (dice lo mismo que este plan; lo carga `ToclexCampanaSeeder`, que ya incluye NO GRAVITY).
 > Textos listos: `TEXTOS-Y-GUIONES.md`. Qué foto o arte usa cada slide: `MANIFIESTO-PIEZAS.md`.
@@ -17,7 +17,7 @@
 | Pareja | **Samuel y Sara** (`photo_models` 4 y 5, fijos) | Son los únicos protagonistas de esta campaña. Mateo y Valentina son de CONSTRUCTED SPIRITS y no aparecen |
 | Canales | Los mismos de CS: Instagram, TikTok, página de Facebook (más Marketplace y grupos), WhatsApp, toclex.com con carrito y links de pago de Wompi por chat | Igual que CS |
 | Pauta | Cero | Todo orgánico |
-| Fecha | La decide el dueño | Plan en días relativos (D-7 a D+14) y fecha sugerida en la sección 4, marcada como pendiente |
+| Fecha | El dueño quiere CS en enero; NO GRAVITY va después | **Propuesta (2026-12-26): D0 = viernes 26 de febrero de 2027, a las 12:00 (hora de Colombia)**, 6 semanas después de CS (15 de enero). `launchDate` y `scheduledTime` en el plan. Por qué no el 29 de enero: sección 4 |
 
 ---
 
@@ -170,9 +170,9 @@ Contraste comprobado: café sobre arena 9:1; mandarina tostado sobre arena 3,8:1
 | 11 | **Lookbook de la sesión** | Lanzamiento · D+1 | 4:5, 10 en IG, 12 en la página | IG, FB, Web | Portada con la imagen principal + 24 fotos con modelo | App o lote local |
 | 12 | **Reel 3 · ¿Cuál te toca?** (20 s) | Lanzamiento · D+2 | 9:16 | IG, TikTok, FB | Las 12 láminas en ruleta | `videos-toclex` |
 | 13 | **Carrusel por diseño (plantilla x12)** | Sostenimiento · desde D+3 | 4:5, 5 slides | IG, FB | Espalda + frente + detalle + colores + cierre | App o lote local |
-| 14 | **Reel 4 · Una historia (plantilla x12)** (12 s) | Sostenimiento · desde D+5 | 9:16 | IG, TikTok, FB | Detalle del arte + foto con modelo + camisetas de color + lámina | `videos-toclex` |
-| 15 | **Los primeros en llevarla** | Sostenimiento · D+7 | 9:16, 4:5, tarjeta 1:1 | IG, FB, WhatsApp, TikTok | Fotos reales de clientes + colaboraciones locales sin pago | El dueño pide y republica |
-| 16 | **Del boceto a la prenda** | Sostenimiento · D+10 | 4:5, 5 slides | IG, FB | 03 FROM HERE: idea, arte, escudo, lámina, foto | App o lote local |
+| 14 | **Reel 4 · Una historia (plantilla x12)** (12 s) | Sostenimiento · desde D+4 | 9:16 | IG, TikTok, FB | Detalle del arte + foto con modelo + camisetas de color + lámina | `videos-toclex` |
+| 15 | **Los primeros en llevarla** | Sostenimiento · D+11 | 9:16, 4:5, tarjeta 1:1 | IG, FB, WhatsApp, TikTok | Fotos reales de clientes + colaboraciones locales sin pago | El dueño pide y republica |
+| 16 | **Del boceto a la prenda** | Sostenimiento · D+7 | 4:5, 5 slides | IG, FB | 03 FROM HERE: idea, arte, escudo, lámina, foto | App o lote local |
 
 Por qué esos teasers: el **tinto** es lo más cotidiano y reconocible de la colección y la imagen sola explica la idea (un pocillo que se vuelve galaxia); la **hamaca** saca la sonrisa; el **cohete del patio** es literalmente una cuenta regresiva. Los tres son de la tanda 1 de la biblia.
 
@@ -193,35 +193,72 @@ Cuota: **≈ 4.600 créditos** con la promo de mitad de precio de `elevenlabs-2`
 
 ---
 
-## 4. Calendario (fechas relativas; D0 = día en que se abre la venta)
+## 4. Fecha y calendario de lanzamiento (D0 = día en que se abre la venta)
 
-**Fecha sugerida (pendiente del dueño):** **viernes 29 de enero de 2027** (día de pago de fin de mes; la expectativa arranca el viernes 22). Condición: que CONSTRUCTED SPIRITS haya salido **al menos 2 semanas antes**, para no pisar su lanzamiento ni partir la atención. Si CS sale después del 15 de enero, mover NO GRAVITY al **viernes 12 de febrero de 2027** (expectativa desde el 5).
+**Propuesta (replaneada el 2026-12-26): D0 = viernes 26 de febrero de 2027.** La primera publicación de cada día sale a las **12:00 (hora de Colombia)**. La app deja 3 horas entre publicaciones del mismo día, así que en D0 queda: reel a las 12:00, historias a las 15:00 y carrusel a las 18:00. Se revisó con los festivos de Colombia de 2027 (date.nager.at): no hay ninguno entre D-7 y D+14. El primero después del lanzamiento es el lunes 22 de marzo (San José, D+24), y la Semana Santa empieza el 25 de marzo, cuando la serie ya terminó. **No está aprobada: el dueño decide.**
 
-Ritmo para una o dos personas: **una publicación al día como máximo**, historias y estados diarios. Instagram, TikTok y la página de Facebook reciben el mismo contenido nativo.
+### 4.1 Cómo se eligió la fecha
 
-| Día | Fase | Instagram | TikTok | Facebook | WhatsApp | Web |
-|---|---|---|---|---|---|---|
-| D-7 | Expectativa | Teaser 1 · El tinto | Teaser 1 (foto con audio en tendencia) | Teaser 1 | — | — |
-| D-5 | Expectativa | Reel 1 | Reel 1 | Reel 1 | — | — |
-| D-3 | Expectativa | Teaser 2 · La hamaca | — | Teaser 2 | Estado «en 3 días» | — |
-| D-1 | Expectativa | Historias de cuenta regresiva | — | Historias | Estado «mañana» | Abrir la venta (inventario o bajo pedido) y revisar que los 12 se vean |
-| **D0** | **Lanzamiento** | Reel 2 (mañana) + Carrusel Los 12 (tarde) + Historias | Reel 2 | Reel 2 + álbum Los 12 | Catálogo + mensaje a la lista de difusión + estados | Portada y colección visibles |
-| D+1 | Lanzamiento | Lookbook | — | Lookbook + Marketplace y grupos | — | Lookbook en la página |
-| D+2 | Lanzamiento | Reel 3 | Reel 3 | Reel 3 | — | — |
-| D+3 | Sostenimiento | Carrusel por diseño (10 TINTO) | — | Carrusel (10) | — | — |
-| D+5 | Sostenimiento | Reel 4 (07 GOLAZO) | Reel 4 (07) | Reel 4 (07) | — | — |
-| D+7 | Sostenimiento | Los primeros en llevarla | — | Los primeros | Estados con clientes | — |
-| D+8 | Sostenimiento | — | — | Renovar Marketplace y grupos | — | — |
-| D+9 | Sostenimiento | — | Reel 4 (05 THE VISITOR) | — | — | — |
-| D+10 | Sostenimiento | Del boceto a la prenda (03 FROM HERE) | — | Del boceto | — | — |
-| D+12 | Sostenimiento | Carrusel por diseño (02 SPACE SIESTA) | — | Carrusel (02) | — | — |
-| D+14 | Sostenimiento | Reel 4 (12 WINDOWS DOWN) | Reel 4 (12) | Reel 4 (12) | — | — |
+Se decidió después de fijar la fecha de CONSTRUCTED SPIRITS (viernes 15 de enero). La regla es que **una colección no pise a la otra**. En la app, la serie por diseño de CS (12 carruseles y 12 reels, uno por día) **sigue hasta el 10 de febrero**.
 
-Todos los días: estados de WhatsApp con el diseño del día y la ruta de compra (desde D0), y respuesta a comentarios y mensajes.
+| Fecha (D0) | A favor | En contra |
+|---|---|---|
+| Viernes 29 de enero (la sugerida antes) | Quincena de fin de mes. Cumple a ras los 14 días después de CS | Su expectativa (del 22 al 28 de enero) cae en plena serie de CS. El feed mezclaría dos colecciones el mismo día, la gente no sabría cuál es la nueva y le quitaría ventas a CS en su segunda semana, que es cuando llegan las fotos de clientes. Además, un equipo de una o dos personas tendría que atender dos lanzamientos por WhatsApp a la vez. Y es la semana más cara del regreso a clases |
+| Viernes 12 de febrero | San Valentín está cerca (el 14) y le sirve al público de regalo | La expectativa cae entera en el Carnaval de Barranquilla: D-7 es el 5 de febrero, D-5 el domingo de carnaval y D-3 el martes de carnaval. Es el evento que más atención se lleva en la costa. D-1 es el miércoles de ceniza. No es quincena, y la serie de CS terminó apenas dos días antes |
+| Viernes 19 de febrero | Ya pasó el carnaval y la quincena del 15 fue 4 días antes | D-7 (12 de febrero) arranca solo 2 días después del último reel de CS. D-5 cae en San Valentín, y entre tantos mensajes de pareja el teaser se pierde |
+| **Viernes 26 de febrero** | **Quincena de fin de mes** (el 28 es domingo, así que el pago llega el viernes 26). La serie de CS cerró el 10 de febrero y quedan 8 días de pausa antes del Teaser 1. Ya pasaron el carnaval, el regreso a clases y la cuesta de enero. Toda la expectativa cae en días normales. Las piezas con «FALTAN 7/5/3 DÍAS», «MAÑANA» y «HOY» quedan bien sin rehacer nada | El Reel 1 cae en domingo (21 de febrero). Las dos colecciones salen con 6 semanas de distancia, y NO GRAVITY empieza a vender un mes después de lo sugerido. La serie se cruza con el 8 de marzo (Día de la Mujer) |
 
-**Después de D+14:** sigue el ciclo carrusel / reel por diseño, 4 publicaciones por semana, hasta pasar los 12. Orden inicial (tanda 1 de la biblia primero y los más compartibles adelante): 10, 07, 05, 03, 02, 12, 06, 09, 11, 08, 01, 04. Luego se reordena según guardados, etiquetas y ventas. **Fechas que ayudan** (si caen cerca): partidos de la Selección (GOLAZO), Día de la Madre y del Padre (LONG DISTANCE, regalos), quincenas.
+**Abogado del diablo contra el 26 de febrero**
+- *«Un mes de espera es plata que no entra.»* Lanzar el 29 de enero no suma ventas: las reparte. Las dos colecciones se pelearían el mismo feed y el mismo chat. Con 6 semanas de distancia, cada una tiene su lanzamiento completo y la marca se ve con ritmo, no como una tienda que saca todo de una vez.
+- *«El Reel 1 en domingo.»* Es la pieza para llegar a más gente, y el domingo es el día de la siesta: le cae perfecto a una colección de tinto, hamaca y golazo. Dice «FALTAN 5 DÍAS», así que no se mueve.
+- *«El 8 de marzo se llena de mensajes de marca.»* Ese día (D+10) solo sale un reel de la serie. «Los primeros en llevarla» se pasó al martes 9 para que no se pierda.
 
-Hora sugerida: 7:00 p. m. Se ajusta con las estadísticas de la primera semana.
+**Plan B**
+- **Si NO GRAVITY se atrasa:** **viernes 16 de abril de 2027**. Es el día después de la quincena del 15, ya pasó la Semana Santa y no hay festivos hasta el 1 de mayo. Además, el Día de la Madre (domingo 9 de mayo) cae dentro de la serie y le sirve a LONG DISTANCE como regalo. Cae el mismo día de la semana, así que ninguna pieza se rehace.
+- **Si CONSTRUCTED SPIRITS se pasa al 29 de enero** (su plan B): su serie termina el 24 de febrero, y NO GRAVITY se pasa al **viernes 12 de marzo** (expectativa desde el 5). La parte final de su serie (D+9 a D+16) caería en Semana Santa con menos alcance, pero se acepta para no irse hasta abril. Si se prefiere un lanzamiento limpio, la fecha es el 16 de abril.
+- **Si todo está listo antes:** se puede adelantar al **viernes 19 de febrero** (expectativa desde el 12, recién cerrada la serie de CS). Tampoco hay que rehacer piezas.
+
+### 4.2 Calendario día por día
+
+Lo que la app programa sola en Instagram y Facebook sale a la hora indicada. TikTok, WhatsApp, la web y Marketplace los publica a mano la persona de la tienda, el mismo día. Desde D+3 hay **una publicación al día**, y los carruseles por diseño se alternan con los reels por diseño.
+
+| Fecha | Día | D | Qué sale (hora de Colombia) | Redes | Por qué ese día |
+|---|---|---|---|---|---|
+| 19-feb-2027 | viernes | D-7 | Teaser 1 · El tinto (12:00) | IG, FB, TikTok | 9 días después del cierre de CS. Viernes de rutina, ya sin carnaval |
+| 21-feb-2027 | domingo | D-5 | Reel 1 · Teaser (12:00) | IG, FB, TikTok | Domingo de siesta para una colección de siesta. Es un reel para llegar a más gente. Dice «FALTAN 5 DÍAS», así que no se mueve |
+| 23-feb-2027 | martes | D-3 | Teaser 2 · La hamaca (12:00) + estado «en 3 días» | IG, FB, WhatsApp | Un «HOY NO me molesten» en martes es justo el chiste |
+| 25-feb-2027 | jueves | D-1 | Historias de cuenta regresiva · El despegue (12:00) + estado «mañana». **Abrir la venta y mostrar la colección en la tienda** | IG, FB, WhatsApp · Web | Las historias duran 24 horas y se apagan cuando sale el lanzamiento |
+| **26-feb-2027** | **viernes** | **D0** | Portada y colección visibles (a mano) · Catálogo + mensaje a la lista de difusión · **Reel 2 (12:00)** · Historias del lanzamiento (15:00) · Carrusel Los 12 (18:00) | Web · WhatsApp · IG, FB, TikTok · IG, FB, WhatsApp · IG, FB | **Quincena.** El reel sale a la hora del almuerzo, las historias con CÓMO COMPRAR en la tarde y el carrusel grande en la noche |
+| 27-feb-2027 | sábado | D+1 | Lookbook (12:00) · Marketplace y grupos (a mano) | IG, FB, Web · FB | El sábado es el día en que más se busca ropa en Marketplace y grupos |
+| 28-feb-2027 | domingo | D+2 | Reel 3 · ¿Cuál te toca? (12:00) | IG, FB, TikTok | Reel de juego para el fin de semana |
+| 01-mar-2027 | lunes | D+3 | Carrusel por diseño 1 de 12 (12:00) | IG, FB | Arranca la serie, en días alternos hasta el 23 de marzo |
+| 02-mar-2027 | martes | D+4 | Reel 4 · Una historia 1 de 12 (12:00) | IG, FB, TikTok | **Movido de D+5 a D+4** para que se alterne con el carrusel: un post al día. Sigue hasta el 24 de marzo |
+| 05-mar-2027 | viernes | D+7 | Carrusel 3 de 12 (12:00) · **Del boceto a la prenda** (15:00) | IG, FB | **Movido de D+10 a D+7.** El paso a paso de FROM HERE no depende de nadie y llega cuando ya bajó la emoción del lanzamiento |
+| 06-mar-2027 | sábado | D+8 | Reel 4 · 3 de 12 · Marketplace y grupos renovados (a mano) | IG, FB, TikTok · FB | Renovación semanal en sábado |
+| 08-mar-2027 | lunes | D+10 | Reel 4 · 4 de 12 | IG, FB, TikTok | Día de la Mujer. Solo sale la serie |
+| 09-mar-2027 | martes | D+11 | Carrusel 5 de 12 (12:00) · **Los primeros en llevarla** (15:00) | IG, FB, WhatsApp, TikTok | **Movido de D+7 a D+11.** Necesita fotos reales de clientes, y a D+7 las camisetas apenas se estarían entregando. Así también sale del 8 de marzo |
+| 15-mar-2027 | lunes | D+17 | Carrusel 8 de 12 · **Catálogo de WhatsApp otra vez en estados** (a mano) | IG, FB · WhatsApp | **Nuevo día para una pieza que ya existe:** es la quincena de marzo. Recordatorio sin inventar ofertas |
+| 16 al 24-mar | — | D+18 a D+26 | Sigue la serie: carrusel en días impares y reel en días pares | IG, FB (+ TikTok el día del reel) | Termina el 24 de marzo, antes del Jueves Santo (25) |
+
+Todos los días: estados de WhatsApp con el diseño del día y la ruta de compra (desde D0), y respuesta a comentarios y mensajes. En TikTok, el Reel 4 se sube a mano los mismos días que en Instagram. Marketplace se renueva cada sábado.
+
+**Se quitaron del calendario las filas sueltas de D+9, D+12 y D+14** (Reel 4 en TikTok, carrusel 02 y reel 12). La app ya programa las 12 entregas de cada serie desde su primer día, una cada dos días, así que esas filas repetían lo que ya estaba programado.
+
+**Orden de la serie por diseño:** el de la app (el orden de los archivos del plan). El orden recomendado sigue siendo 10, 07, 05, 03, 02, 12, 06, 09, 11, 08, 01, 04, y después se reordena según guardados, etiquetas y ventas. **Fechas que ayudan después:** partidos de la Selección (GOLAZO), Día de la Madre y del Padre (LONG DISTANCE, regalos) y las quincenas.
+
+**La hora:** antes se sugerían las 7:00 p. m., pero con 3 horas entre publicaciones el D0 terminaría pasada la medianoche. Con las 12:00, la última publicación del día más lleno sale a las 18:00. Se ajusta con las estadísticas de la primera semana («Volver a programar»).
+
+### 4.3 Piezas con fecha escrita en el arte
+
+| Pieza | Texto | Día en que sale | ¿Sirve? |
+|---|---|---|---|
+| Teaser 1 · El tinto | NO GRAVITY · FALTAN 7 DÍAS / «En 7 días sale» | D-7 (vie 19 de febrero) | Sí |
+| Reel 1 · Teaser | NO GRAVITY · FALTAN 5 DÍAS (toma final y portada) | D-5 (dom 21 de febrero) | Sí |
+| Teaser 2 · La hamaca | FALTAN 3 DÍAS (post y estado); «HOY NO me molesten» es la frase del diseño, no una fecha | D-3 (mar 23 de febrero) | Sí |
+| Historias de cuenta regresiva · El despegue | MAÑANA. / MAÑANA SALEN las 12. / MAÑANA sale. | D-1 (jue 25 de febrero) | Sí |
+| Historias del lanzamiento | HOY. · YA DISPONIBLE | D0 (vie 26 de febrero) | Sí |
+
+**Piezas que hay que rehacer por un texto de fecha: ninguna.** Las tres piezas que se movieron (Reel 4, Del boceto, Los primeros) no tienen textos de fecha. Ninguno de los planes B obliga a rehacer piezas.
 
 ---
 
@@ -246,13 +283,13 @@ Herramienta: estadísticas de Instagram, TikTok y Facebook, ventas de la tienda,
 - **¿Hay relleno?** Cada pieza vende o junta contactos. El slide de colores es nuevo frente a CS porque esta colección sí tiene colores y es una razón real de compra. No hay backstage inventado.
 - **¿Se puede producir con cero pesos?** Sí: todo sale de fotos, arte, láminas y camisetas de color que ya existen. El único gasto posible (Paso 8) es opcional.
 - **¿Se ve como esta colección y no como CS?** Arena y luna en vez de gris piedra y yeso; Unbounded centrada en vez de condensada a la izquierda; mandarina y anillo violeta en vez de cobalto y punto lima; movimiento que flota en vez de golpes.
-- **Riesgos:** (1) que los productos se vean como «agotado» en la tienda durante la expectativa (la gente cree que ya se acabaron): ver pregunta 3. (2) Que D0 llegue sin inventario ni bajo pedido: el CTA queda sin destino; D0 se fija cuando la venta esté abierta. (3) Que se cruce con el lanzamiento de CS.
+- **Riesgos:** (1) que los productos se vean como «agotado» en la tienda durante la expectativa (la gente cree que ya se acabaron): ver pregunta 3. (2) Que D0 llegue sin inventario ni bajo pedido: el CTA queda sin destino; D0 se fija cuando la venta esté abierta. (3) Que se cruce con CS: resuelto con 6 semanas entre los dos lanzamientos y sin cruzar la serie de CS, que termina el 10 de febrero.
 
 ---
 
 ## 7. Pendiente del dueño (negocio)
 
-1. **Fecha de D0.** Sugerida: viernes 29 de enero de 2027, si CS sale al menos 2 semanas antes; si no, viernes 12 de febrero de 2027.
+1. **Aprobar D0 = viernes 26 de febrero de 2027, a las 12:00** (o decir otra fecha). Hay que confirmar a más tardar el **jueves 18 de febrero**, un día antes del Teaser 1: cómo se abre la venta (punto 2), que la impresión DTF por color y talla de la primera tanda llega, y quién publica y responde el viernes 26 y ese fin de semana. Si no llega: plan B, viernes 16 de abril (sección 4.1).
 2. **Cómo se abre la venta el día D**: inventario por color y talla, o bajo pedido (y en ese caso, el tiempo de entrega que se puede decir en el chat). Hoy están agotados a propósito.
 3. **Mientras estén agotados, ¿se ocultan de la tienda hasta D0?** Si se ven como «agotado», el teaser pierde la sorpresa y parece que ya se vendieron. Recomendación: ocultar la colección y los 12 productos hasta el D-1.
 4. **Precio en los textos:** confirmar que los $45.000 se publican en el carrusel Los 12, el catálogo y Marketplace (los demás textos no lo dicen).

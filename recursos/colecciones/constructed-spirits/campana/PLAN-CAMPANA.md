@@ -1,6 +1,6 @@
 # Campaña de lanzamiento: CONSTRUCTED SPIRITS
 
-> Propuesta del director de campaña, 2026-12-25 (ajustada con las respuestas de negocio del dueño y, el mismo día, con textos reescritos en lenguaje comercial tras su revisión). **No está aprobada**: el dueño decide.
+> Propuesta del director de campaña, 2026-12-25; fecha y calendario replaneados el 2026-12-26 (ajustada con las respuestas de negocio del dueño y, el mismo día, con textos reescritos en lenguaje comercial tras su revisión). **No está aprobada**: el dueño decide.
 > Fuente de verdad: `design_collections` id 1 y sus 12 `design_collection_pieces` (base local).
 > Lo que carga la app: `api/database/seeders/data/toclex/colecciones/constructed-spirits-campana.json` (este plan dice lo mismo).
 > Textos listos: `TEXTOS-Y-GUIONES.md`. Tipos de recurso para la sección Campaña del panel: `TIPOS-RECURSO-PANEL.md`.
@@ -9,7 +9,7 @@
 
 | Tema | Respuesta | Qué cambia |
 |---|---|---|
-| Fecha | Algún día de enero de 2027, sin fijar | El plan sigue en días relativos (D-7 → D+10). `launchDate` vacío |
+| Fecha | El 4 de enero de 2027 o, si no, otro día de enero | **Propuesta (2026-12-26): D0 = viernes 15 de enero de 2027, primera publicación del día a las 12:00 (hora de Colombia).** `launchDate` 2027-01-15 y `scheduledTime` 12:00 en el plan. Por qué no el 4 de enero: sección 4 |
 | Precio, tallas, entrega | Se definen cuando las piezas pasen a productos de la tienda (aún no existe en el panel) | Ningún texto lleva precio, tallas ni tiempos: remiten a toclex.com o al WhatsApp. No se afirma ninguna preventa ni anticipo |
 | Canales | Página de Facebook, Instagram, TikTok, WhatsApp; tienda toclex.com con carrito; links de pago de Wompi por chat | CTA principal: comprar en toclex.com. Segunda vía: WhatsApp, donde se cierra con link de pago Wompi. Facebook pasa a tener peso propio (reels, álbumes, Marketplace y grupos) |
 | Presupuesto | Cero | Nada de pauta ni créditos. Todo orgánico. Se quitan los opcionales con costo |
@@ -134,9 +134,9 @@ Todo tiene que parecer sacado de la misma sesión de fotos.
 | 11 | **Lookbook de la sesión** | Lanzamiento · D+1 | 4:5, 10 en IG y 12 en la página | IG, FB, Web | 24 fotos con modelo | Sesión principal |
 | 12 | **Reel 3 · ¿Cuál te toca?** (20 s) | Lanzamiento · D+2 | 9:16 | IG, TikTok, FB | Láminas en ruleta, audio en tendencia | `videos-toclex` |
 | 13 | **Carrusel por diseño** (plantilla ×12) | Sostenimiento · desde D+3 | 4:5, 5 slides | IG, FB | Fotos + detalle + lámina + cierre | Sesión principal |
-| 14 | **Reel 4 · Una virtud** (plantilla ×12, 12 s) | Sostenimiento · desde D+5 | 9:16 | IG, TikTok, FB | Arte en capas + fotos + lámina | `videos-toclex` |
-| 15 | **Los primeros en llevarla** (nueva) | Sostenimiento · D+7 | Historias 9:16 + post 4:5 | IG, FB, WhatsApp, TikTok | Fotos reales de clientes + colaboraciones locales sin pago | El dueño pide y republica |
-| 16 | **Del boceto a la prenda** | Sostenimiento · D+10 | 4:5, 5 slides | IG, FB | Idea + arte + lámina + foto | Sesión principal |
+| 14 | **Reel 4 · Una virtud** (plantilla ×12, 12 s) | Sostenimiento · desde D+4 | 9:16 | IG, TikTok, FB | Arte en capas + fotos + lámina | `videos-toclex` |
+| 15 | **Los primeros en llevarla** (nueva) | Sostenimiento · D+10 | Historias 9:16 + post 4:5 | IG, FB, WhatsApp, TikTok | Fotos reales de clientes + colaboraciones locales sin pago | El dueño pide y republica |
+| 16 | **Del boceto a la prenda** | Sostenimiento · D+7 | 4:5, 5 slides | IG, FB | Idea + arte + lámina + foto | Sesión principal |
 
 Textos, titular, descripción, captions y hashtags: en `TEXTOS-Y-GUIONES.md` (no son pieza aparte).
 
@@ -153,31 +153,73 @@ Textos, titular, descripción, captions y hashtags: en `TEXTOS-Y-GUIONES.md` (no
 
 ---
 
-## 4. Calendario (fechas relativas; D0 = día de lanzamiento)
+## 4. Fecha y calendario de lanzamiento
 
-Ritmo para una o dos personas: **una publicación al día como máximo**, historias y estados diarios. Instagram, TikTok y la página de Facebook reciben el mismo contenido nativo; Facebook suma Marketplace y grupos; WhatsApp lleva estados y catálogo.
+**Propuesta: D0 = viernes 15 de enero de 2027.** La primera publicación de cada día sale a las **12:00 (hora de Colombia)**. La app deja 3 horas entre publicaciones del mismo día, así que el día más lleno, D0, queda así: reel a las 12:00, historias a las 15:00 y carrusel a las 18:00. Revisado el 2026-12-26 con los festivos de Colombia de 2027 (date.nager.at): 1 de enero (Año Nuevo) y lunes 11 de enero (Reyes, con puente del 9 al 11). En enero no hay más festivos. **No está aprobada: el dueño decide.**
 
-| Día | Fase | Instagram | TikTok | Facebook | WhatsApp | Web |
-|---|---|---|---|---|---|---|
-| D-7 | Expectativa | Teaser 1 | Teaser 1 (foto con audio en tendencia) | Teaser 1 | — | — |
-| D-5 | Expectativa | Reel 1 | Reel 1 | Reel 1 | — | — |
-| D-3 | Expectativa | Teaser 2 | — | Teaser 2 | Teaser 2 en estado | — |
-| D-1 | Expectativa | Historias de cuenta regresiva | — | Historias | Estado «Mañana» | — |
-| **D0** | **Lanzamiento** | Reel 2 (mañana) + Carrusel Los 12 (tarde) + Historias | Reel 2 | Reel 2 + álbum Los 12 | Catálogo listo + estados del lanzamiento | Portada publicada |
-| D+1 | Lanzamiento | Lookbook | — | Lookbook + **Marketplace y grupos** | — | Lookbook en la página |
-| D+2 | Lanzamiento | Reel 3 | Reel 3 | Reel 3 | — | — |
-| D+3 | Sostenimiento | Carrusel por diseño (01) | — | Carrusel por diseño (01) | — | — |
-| D+5 | Sostenimiento | Reel 4 (08) | Reel 4 (08) | Reel 4 (08) | — | — |
-| D+7 | Sostenimiento | Los primeros en llevarla | — | Los primeros en llevarla | Estados con clientes | — |
-| D+8 | Sostenimiento | — | — | Renovar Marketplace y grupos | — | — |
-| D+9 | Sostenimiento | — | Reel 4 (11) | — | — | — |
-| D+10 | Sostenimiento | Del boceto a la prenda | — | Del boceto a la prenda | — | — |
+### 4.1 Cómo se eligió la fecha
 
-Todos los días: estados de WhatsApp con el diseño del día y la ruta de compra, y respuesta a comentarios y mensajes.
+**Candidatas**
 
-**Después de D+10**: sigue el ciclo carrusel / reel por diseño, 4 publicaciones por semana, hasta pasar los 12. Orden inicial: 01, 08, 11, 05, 02, 06, 09, 12, 03, 04, 07, 10 (primero los más gráficos; luego se reordena según guardados y ventas). Marketplace se renueva cada semana. «Los primeros en llevarla» se repite cada vez que lleguen fotos de clientes (nunca inventadas).
+| Fecha (D0) | A favor | En contra |
+|---|---|---|
+| **Lunes 4 de enero** (la que pidió el dueño) | Primer día hábil del año, cuando la gente hace sus propósitos. Encaja con «Lo que te construye, llévalo puesto» | La expectativa ya no alcanza: D-7 es el lunes 28 de diciembre, en 2 días, y es el Día de los Inocentes, así que un «FALTAN 7 DÍAS» se lee como broma. D-3 cae el 1 de enero: es el teaser 2 con su estado de WhatsApp, publicado el día de la resaca de Año Nuevo, cuando nadie mira. D-1 es domingo, el último día de vacaciones. Ese día la plata está en su peor momento: diciembre ya se gastó y la quincena llega 11 días después. Además, hoy los 12 productos tienen existencias en 0, y el estampado DTF y la confección tendrían que salir entre el 28 de diciembre y el 2 de enero, con talleres cerrados por Año Nuevo. «Los primeros en llevarla» caería en el puente de Reyes |
+| Martes 12 de enero | Todos volvieron del puente y empieza la rutina | D-1 cae en el festivo de Reyes, y las historias de «MAÑANA» salen en el último día del puente. D-3 cae el sábado del puente, con la gente en la playa (Tolú, Coveñas). La quincena llega 3 días después |
+| Jueves 14 de enero | Un día antes de la quincena: la gente mira y guarda el jueves y compra el viernes | D-3 cae en el festivo de Reyes y D-5 el sábado del puente. Dos de las cuatro piezas de expectativa salen en días flojos |
+| **Viernes 15 de enero** | **Es día de quincena**, la primera plata del año después de diciembre. Ninguna pieza de expectativa cae en festivo. Las piezas con «FALTAN 7/5/3 DÍAS», «MAÑANA» y «HOY» quedan bien sin rehacer nada. Todavía es inicio de año, así que «lo que te construye» conversa con los propósitos. Sale 5 días antes de las Fiestas del 20 de enero en Sincelejo, cuando la gente busca qué estrenar. Deja 3 semanas para tener las existencias. Deja limpio el camino a NO GRAVITY | D-5 cae en el domingo del puente. Es la primera quincena del año, la más apretada. Compite con útiles y uniformes de regreso a clases. El 20 de enero (D+5) la gente de Sincelejo está en las fiestas y no en el celular |
+| Viernes 29 de enero | Quincena de fin de mes, ya pasadas las fiestas | Se pierden dos semanas de venta y el ánimo de año nuevo. Es la semana más cara del regreso a clases. Empuja a NO GRAVITY hasta marzo y la Semana Santa |
 
-Hora sugerida: 7:00 p. m. Se ajusta con las estadísticas de la primera semana.
+**Abogado del diablo contra el 15 de enero, y la respuesta a cada punto**
+- *«El domingo del puente nadie ve un teaser.»* Es el Reel 1, una pieza para llegar a más gente y no para vender. Los reels de fin de semana con audio en tendencia rinden en TikTok y en Reels, y en el puente la gente tiene más tiempo con el celular. Además, el Reel 1 dice «FALTAN 5 DÍAS»: si se mueve de día, hay que rehacerlo. Se queda.
+- *«En la primera quincena de enero no hay plata.»* Hay poca, pero llega ese mismo día. Lanzar el día del pago, y no 4 días antes, es lo que más ayuda. La camiseta es una compra pequeña que se puede estrenar en las fiestas del 20.
+- *«Las fiestas del 20 se roban la atención.»* Ese día (D+5) solo sale un carrusel por diseño, que es la pieza más liviana. Las piezas fuertes (lanzamiento, lookbook, Reel 3) salen entre el 15 y el 17, justo cuando la gente está pensando qué ponerse para las fiestas. La campaña no usa las corralejas como tema, porque dividen opiniones y no son de la marca.
+- *«¿Y si no están las existencias?»* Ese es el único punto que tumba la fecha, y es de negocio (sección 7). Si el 7 de enero los 12 no tienen existencias o la venta bajo pedido no está activa con su tiempo de entrega, se pasa al plan B.
+
+**Por qué ganó:** es la única fecha de enero en la que las cuatro piezas de expectativa caen en días que sirven, sin rehacer ninguna, y el lanzamiento coincide con el día en que la gente recibe su pago. Además, conserva el ánimo de inicio de año y llega antes de las fiestas de Sincelejo.
+
+**Plan B**
+- **Si la colección no está lista** (existencias, tallas o impresión): **viernes 29 de enero de 2027**, que también es quincena. Cae el mismo día de la semana, así que ninguna pieza se rehace: se cambia `launchDate` y se vuelve a programar. NO GRAVITY se pasaría entonces al **viernes 12 de marzo de 2027** (ver su plan).
+- **Si está lista antes:** no se adelanta, porque antes del 15 la expectativa cae en Año Nuevo o en el puente. El tiempo de sobra se usa para cargar existencias y llenar la lista de difusión de WhatsApp («escríbenos y te avisamos»).
+
+### 4.2 Calendario día por día
+
+Lo que la app programa sola en Instagram y Facebook sale a la hora indicada. TikTok, WhatsApp, la web y Marketplace los publica a mano la persona de la tienda, el mismo día. Desde D+3 hay **una publicación al día**, y los carruseles por diseño se alternan con los reels por diseño.
+
+| Fecha | Día | D | Qué sale (hora de Colombia) | Redes | Por qué ese día |
+|---|---|---|---|---|---|
+| 08-ene-2027 | viernes | D-7 | Teaser 1 · La grieta (12:00) | IG, FB, TikTok | La primera semana de trabajo ya pasó y la gente está en rutina. Es el último día hábil antes del puente |
+| 10-ene-2027 | domingo | D-5 | Reel 1 · Teaser (12:00) | IG, FB, TikTok | Domingo del puente: más tiempo con el celular. Es un reel para llegar a más gente. Dice «FALTAN 5 DÍAS», así que no se mueve |
+| 12-ene-2027 | martes | D-3 | Teaser 2 · La luz (12:00) + estado | IG, FB, WhatsApp | Primer día después del puente de Reyes. La gente vuelve al celular del trabajo |
+| 14-ene-2027 | jueves | D-1 | Historias de cuenta regresiva (12:00) + estado «Mañana» | IG, FB, WhatsApp | Las historias duran 24 horas y se apagan justo cuando sale el lanzamiento |
+| **15-ene-2027** | **viernes** | **D0** | Portada web publicada (a mano, antes de las 12:00) · Catálogo de WhatsApp listo · **Reel 2 (12:00)** · Historias del lanzamiento (15:00) · Carrusel Los 12 (18:00) | Web · WhatsApp · IG, FB, TikTok · IG, FB, WhatsApp · IG, FB | **Quincena.** El reel sale a la hora del almuerzo, las historias con CÓMO COMPRAR en la tarde y el carrusel grande en la noche, cuando más gente mira |
+| 16-ene-2027 | sábado | D+1 | Lookbook (12:00) · Marketplace y grupos (a mano) | IG, FB, Web · FB | El sábado es el día en que más se busca ropa en Marketplace y grupos |
+| 17-ene-2027 | domingo | D+2 | Reel 3 · ¿Cuál te toca? (12:00) | IG, FB, TikTok | Reel de juego para el fin de semana. Ayuda a escoger pinta para las fiestas |
+| 18-ene-2027 | lunes | D+3 | Carrusel por diseño 1 de 12 (12:00) | IG, FB | Arranca la serie por diseño, que sigue en días alternos hasta el 9 de febrero |
+| 19-ene-2027 | martes | D+4 | Reel 4 · Una virtud 1 de 12 (12:00) | IG, FB, TikTok | **Movido de D+5 a D+4** para que se alterne con el carrusel: un post al día en lugar de dos un día y cero el siguiente. Sigue en días alternos hasta el 10 de febrero |
+| 20-ene-2027 | miércoles | D+5 | Carrusel por diseño 2 de 12 | IG, FB | Fiestas del 20 en Sincelejo. Solo sale la pieza más liviana |
+| 22-ene-2027 | viernes | D+7 | Carrusel 3 de 12 (12:00) · **Del boceto a la prenda** (15:00) | IG, FB | **Movido de D+10 a D+7.** El paso a paso de cómo nace un diseño no depende de nadie y sostiene el interés después de las fiestas |
+| 23-ene-2027 | sábado | D+8 | Reel 4 · 3 de 12 · Marketplace y grupos renovados (a mano) | IG, FB, TikTok · FB | Renovación semanal en sábado |
+| 25-ene-2027 | lunes | D+10 | Reel 4 · 4 de 12 (12:00) · **Los primeros en llevarla** (15:00) | IG, FB, WhatsApp, TikTok | **Movido de D+7 a D+10.** Necesita fotos reales de clientes. Con lo vendido del 15 al 17, a D+7 las camisetas apenas se estarían entregando. A D+10 ya hay fotos. Si no las hay, sale la placa «¿Ya tienes la tuya?» |
+| 29-ene-2027 | viernes | D+14 | Reel 4 · 6 de 12 · **Catálogo de WhatsApp otra vez en estados** (a mano) | IG, FB, TikTok · WhatsApp | **Nuevo día para una pieza que ya existe:** es la quincena de fin de mes. Recordatorio de que las 12 siguen disponibles, sin inventar ofertas |
+| 30-ene al 10-feb | — | D+15 a D+26 | Sigue la serie: carrusel en días impares y reel en días pares | IG, FB (+ TikTok el día del reel) | La serie se cierra el 10 de febrero, 9 días antes de que arranque la expectativa de NO GRAVITY (19 de febrero) |
+
+Todos los días: estados de WhatsApp con el diseño del día y la ruta de compra, y respuesta a comentarios y mensajes. En TikTok, el Reel 4 se sube a mano los mismos días que en Instagram. Marketplace se renueva cada sábado. «Los primeros en llevarla» se repite cada vez que lleguen fotos de clientes (nunca inventadas).
+
+**Orden de la serie por diseño:** el de la app (el orden de los archivos del plan). Después de la primera semana, los diseños que más se guarden pasan adelante.
+
+**La hora:** antes se sugerían las 7:00 p. m., pero con 3 horas entre publicaciones el D0 terminaría pasada la medianoche. Con las 12:00, la última publicación del día más lleno sale a las 18:00. Las piezas sueltas salen a la hora del almuerzo, que es el segundo pico de uso en Colombia. Se ajusta con las estadísticas de la primera semana (botón «Volver a programar»).
+
+### 4.3 Piezas con fecha escrita en el arte
+
+| Pieza | Texto | Día en que sale | ¿Sirve? |
+|---|---|---|---|
+| Teaser 1 · La grieta | FALTAN 7 DÍAS / «En 7 días sale» | D-7 (vie 8 de enero) | Sí |
+| Reel 1 · Teaser | FALTAN 5 DÍAS (toma final y portada) | D-5 (dom 10 de enero) | Sí |
+| Teaser 2 · La luz | FALTAN 3 DÍAS (post y estado) | D-3 (mar 12 de enero) | Sí |
+| Historias de cuenta regresiva | MAÑANA. / MAÑANA SALEN / MAÑANA sale. | D-1 (jue 14 de enero) | Sí |
+| Historias del lanzamiento | HOY. · YA SALIÓ | D0 (vie 15 de enero) | Sí |
+
+**Piezas que hay que rehacer por un texto de fecha: ninguna.** Ninguna pieza lleva el día de la semana ni una fecha. Las tres piezas que se movieron (Reel 4, Del boceto, Los primeros) no tienen textos de fecha. Si se usa el plan B (29 de enero), tampoco hay que rehacer nada.
 
 ---
 
@@ -202,13 +244,19 @@ Herramienta: estadísticas de Instagram, TikTok y la página de Facebook, las ve
 - **¿Hay relleno?** Las dos piezas nuevas venden: Marketplace y grupos llevan la colección a donde compra la gente de aquí en Facebook, y «Los primeros en llevarla» es la prueba social que reemplaza a la pauta. Para no pasar de 16 piezas, el audio en tendencia va dentro de los reels y no como pieza aparte.
 - **¿Se puede producir con cero pesos?** Sí: todo sale del material existente, con plantillas que se repiten. Lo único que suma trabajo es publicar en Marketplace y grupos, que hace el dueño en minutos con los textos listos.
 - **¿Se ve como esta colección?** Set, pareja, mármol, cobalto y lima; la letra de las láminas.
-- **Riesgo**: lanzar antes de que los productos existan en toclex.com deja el CTA principal sin destino. Por eso D0 se fija cuando estén.
+- **Riesgo**: lanzar con las existencias en 0 deja el llamado a comprar sin destino. Los productos ya están creados en la tienda; lo que falta es tener existencias o activar la venta bajo pedido. Por eso la fecha queda atada a esa confirmación (sección 7) y tiene un plan B que no obliga a rehacer piezas.
+- **¿La fecha aguanta a un dueño exigente?** Se descartó el 4 de enero, que era el deseo del dueño, porque su expectativa caería en el Día de los Inocentes y en Año Nuevo, y sin existencias. El 15 de enero cumple lo que el dueño pedía, que es enero, y suma la quincena y las fiestas de Sincelejo.
 
 ---
 
 ## 7. Pregunta pendiente para el dueño (negocio)
 
-1. **Qué día de enero de 2027 es D0.** Conviene fijarlo cuando los 12 diseños ya estén como productos en toclex.com, con precio y tallas, y arrancar la expectativa 7 días antes.
+1. **Aprobar D0 = viernes 15 de enero de 2027, a las 12:00** (o decir otra fecha). Si se aprueba, hay que confirmar a más tardar el **jueves 7 de enero**, un día antes del Teaser 1:
+   - **Existencias o venta bajo pedido.** Hoy los 12 productos están en la tienda, activos y con precio, pero con **existencias en 0** y sin venta bajo pedido (base local; revisar también en toclex.com). Sin una de las dos, el botón «Comprar» no funciona el día D.
+   - **Impresión DTF y confección** de la primera tanda (o el tiempo de entrega que se dirá en el chat si es bajo pedido). Con la tanda lista antes del 15, se puede vender para estrenar en las Fiestas del 20.
+   - **Quién publica y responde** el viernes 15, el fin de semana 16 y 17 (mensajes de WhatsApp y Marketplace) y el martes 12 después del puente.
+   - **Redes conectadas en Canales** (Facebook e Instagram) antes de darle «Programar en redes».
+2. Si algo de eso no llega al 7 de enero: plan B, **viernes 29 de enero** (sin rehacer piezas).
 
 ---
 
