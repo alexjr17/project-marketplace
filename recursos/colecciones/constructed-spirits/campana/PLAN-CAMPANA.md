@@ -121,8 +121,8 @@ Todo tiene que parecer sacado de la misma sesión de fotos.
 
 | # | Pieza | Fase · día | Formato | Canales | Recurso | Quién |
 |---|---|---|---|---|---|---|
-| 1 | **Teaser 1 · La grieta** | Expectativa · D-7 | 4:5 | IG, TikTok, FB | Recorte de la grieta lima de 08 MENDED | Sesión principal |
-| 2 | **Reel 1 · Teaser** (12 s) | Expectativa · D-5 | 9:16 | IG, TikTok, FB | Set + recortes + arte en capas, audio en tendencia | `videos-toclex` |
+| 1 | **Teaser 1 · La grieta** | Expectativa · D-2 | 4:5 (como estado) | WhatsApp (estado y mensaje a contactos) | Recorte de la grieta lima de 08 MENDED | Sesión principal |
+| 2 | **Reel 1 · Teaser** (12 s) | Expectativa · D-2 | 9:16 | IG, TikTok, FB | Set + recortes + arte en capas, audio en tendencia | `videos-toclex` |
 | 3 | **Teaser 2 · La luz** | Expectativa · D-3 | 4:5 (+ estado) | IG, FB, WhatsApp | Recorte del farol de 03 THE WATCHER | Sesión principal |
 | 4 | **Historias de cuenta regresiva** | Expectativa · D-1 | 9:16 | IG, FB, WhatsApp | Set + pluma de 01 THE SIGNATURE | Sesión principal |
 | 5 | **Portada web de la colección** | Lanzamiento · D0 | 16:9 + recorte 4:5 | Web | Set vacío + foto de 02 ASCEND | Sesión principal |
@@ -166,20 +166,50 @@ Textos, titular, descripción, captions y hashtags: en `TEXTOS-Y-GUIONES.md` (no
 | **Lunes 4 de enero** (la que pidió el dueño) | Primer día hábil del año, cuando la gente hace sus propósitos. Encaja con «Lo que te construye, llévalo puesto» | La expectativa ya no alcanza: D-7 es el lunes 28 de diciembre, en 2 días, y es el Día de los Inocentes, así que un «FALTAN 7 DÍAS» se lee como broma. D-3 cae el 1 de enero: es el teaser 2 con su estado de WhatsApp, publicado el día de la resaca de Año Nuevo, cuando nadie mira. D-1 es domingo, el último día de vacaciones. Ese día la plata está en su peor momento: diciembre ya se gastó y la quincena llega 11 días después. Además, hoy los 12 productos tienen existencias en 0, y el estampado DTF y la confección tendrían que salir entre el 28 de diciembre y el 2 de enero, con talleres cerrados por Año Nuevo. «Los primeros en llevarla» caería en el puente de Reyes |
 | Martes 12 de enero | Todos volvieron del puente y empieza la rutina | D-1 cae en el festivo de Reyes, y las historias de «MAÑANA» salen en el último día del puente. D-3 cae el sábado del puente, con la gente en la playa (Tolú, Coveñas). La quincena llega 3 días después |
 | Jueves 14 de enero | Un día antes de la quincena: la gente mira y guarda el jueves y compra el viernes | D-3 cae en el festivo de Reyes y D-5 el sábado del puente. Dos de las cuatro piezas de expectativa salen en días flojos |
-| **Viernes 15 de enero** | **Es día de quincena**, la primera plata del año después de diciembre. Ninguna pieza de expectativa cae en festivo. Las piezas con «FALTAN 7/5/3 DÍAS», «MAÑANA» y «HOY» quedan bien sin rehacer nada. Todavía es inicio de año, así que «lo que te construye» conversa con los propósitos. Sale 5 días antes de las Fiestas del 20 de enero en Sincelejo, cuando la gente busca qué estrenar. Deja 3 semanas para tener las existencias. Deja limpio el camino a NO GRAVITY | D-5 cae en el domingo del puente. Es la primera quincena del año, la más apretada. Compite con útiles y uniformes de regreso a clases. El 20 de enero (D+5) la gente de Sincelejo está en las fiestas y no en el celular |
+| **Viernes 15 de enero** | **Es día de quincena**, la primera plata del año después de diciembre. Ninguna pieza de expectativa cae en festivo. Las piezas con «FALTAN 7/5/3 DÍAS», «MAÑANA» y «HOY» quedaban bien sin rehacer nada (con la expectativa corta de 4.1b solo se rearman 2, sin créditos). Todavía es inicio de año, así que «lo que te construye» conversa con los propósitos. Sale 5 días antes de las Fiestas del 20 de enero en Sincelejo, cuando la gente busca qué estrenar. Deja 3 semanas para tener las existencias. Deja limpio el camino a NO GRAVITY | D-5 cae en el domingo del puente. Es la primera quincena del año, la más apretada. Compite con útiles y uniformes de regreso a clases. El 20 de enero (D+5) la gente de Sincelejo está en las fiestas y no en el celular |
 | Viernes 29 de enero | Quincena de fin de mes, ya pasadas las fiestas | Se pierden dos semanas de venta y el ánimo de año nuevo. Es la semana más cara del regreso a clases. Empuja a NO GRAVITY hasta marzo y la Semana Santa |
 
 **Abogado del diablo contra el 15 de enero, y la respuesta a cada punto**
-- *«El domingo del puente nadie ve un teaser.»* Es el Reel 1, una pieza para llegar a más gente y no para vender. Los reels de fin de semana con audio en tendencia rinden en TikTok y en Reels, y en el puente la gente tiene más tiempo con el celular. Además, el Reel 1 dice «FALTAN 5 DÍAS»: si se mueve de día, hay que rehacerlo. Se queda.
+- *(Ya no aplica: con la expectativa corta de 4.1b, el Reel 1 pasa al miércoles 13.)* *«El domingo del puente nadie ve un teaser.»* Es el Reel 1, una pieza para llegar a más gente y no para vender. Los reels de fin de semana con audio en tendencia rinden en TikTok y en Reels, y en el puente la gente tiene más tiempo con el celular. Además, el Reel 1 dice «FALTAN 5 DÍAS»: si se mueve de día, hay que rehacerlo. Se queda.
 - *«En la primera quincena de enero no hay plata.»* Hay poca, pero llega ese mismo día. Lanzar el día del pago, y no 4 días antes, es lo que más ayuda. La camiseta es una compra pequeña que se puede estrenar en las fiestas del 20.
 - *«Las fiestas del 20 se roban la atención.»* Ese día (D+5) solo sale un carrusel por diseño, que es la pieza más liviana. Las piezas fuertes (lanzamiento, lookbook, Reel 3) salen entre el 15 y el 17, justo cuando la gente está pensando qué ponerse para las fiestas. La campaña no usa las corralejas como tema, porque dividen opiniones y no son de la marca.
-- *«¿Y si no están las existencias?»* Ese es el único punto que tumba la fecha, y es de negocio (sección 7). Si el 7 de enero los 12 no tienen existencias o la venta bajo pedido no está activa con su tiempo de entrega, se pasa al plan B.
+- *«¿Y si no están las existencias?»* Ese es el único punto que tumba la fecha, y es de negocio (sección 7). Si el 11 de enero los 12 no tienen existencias o la venta bajo pedido no está activa con su tiempo de entrega, se pasa al plan B.
 
 **Por qué ganó:** es la única fecha de enero en la que las cuatro piezas de expectativa caen en días que sirven, sin rehacer ninguna, y el lanzamiento coincide con el día en que la gente recibe su pago. Además, conserva el ánimo de inicio de año y llega antes de las fiestas de Sincelejo.
 
 **Plan B**
 - **Si la colección no está lista** (existencias, tallas o impresión): **viernes 29 de enero de 2027**, que también es quincena. Cae el mismo día de la semana, así que ninguna pieza se rehace: se cambia `launchDate` y se vuelve a programar. NO GRAVITY se pasaría entonces al **viernes 12 de marzo de 2027** (ver su plan).
-- **Si está lista antes:** no se adelanta, porque antes del 15 la expectativa cae en Año Nuevo o en el puente. El tiempo de sobra se usa para cargar existencias y llenar la lista de difusión de WhatsApp («escríbenos y te avisamos»).
+- **Si está lista antes:** no se adelanta, porque el 15 es quincena y antes de esa fecha la expectativa cae en el puente. El tiempo de sobra se usa para cargar existencias y llenar la lista de difusión de WhatsApp («escríbenos y te avisamos»).
+
+### 4.1b Expectativa corta: 3 días en lugar de 7 (decidido el 2026-12-26 con el dueño)
+
+**La duda del dueño:** «es mi primera colección y va a pasar un poco desapercibida». Tiene razón y cambia el plan.
+
+**Qué se cuestionó**
+- *¿Sirve una expectativa de 7 días sin audiencia?* No. Una cuenta regresiva funciona cuando ya hay gente esperando. Con pocos seguidores, un «FALTAN 7 DÍAS» le habla a casi nadie, y quien lo ve no sabe todavía qué es TOCLEX. El misterio solo funciona en marcas que ya se conocen. Además, Instagram muestra un post estático casi solo a quienes ya siguen la cuenta.
+- *¿Entonces no hacemos expectativa?* Tampoco. Sin ningún aviso, el D0 le llega a las mismas pocas personas. Con poca audiencia, la expectativa sirve para tres cosas, y las tres caben en 3 días: (1) juntar contactos de WhatsApp («escríbenos y te avisamos»), (2) avisarles a amigos y conocidos para que compartan el viernes y (3) darle 2 días de recorrido al único reel de la expectativa, que es la pieza que sí llega a gente que no te sigue.
+- *¿Y la fuerza?* Pasa a donde sí hay gente: el D0, y del D+1 al D+10 el chat, Marketplace, los grupos, las Fiestas del 20 y las fotos de clientes reales.
+- *¿Sigue sirviendo el viernes 15?* Sí, y queda mejor. La expectativa corta cae martes, miércoles y jueves, después del puente de Reyes, sin domingo ni festivo. El 15 sigue siendo quincena y sigue antes de las Fiestas del 20.
+
+**Abogado del diablo:** *«Con 3 días no da tiempo de crear expectativa.»* Una marca nueva no crea expectativa con días, la crea con gente. Lo que mueve a los primeros compradores es que un conocido les escriba o comparta, y eso se hace en un día. *«Se pierde el Teaser 1.»* No se pierde: pasa a WhatsApp, que es donde está el público de una marca que empieza. Solo cambia el «FALTAN 7» por «FALTAN 2», sin créditos.
+
+**Así queda la expectativa:** martes 12, Teaser 2 (dice «FALTAN 3 DÍAS» y queda igual) · miércoles 13, Reel 1 (rearmado a «FALTAN 2 DÍAS») y Teaser 1 como estado de WhatsApp (rearmado a «FALTAN 2 DÍAS») · jueves 14, historias de «MAÑANA» (quedan igual).
+
+### 4.1c Cómo se consigue alcance sin pauta (lo que el dueño hace a mano)
+- **Ronda personal (12 al 14 de enero):** un mensaje del dueño, uno por uno, a sus contactos y a los grupos de WhatsApp donde está (familia, amigos, trabajo, barrio). Puede ser así: «Hola, saqué mi primera colección de camisetas, TOCLEX. Sale este viernes. Si quieres te aviso y te mando las fotos». Los que respondan pasan a la lista de difusión del D0.
+- **Pedir el compartido:** a 10 o 15 personas cercanas, pedirles que el viernes 15 compartan el Reel 2 en sus historias y estados. Para una marca nueva, eso vale más que cualquier teaser.
+- **El D0 en WhatsApp:** mensaje a la lista de difusión con el link de toclex.com y el catálogo.
+- **Marketplace y grupos de compra y venta** de Sincelejo y Sampués, desde el sábado 16 (ya está en el plan).
+- **Fiestas del 20:** que las primeras camisetas se vean puestas en las fiestas. Las fotos de quienes las lleven van a «Los primeros en llevarla» (lunes 25).
+- **Colaboraciones locales sin pago:** 3 a 5 personas o lugares de Sincelejo con quienes encaje una virtud (por ejemplo, un barbero o un entrenador), cada uno con su camiseta y una foto real.
+
+### 4.1d Meta realista de una primera colección (orientativa, se ajusta con lo real)
+- **Contactos:** 30 a 50 personas en la lista de difusión de WhatsApp antes del D0.
+- **Ventas:** las primeras 12 ventas en los primeros 14 días (D0 a D+14), y saber cuáles diseños se piden más.
+- **Prueba social:** 5 fotos reales de clientes antes de «Los primeros en llevarla».
+- **Seguidores:** crecer, pero sin que sea la meta principal. Para una primera colección valen más los contactos de WhatsApp y las ventas que los seguidores.
+
+**Cuándo darle «Programar en redes»:** se programa una sola vez y la app publica sola, del 12 de enero al 10 de febrero, en Instagram y Facebook. **Último momento para no perder nada: martes 12 de enero antes de las 12:00.** Recomendado: **lunes 11 de enero**. Cabe dentro de la semana del 10 al 15 que el dueño tiene para programar. Si ya se había programado con el calendario anterior, hay que darle «Volver a programar» (o quitar lo pendiente y programar de nuevo) para que no salgan las publicaciones del 8 y del 10 del calendario anterior.
 
 ### 4.2 Calendario día por día
 
@@ -187,9 +217,8 @@ Lo que la app programa sola en Instagram y Facebook sale a la hora indicada. Tik
 
 | Fecha | Día | D | Qué sale (hora de Colombia) | Redes | Por qué ese día |
 |---|---|---|---|---|---|
-| 08-ene-2027 | viernes | D-7 | Teaser 1 · La grieta (12:00) | IG, FB, TikTok | La primera semana de trabajo ya pasó y la gente está en rutina. Es el último día hábil antes del puente |
-| 10-ene-2027 | domingo | D-5 | Reel 1 · Teaser (12:00) | IG, FB, TikTok | Domingo del puente: más tiempo con el celular. Es un reel para llegar a más gente. Dice «FALTAN 5 DÍAS», así que no se mueve |
-| 12-ene-2027 | martes | D-3 | Teaser 2 · La luz (12:00) + estado | IG, FB, WhatsApp | Primer día después del puente de Reyes. La gente vuelve al celular del trabajo |
+| 12-ene-2027 | martes | D-3 | Teaser 2 · La luz (12:00) + estado «escríbenos y te avisamos» · **Arranca la ronda personal** (sección 4.1c) | IG, FB, WhatsApp | Primer día hábil después del puente de Reyes. Abre la expectativa con una pieza que se entiende sola: un detalle y una frase que dice que es una camiseta |
+| 13-ene-2027 | miércoles | D-2 | **Reel 1 · Teaser (12:00)** · Teaser 1 · La grieta como estado y mensaje a contactos (a mano) | IG, FB, TikTok · WhatsApp | **Movido desde D-5.** El reel es lo único de la expectativa que llega a gente que no te sigue, y tiene 2 días para rodar antes del D0. Dice «FALTAN 2 DÍAS» (rearmado) |
 | 14-ene-2027 | jueves | D-1 | Historias de cuenta regresiva (12:00) + estado «Mañana» | IG, FB, WhatsApp | Las historias duran 24 horas y se apagan justo cuando sale el lanzamiento |
 | **15-ene-2027** | **viernes** | **D0** | Portada web publicada (a mano, antes de las 12:00) · Catálogo de WhatsApp listo · **Reel 2 (12:00)** · Historias del lanzamiento (15:00) · Carrusel Los 12 (18:00) | Web · WhatsApp · IG, FB, TikTok · IG, FB, WhatsApp · IG, FB | **Quincena.** El reel sale a la hora del almuerzo, las historias con CÓMO COMPRAR en la tarde y el carrusel grande en la noche, cuando más gente mira |
 | 16-ene-2027 | sábado | D+1 | Lookbook (12:00) · Marketplace y grupos (a mano) | IG, FB, Web · FB | El sábado es el día en que más se busca ropa en Marketplace y grupos |
@@ -213,13 +242,16 @@ Todos los días: estados de WhatsApp con el diseño del día y la ruta de compra
 
 | Pieza | Texto | Día en que sale | ¿Sirve? |
 |---|---|---|---|
-| Teaser 1 · La grieta | FALTAN 7 DÍAS / «En 7 días sale» | D-7 (vie 8 de enero) | Sí |
-| Reel 1 · Teaser | FALTAN 5 DÍAS (toma final y portada) | D-5 (dom 10 de enero) | Sí |
+| Teaser 1 · La grieta | **FALTAN 2 DÍAS** / «En 2 días sale» (antes 7) | D-2 (mié 13 de enero), solo WhatsApp | **Rearmar** |
+| Reel 1 · Teaser | **FALTAN 2 DÍAS** (toma final y portada; antes 5) | D-2 (mié 13 de enero) | **Rearmar** |
 | Teaser 2 · La luz | FALTAN 3 DÍAS (post y estado) | D-3 (mar 12 de enero) | Sí |
 | Historias de cuenta regresiva | MAÑANA. / MAÑANA SALEN / MAÑANA sale. | D-1 (jue 14 de enero) | Sí |
 | Historias del lanzamiento | HOY. · YA SALIÓ | D0 (vie 15 de enero) | Sí |
 
-**Piezas que hay que rehacer por un texto de fecha: ninguna.** Ninguna pieza lleva el día de la semana ni una fecha. Las tres piezas que se movieron (Reel 4, Del boceto, Los primeros) no tienen textos de fecha. Si se usa el plan B (29 de enero), tampoco hay que rehacer nada.
+**Piezas que hay que rearmar por un texto de fecha (por la expectativa corta), todas sin créditos:**
+1. **Reel 1 · Teaser**: en Remotion (`D:\Remotion\toclex\src\campana\`, `CampanaCS`), cambiar «FALTAN 5 DÍAS» por «FALTAN 2 DÍAS» en la toma final (10-12 s) y en la portada 4:5. Lo hace `videos-toclex`, y se vuelve a subir el video y la portada a la pieza.
+2. **Teaser 1 · La grieta**: en `piezas-fuente/build.py`, cambiar el microtexto «CONSTRUCTED SPIRITS · FALTAN 7 DÍAS» por «… · FALTAN 2 DÍAS». Se rearma el JPG y se reemplaza en la pieza.
+El Teaser 2 («FALTAN 3 DÍAS»), las historias de «MAÑANA» y las de «HOY» quedan igual. Con el plan B (29 de enero) se mantiene el mismo esquema de días, así que no hay que rearmar nada más.
 
 ---
 
@@ -251,12 +283,12 @@ Herramienta: estadísticas de Instagram, TikTok y la página de Facebook, las ve
 
 ## 7. Pregunta pendiente para el dueño (negocio)
 
-1. **Aprobar D0 = viernes 15 de enero de 2027, a las 12:00** (o decir otra fecha). Si se aprueba, hay que confirmar a más tardar el **jueves 7 de enero**, un día antes del Teaser 1:
+1. **Aprobar D0 = viernes 15 de enero de 2027, a las 12:00** (o decir otra fecha). Aprobado el viernes 15. Hay que confirmar a más tardar el **lunes 11 de enero**, un día antes de la primera pieza:
    - **Existencias o venta bajo pedido.** Hoy los 12 productos están en la tienda, activos y con precio, pero con **existencias en 0** y sin venta bajo pedido (base local; revisar también en toclex.com). Sin una de las dos, el botón «Comprar» no funciona el día D.
    - **Impresión DTF y confección** de la primera tanda (o el tiempo de entrega que se dirá en el chat si es bajo pedido). Con la tanda lista antes del 15, se puede vender para estrenar en las Fiestas del 20.
    - **Quién publica y responde** el viernes 15, el fin de semana 16 y 17 (mensajes de WhatsApp y Marketplace) y el martes 12 después del puente.
    - **Redes conectadas en Canales** (Facebook e Instagram) antes de darle «Programar en redes».
-2. Si algo de eso no llega al 7 de enero: plan B, **viernes 29 de enero** (sin rehacer piezas).
+2. Si algo de eso no llega al 11 de enero: plan B, **viernes 29 de enero** (sin rehacer piezas).
 
 ---
 

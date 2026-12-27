@@ -218,6 +218,10 @@ Se decidió después de fijar la fecha de CONSTRUCTED SPIRITS (viernes 15 de ene
 - **Si CONSTRUCTED SPIRITS se pasa al 29 de enero** (su plan B): su serie termina el 24 de febrero, y NO GRAVITY se pasa al **viernes 12 de marzo** (expectativa desde el 5). La parte final de su serie (D+9 a D+16) caería en Semana Santa con menos alcance, pero se acepta para no irse hasta abril. Si se prefiere un lanzamiento limpio, la fecha es el 16 de abril.
 - **Si todo está listo antes:** se puede adelantar al **viernes 19 de febrero** (expectativa desde el 12, recién cerrada la serie de CS). Tampoco hay que rehacer piezas.
 
+**Cuándo darle «Programar en redes»:** se programa una sola vez y la app publica sola. **Último momento: viernes 19 de febrero antes de las 12:00.** Recomendado: **jueves 18 de febrero**, junto con la confirmación de cómo se abre la venta. Se puede hacer antes: si algo cambia, se usa «Volver a programar».
+
+**¿Expectativa de 7 días o corta, como CS? (revisado el 2026-12-26)** Por ahora se queda en 7 días. NO GRAVITY llega con lo que haya dejado CS: seguidores, la lista de WhatsApp y clientes que ya conocen la marca. Además, su plan es de lista de espera (los productos agotados hasta el D0, con meta de 30 contactos), y eso necesita una semana. **Se decide el 10 de febrero**, cuando termina la serie de CS, con sus números. Si la expectativa de CS no pasó de 30 contactos de WhatsApp o casi nadie vio el Reel 1, NO GRAVITY se acorta igual que CS: Teaser 2 el martes 23, Reel 1 y Teaser 1 (como estado de WhatsApp) el miércoles 24, rearmados sin créditos a «FALTAN 2 DÍAS», y cuenta regresiva el jueves 25. En ese caso, el último momento para programar pasa a ser el martes 23 de febrero antes de las 12:00.
+
 ### 4.2 Calendario día por día
 
 Lo que la app programa sola en Instagram y Facebook sale a la hora indicada. TikTok, WhatsApp, la web y Marketplace los publica a mano la persona de la tienda, el mismo día. Desde D+3 hay **una publicación al día**, y los carruseles por diseño se alternan con los reels por diseño.
