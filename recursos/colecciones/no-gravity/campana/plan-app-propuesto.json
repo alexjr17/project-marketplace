@@ -1,0 +1,550 @@
+{
+  "idea": "Lo de todos los días, de otro planeta.",
+  "objective": "Vender la primera tanda de NO GRAVITY en toclex.com (carrito) y por WhatsApp con link de pago de Wompi, sin pauta: todo orgánico. Mostrar que TOCLEX ya tiene una segunda colección con su propio tono (humor y ternura) y abrir el público de regalo. Antes de D0 los productos están agotados: la expectativa junta notificaciones y contactos de WhatsApp para avisarles el día D.",
+  "audience": "Gente de 18 a 35 años de Sincelejo, Sampués y la costa que se viste con estilo urbano, ve ropa en Instagram, TikTok y Facebook y compra por chat. Se ríe de lo suyo: el tinto, la siesta en hamaca, el partido del barrio, el rebusque, el paseo con el perro. Quiere un dibujo grande que se vea de marca. Segundo público: quien busca un regalo con personalidad para alguien concreto.",
+  "truth": "En NO GRAVITY lo de todos los días se va al espacio: el tinto se vuelve galaxia, la luna hace siesta en hamaca, un cohete despega del patio de una casa de zinc, el satélite se arregla con cinta y una chancleta, un guayo mete un golazo contra un planeta. Humor con ternura y referencias de aquí (patio de zinc, atarraya, hamaca, tinto, rebusque). Escena en la espalda, escudo en el pecho; negro y tres colores más; hecha en Sucre.",
+  "tone": "Como alguien de la tienda con buen humor y buen gusto: cercano, claro, frases cortas en español de Colombia. Se nombran cosas concretas de todos los días (tinto, siesta, golazo, patio, rebusque) y la camiseta (espalda, escudo, colores). Nada de «portada», «editorial» ni «retro» en el texto: eso se queda en el arte. Antes de D0 nunca se promete compra.",
+  "visual": [
+    "Siempre el set de la colección: ciclorama color arena, luna gris mate, plataforma redonda blanca y un brillo suave al fondo, luz de softbox a 45°; nada de espacio de stock, estrellas de fondo ni neón: el espacio está en las camisetas.",
+    "Siempre la pareja Samuel y Sara, juntos o alternados, con la camiseta de la colección, jean y tenis blancos (Mateo y Valentina son de CONSTRUCTED SPIRITS).",
+    "Cinco encuadres: los dos de pie en la plataforma señalando arriba; uno apoyado en la luna y otra sentada; Sara en el aire (encuadre firma); detalle del arte sobre el panel noche; camiseta de color flotando en el set.",
+    "Texto café #231C18 sobre la arena, centrado; mandarina tostado #A63A12 solo para la palabra de acento; anillo violeta #6B4EF0 como firma; panel noche #17132B detrás de todo recorte de arte; crema #F4EEDF solo sobre panel o foto.",
+    "Titular en Unbounded bold en mayúsculas, palabra de acento en Instrument Serif itálica, microtexto en la sans de la marca con mayúsculas espaciadas.",
+    "Logo oficial TOCLEX + HAZLO TUYO abajo a la derecha, unos 48 px de alto en 1080 de ancho; oscuro sobre la arena y claro sobre panel o foto, nunca redibujado.",
+    "Márgenes de 72 a 80 px; máximo 2 líneas de titular y 1 de apoyo; en 9:16 nada importante en los 250 px de arriba, los 340 px de abajo ni los 120 px de la derecha.",
+    "En los reels todo flota: recortes, camisetas y textos suben y bajan despacio (6 a 10 px, ciclos de 3 s); sin golpes de zoom, sin voz y sin clips de IA.",
+    "Sin filtros, viñeta, brillos, degradados ni emojis de cohete o fuego; el PNG del arte nunca va suelto sobre la arena; en la prenda nunca va número de serie ni el nombre de la colección.",
+    "Cierre de cada pieza con la misma ruta desde D0: toclex.com primero y WhatsApp como segunda vía; antes de D0, activar notificaciones o escribir para que les avisemos."
+  ],
+  "launchDate": "2027-02-26",
+  "scheduledTime": "12:00",
+  "pieces": [
+    {
+      "type": "post",
+      "title": "Teaser 1 · El tinto",
+      "purpose": "Abrir la expectativa con la frase de campaña: un pocillo de tinto que se vuelve galaxia explica la idea sin mostrar ninguna camiseta completa.",
+      "phase": "expectativa",
+      "day": "D-2",
+      "format": "4:5, 1080x1350",
+      "channels": [
+        "whatsapp"
+      ],
+      "uses": "Recorte del vapor que se vuelve galaxia del arte aprobado de 10 TINTO (PNG de la espalda) sobre el panel noche, con el set de fondo; lo arma la app (plantilla Teaser) o el lote local según MANIFIESTO-PIEZAS.md. En TikTok va como foto con audio en tendencia. 0 créditos.",
+      "copy": "Estado de WhatsApp (el mismo post 4:5): LO DE TODOS LOS DÍAS, / de otro planeta. (de otro planeta. en serif itálica mandarina) + microtexto NO GRAVITY · FALTAN 2 DÍAS. Texto del estado y del mensaje a la lista y a quienes compraron CONSTRUCTED SPIRITS: Tu tinto de todos los días, de otro planeta.\nEn 2 días sale NO GRAVITY, la nueva colección de TOCLEX: 12 camisetas donde lo de todos los días se va al espacio. Este pocillo que se vuelve galaxia es de una de ellas.\nSi quieres verla antes que nadie, respóndenos y el jueves te la mostramos primero."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 1 · Teaser",
+      "purpose": "Intriga en movimiento: lo de todos los días (el tinto, la siesta, el fútbol) se va a otro planeta.",
+      "phase": "expectativa",
+      "day": "D-2",
+      "format": "9:16, 1080x1920; portada 4:5 centrada",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "uses": "Set vacío, recortes del arte aprobado de TINTO, SPACE SIESTA y GOLAZO sobre el panel noche, flotando, y la foto 9:16 de espalda de 03 FROM HERE (Sara en el aire); lo monta videos-toclex con Remotion, sin voz y sin clips de IA. Se sube nativo en cada red. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo va en su propia línea, nunca pegado al título; los elementos que flotan rodean la prenda y nunca cruzan el estampado; la palabra y la foto cambian en el mismo cuadro.",
+      "copy": "0-2 s: set vacío, zoom lento a la luna gris; texto LO DE TODOS LOS DÍAS… 2-4 s: el pocillo de TINTO, la cámara sube y el vapor se vuelve galaxia; texto EL TINTO. 4-6 s: la luna dormida en su hamaca, flotando; texto LA SIESTA. 6-8 s: el guayo y la O rota de GOLAZO; texto EL FÚTBOL. 8-10 s: Sara en el aire (03 FROM HERE de espalda), zoom lento hacia atrás; texto …de otro planeta. en serif itálica. 10-12 s: set + logo TOCLEX HAZLO TUYO; texto NO GRAVITY · FALTAN 2 DÍAS. Portada 4:5: LO DE TODOS LOS DÍAS, / de otro planeta. + Faltan 2 días. Movimiento: todo flota suave, sin golpes de zoom. Caption: El tinto, la siesta, el fútbol. De otro planeta.\nEn 2 días sale NO GRAVITY: 12 camisetas de TOCLEX con lo de todos los días convertido en algo fuera de este mundo. Hechas en Sucre.\n¿Tú eres de tinto, de siesta o de golazo? Cuéntanos y activa las notificaciones.\n#TOCLEX #HazloTuyo #NoGravity"
+    },
+    {
+      "type": "post",
+      "title": "Teaser 2 · La hamaca",
+      "purpose": "Mantener la intriga con humor y juntar contactos de WhatsApp para avisarles el día D.",
+      "phase": "expectativa",
+      "day": "D-3",
+      "format": "4:5, 1080x1350 + estado 9:16",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "uses": "Recorte de la luna dormida en su hamaca del arte aprobado de 02 SPACE SIESTA sobre el panel noche; en WhatsApp va como estado 9:16. 0 créditos.",
+      "copy": "Placa: HOY NO / me molesten. + NO GRAVITY · FALTAN 3 DÍAS. Estado de WhatsApp (9:16): la misma placa + FALTAN 3 DÍAS · ESCRÍBENOS Y TE AVISAMOS; texto del estado: En 3 días sale NO GRAVITY, la nueva colección de TOCLEX. ¿Quieres verla primero? Escríbenos y te avisamos. Caption: Hoy no me molesten.\nEsta luna duerme en su hamaca en la espalda de SPACE SIESTA, una de las 12 camisetas de NO GRAVITY. Para los que defienden su siesta. Faltan 3 días.\nEscríbenos por WhatsApp y te avisamos el día que salga.\n#TOCLEX #HazloTuyo #NoGravity"
+    },
+    {
+      "type": "historia",
+      "title": "Historias de cuenta regresiva · El despegue",
+      "purpose": "Juntar recordatorios, votos y contactos de WhatsApp la víspera del lanzamiento.",
+      "phase": "expectativa",
+      "day": "D-1",
+      "format": "9:16, 1080x1920",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "uses": "Set de fondo, recorte del cohete de 03 FROM HERE sobre el panel noche, sticker de cuenta regresiva y encuesta de Instagram. 0 créditos.",
+      "copy": "Cuadro 1: set + microtexto NO GRAVITY + MAÑANA. + sticker de cuenta regresiva (Sale NO GRAVITY). Cuadro 2: el cohete de FROM HERE + MAÑANA SALEN / las 12. Cuadro 3: ¿ERES DE TINTO, / de siesta o de golazo? + encuesta Tinto / Siesta / Golazo. Estado de WhatsApp: MAÑANA / sale. + Mañana sale NO GRAVITY: 12 camisetas donde lo de todos los días se va al espacio. Escríbenos y te mandamos los 12 diseños apenas salgan."
+    },
+    {
+      "type": "portada",
+      "title": "Portada web de la colección",
+      "purpose": "Primera impresión en la página de la colección y el inicio de toclex.com, a donde llevan todos los enlaces desde D0.",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "16:9, 2400x1350 + celular 4:5, 1224x1530",
+      "channels": [
+        "web"
+      ],
+      "uses": "La imagen principal que ya existe (coverImage / coverImageMobile): Samuel de espaldas con LET IT FLOAT sostiene a Sara en el aire, que lleva el escudo, en el set de la luna. No se hace otra. Sin texto encima: el nombre, el subtítulo y el botón los pone la tienda. 0 créditos.",
+      "copy": "Titular: LO DE TODOS LOS DÍAS, / de otro planeta. Subtítulo: 12 camisetas donde el tinto, la siesta, el fútbol y el patio de la casa se van al espacio. Diseño grande en la espalda, escudo en el pecho. Hechas en Sucre. Microtexto: NO GRAVITY · LA NUEVA COLECCIÓN DE TOCLEX. Botón: Ver los 12 diseños. Línea bajo el botón: ¿Prefieres el chat? Escríbenos por WhatsApp."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 2 · Lanzamiento",
+      "purpose": "La pieza más fuerte del día: abrir la venta mostrando los 12 diseños puestos, con lo de todos los días de cada uno, y los colores.",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "9:16, 1080x1920; portada 4:5 centrada",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "uses": "Imagen principal recortada a 9:16, las 12 fotos 9:16 de espalda con modelo, 4 frentes, 4 camisetas de color flotando en el set y el set; lo monta videos-toclex con Remotion, sin voz ni clips de IA. Versión con modelos en movimiento: opcional (Paso 8, 3 clips de 3 s, unos 4.600 créditos con promo o 9.200 sin promo), solo con monto autorizado. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo va en su propia línea, nunca pegado al título; los elementos que flotan rodean la prenda y nunca cruzan el estampado; la palabra y la foto cambian en el mismo cuadro.",
+      "copy": "0-2 s: imagen principal en 9:16 (Samuel sostiene a Sara en el aire), zoom lento; texto NO GRAVITY · YA DISPONIBLE. 2-4 s: set; texto LO DE TODOS LOS DÍAS… 4-16 s: 12 espaldas, 1 s cada una, con su número; una palabra por foto: LO QUE PESA, LA SIESTA, EL PATIO, EL PUEBLO, EL BUS, LA FAMILIA, EL FÚTBOL, LA PESCA, LAS CAÍDAS, EL TINTO, EL REBUSQUE, EL PASEO. 16-18 s: set; texto …de otro planeta. 18-21 s: 4 frentes en 2x2 (01, 02, 06, 12); texto DISEÑO EN LA ESPALDA. / Escudo en el pecho. 21-23 s: camisetas de color flotando (10 beige, 07 vinotinto, 02 verde militar, 06 gris Oxford); texto EN NEGRO / y tres colores más. 23-25 s: set + logo; texto ¿CUÁL ES / la tuya? + toclex.com. Portada 4:5: imagen principal + LO DE TODOS LOS DÍAS, / de otro planeta. Caption: Lo de todos los días, de otro planeta.\nYa está disponible NO GRAVITY, la nueva colección de TOCLEX: 12 camisetas donde el tinto se vuelve galaxia, la luna hace siesta en hamaca, un cohete sale del patio y un guayo mete un golazo contra un planeta. Diseño en la espalda, escudo en el pecho. Hechas en Sucre.\nLas 12 están en toclex.com (enlace en el perfil) o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #NoGravity #StreetwearColombia #Sincelejo"
+    },
+    {
+      "type": "carrusel",
+      "title": "Carrusel Los 12",
+      "purpose": "Mostrar la colección completa para que cada quien escoja su número, con precio, tallas y colores.",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "4:5, 1080x1350, 13 slides",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "uses": "Portada sobre el set y una slide por diseño: número en el sello del anillo violeta, nombre y frase, la espalda con modelo en grande, el frente con el escudo y la órbita que lleva al escudo en círculo, con logo abajo; en Facebook va como álbum de la página. 0 créditos.",
+      "copy": "Slide 1: set + ¿ERES DE TINTO, / de siesta o de golazo? + DESLIZA Y ESCOGE LA TUYA. Slides 2-13: una lámina por diseño con su número. Caption: ¿Eres de tinto, de siesta o de golazo?\n01 Suelta lo que te pesa · 02 Hoy no me molesten · 03 De aquí para el mundo · 04 Arma tu propio mundo · 05 Ser distinto está bien · 06 Lejos, pero conectados · 07 Un golazo de otro planeta · 08 Pesca tu propia estrella · 09 Te caes, te paras, sigues · 10 Primero el tinto, después todo · 11 Con cinta y ganas, funciona · 12 Ventana abajo y a disfrutar.\nCamiseta básica unisex, diseño en la espalda y escudo en el pecho. $45.000, tallas S a XL, en negro y tres colores más. Comenta el número de la tuya. Ya disponible en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+    },
+    {
+      "type": "historia",
+      "title": "Historias del lanzamiento",
+      "purpose": "Llevar a la gente del reel a la tienda, mostrar los colores y dejar fijo cómo comprar.",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "9:16, 1080x1920",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "uses": "Fotos 9:16 de espalda de 03 FROM HERE, 10 TINTO y 07 GOLAZO, el Reel 2 compartido, tres camisetas de color flotando sobre el set y el cuadro CÓMO COMPRAR. En WhatsApp, los mismos cuadros como estados. 0 créditos.",
+      "copy": "Cuadro 1: Sara en el aire (03 de espalda) + HOY. + NO GRAVITY · YA DISPONIBLE. Cuadro 2: Reel 2 compartido. Cuadro 3: 10 TINTO de espalda + PRIMERO EL TINTO, / después todo. + encuesta ¿Tinto o siesta? Cuadro 4: 07 GOLAZO de espalda + UN GOLAZO / de otro planeta. + Etiqueta a tu compañero de partido. Cuadro 5: camisetas de color (10 beige, 07 vinotinto, 02 verde militar) + EN NEGRO / y tres colores más. + Cada diseño tiene los suyos. Cuadro 6: CÓMO COMPRAR: 1. Escoge el número. 2. Escoge color y talla (S a XL) en toclex.com. 3. ¿Prefieres el chat? Escríbenos por WhatsApp y te mandamos el link de pago. + sticker de enlace a toclex.com. Se fija en destacadas como COMPRAR."
+    },
+    {
+      "type": "catalogo",
+      "title": "Catálogo de WhatsApp",
+      "purpose": "Que el chat tenga los 12 diseños listos para mandar y cerrar con link de pago de Wompi, y que la lista de difusión los reciba primero.",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "1:1, 1080x1080",
+      "channels": [
+        "whatsapp"
+      ],
+      "uses": "Por diseño, 3 fotos 1:1: (1) la ficha, que es la misma estructura de la lámina (espalda grande, frente con modelo y el escudo en su planeta unido al pecho por la órbita) con nombre, frase, colores, «CAMISETA UNISEX · TALLAS S A XL», logo y HAZLO TUYO (del Slogan de Configuración); (2) la espalda con modelo, recortada sin que nada toque el borde y con el logo claro; (3) una camiseta de color. Lo prepara el lote local (piezas-fuente/build.py) y el dueño lo sube al catálogo de WhatsApp Business. 0 créditos.",
+      "copy": "Ficha por diseño: [NOMBRE] · NO GRAVITY · $45.000. [Frase del diseño]. Camiseta básica unisex con el diseño completo en la espalda y escudo en el pecho, estampado DTF. Colores: negro y [los 3 del diseño]. Tallas S a XL. Hecha en Sucre. Respuesta rápida antes de D0: ¡Hola! NO GRAVITY sale el [día]. Te guardo en la lista y ese día te mando los 12 diseños antes que a nadie. Respuesta rápida desde D0: ¡Hola! Estos son los 12 diseños de NO GRAVITY, nuestra nueva colección. ¿Cuál te gustó? Dime el número, el color y la talla. Cierre: Puedes comprarla en toclex.com o, si prefieres, te mando aquí el link de pago. Mensaje a la lista (D0): ¡Hola! Ya salió NO GRAVITY, como te prometimos. Aquí van los 12 diseños. Cada uno viene en negro y tres colores más, tallas S a XL. ¿Cuál es el tuyo? Dime el número y te ayudo."
+    },
+    {
+      "type": "catalogo",
+      "title": "Marketplace y grupos de Facebook",
+      "purpose": "Llegar gratis a la gente que compra ropa por Facebook en Sincelejo, Sampués y la costa.",
+      "phase": "lanzamiento",
+      "day": "D+1",
+      "format": "Marketplace: 4 fotos 1:1 por diseño; grupos: carrusel Los 12",
+      "channels": [
+        "facebook"
+      ],
+      "uses": "Por diseño, 4 fotos 1:1: la ficha (igual que el catálogo), la espalda con modelo (logo claro), el frente de una sola persona (nadie cortado en el borde, escudo en el tercio de arriba) y una camiseta de color. El dueño publica los 12 en Marketplace y comparte el carrusel Los 12 en grupos locales (con sus reglas). Se renueva cada semana alternando la foto principal. 0 créditos.",
+      "copy": "Marketplace, título: Camiseta estampada [NOMBRE] unisex · TOCLEX. Precio: $45.000. Ubicación: pendiente del dueño. Descripción: Camiseta básica unisex con el diseño [NOMBRE] en la espalda (hasta 30 x 38 cm) y escudo en el pecho (9 x 9 cm). Estampado DTF. [Frase del diseño]. Colores: negro y [los 3 del diseño]. Tallas S a XL. Diseñada y hecha en Sucre por TOCLEX. Cómprala en toclex.com o escríbenos por aquí y te mandamos el link de pago. Grupos: ¡Hola! Somos TOCLEX, una marca de camisetas de Sucre. Sacamos NO GRAVITY, nuestra nueva colección: 12 camisetas donde lo de todos los días se va al espacio (el tinto, la siesta, el fútbol, el patio de la casa…). Cada una en negro y tres colores más, tallas S a XL. ¿Cuál es la tuya? Las 12 están en toclex.com, o escríbenos por WhatsApp."
+    },
+    {
+      "type": "lookbook",
+      "title": "Lookbook de la sesión",
+      "purpose": "Mostrar las camisetas puestas en Samuel y Sara, alternando frente, espalda y poses, para que se vean como prenda real.",
+      "phase": "lanzamiento",
+      "day": "D+1",
+      "format": "4:5, 1080x1350; portada + 9 fotos en redes y 12 en la página",
+      "channels": [
+        "instagram",
+        "facebook",
+        "web"
+      ],
+      "uses": "Fotos con modelo ya hechas, en este orden: 03 espalda, 01 frente, 10 espalda, 06 frente, 08 espalda, 02 frente, 07 espalda, 04 frente, 09 espalda, 12 espalda; en la página se suman 05 espalda y 11 espalda. Portada con la imagen principal 4:5. 0 créditos. Foto 6 (SPACE SIESTA de frente): recorte que deje a los dos completos de la cabeza a la cadera, o solo a Samuel si no caben.",
+      "copy": "Portada (solo redes): imagen principal 4:5 + 12 CAMISETAS, / cero gravedad. + LOOKBOOK · NO GRAVITY; reemplaza la foto 1. En la página van las 12 fotos limpias. Caption: 12 camisetas, cero gravedad.\nSamuel y Sara en el estudio con 10 de los 12 diseños de NO GRAVITY: el dibujo completo en la espalda y su escudo en el pecho.\n¿Cuál te llevas? Las 12 están en toclex.com o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #NoGravity"
+    },
+    {
+      "type": "reel",
+      "title": "Reel 3 · ¿Cuál te toca?",
+      "purpose": "Sacar comentarios, etiquetas y guardados, que es lo que da alcance gratis.",
+      "phase": "lanzamiento",
+      "day": "D+2",
+      "format": "9:16, 1080x1920; portada 4:5 centrada",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "uses": "Las 12 láminas en ruleta sobre el set; lo monta videos-toclex con Remotion. La pista se cambia en cada red por un audio en tendencia. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo va en su propia línea, nunca pegado al título; los elementos que flotan rodean la prenda y nunca cruzan el estampado; la palabra y la foto cambian en el mismo cuadro.",
+      "copy": "0-2 s: set; texto ¿CUÁL / te toca? 2-14 s: las 12 láminas pasan rápido como ruleta y se van frenando; texto PAUSA / la pantalla. 14-17 s: se detiene en una (cambia en cada publicación; la primera, 02) y flota; texto ESA ES / la tuya. 17-20 s: set + logo; texto COMENTA / el número. + toclex.com. Caption: Pausa el video. La que te salió es la tuya.\nComenta el número y te contamos qué historia trae. Etiqueta a quien le tocaría la 02, la de la siesta.\nLas 12 están en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+    },
+    {
+      "type": "carrusel",
+      "title": "Carrusel por diseño (plantilla x12)",
+      "purpose": "Vender diseño por diseño en sostenimiento, con sus colores, uno por publicación.",
+      "phase": "sostenimiento",
+      "day": "D+3",
+      "format": "4:5, 1080x1350, 5 slides",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "uses": "Acercamiento de espalda y de frente con modelo, recorte de detalle del arte sobre el panel noche, las 3 camisetas de color del diseño flotando en el set y placa de cierre. Arranca con 10 TINTO (D+3) y sigue con 02 (D+12). El slide de colores se arma en local. 0 créditos.",
+      "copy": "Slide 1: espalda con modelo + frase del diseño: 01 SUELTA LO QUE / te pesa. · 02 HOY NO / me molesten. · 03 DE AQUÍ / para el mundo. · 04 ARMA TU / propio mundo. · 05 SER DISTINTO / está bien. · 06 LEJOS, PERO / conectados. · 07 UN GOLAZO / de otro planeta. · 08 PESCA TU / propia estrella. · 09 TE CAES, / te paras, sigues. · 10 PRIMERO EL TINTO, / después todo. · 11 CON CINTA Y GANAS, / funciona. · 12 VENTANA ABAJO / y a disfrutar. Slide 2: frente + ESCUDO EN / el pecho. Slide 3: detalle del arte + la línea del detalle (tabla del plan; ej. 10: El vapor de un pocillo de tinto se enrosca hasta volverse una galaxia.). Slide 4: las 3 camisetas de color + EN NEGRO Y / tres colores más. + sus nombres. Slide 5: set + CÓMPRALA EN / toclex.com + o escríbenos por WhatsApp. + NO GRAVITY · TOCLEX · HAZLO TUYO. Caption: el del diseño (ver captions)."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 4 · Una historia (plantilla x12)",
+      "purpose": "Contar un diseño en 12 segundos, alternando con su carrusel.",
+      "phase": "sostenimiento",
+      "day": "D+4",
+      "format": "9:16, 1080x1920; portada 4:5 centrada",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "uses": "Recorte de detalle y arte aprobado completo sobre el panel noche, fotos 9:16 de espalda y frente con modelo, las 3 camisetas de color y la lámina; lo monta videos-toclex, sin voz ni clips de IA. Orden: el de la app desde D+4, cada dos días, alternado con el carrusel por diseño (recomendado 10, 07, 05, 03, 02, 12, 06, 09, 11, 08, 01, 04), y después según guardados. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo va en su propia línea, nunca pegado al título; los elementos que flotan rodean la prenda y nunca cruzan el estampado; la palabra y la foto cambian en el mismo cuadro.",
+      "copy": "0-2 s: detalle del arte flotando; texto con la frase del diseño (ej.: UN GOLAZO / de otro planeta.). 2-5 s: la cámara se aleja hasta la espalda completa del arte; texto con el nombre (GOLAZO). 5-8 s: foto con modelo de espalda, zoom lento hacia atrás; la frase de la prenda en inglés, pequeña (FROM ANOTHER PLANET). 8-9 s: foto de frente; texto ESCUDO / en el pecho. 9-10,5 s: las 3 camisetas de color flotando; texto EN NEGRO / y tres más. 10,5-12 s: lámina + logo; texto YA DISPONIBLE · toclex.com. Portada 4:5 dentro de 9:16: el arte de la espalda completo dentro de su planeta, la órbita violeta cruzándolo y dos o tres elementos del mismo arte escapándose hacia arriba; frase y nombre arriba (y>=300). Nunca un recorte rectangular. Caption: el del diseño (ver captions)."
+    },
+    {
+      "type": "otro",
+      "title": "Los primeros en llevarla",
+      "purpose": "Prueba social y alcance gratis: los primeros compradores y los lugares de aquí cuentan la colección por nosotros.",
+      "phase": "sostenimiento",
+      "day": "D+11",
+      "format": "Tarjeta 1:1, historias 9:16 y post 4:5 con las fotos que lleguen",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp",
+        "tiktok"
+      ],
+      "uses": "Fotos y videos reales de clientes con su camiseta (nunca inventados ni generados), con permiso. Con cada entrega va la tarjeta; se republican en historias, estados y Facebook y se guardan en la destacada CLIENTES. Se invita sin pago a 3 a 5 lugares de Sincelejo y Sampués que encajen con un diseño (café para TINTO, cancha para GOLAZO, taller para MADE IT WORK). Si no hay fotos, se aplaza. 0 créditos.",
+      "copy": "Tarjeta de entrega (1:1, también como mensaje de WhatsApp): GRACIAS POR / tu compra. + Si te tomas una foto con tu camiseta y nos etiquetas en Instagram, TikTok o Facebook, te compartimos. + HAZLO TUYO. Placas de invitación: ¿YA TIENES LA TUYA? / Muéstranos. + ETIQUÉTANOS Y TE COMPARTIMOS. Historia con cliente: [foto] + YA TIENE / la suya. + mención. Caption: Ya tienen la suya.\nGracias a los primeros en llevar su camiseta de NO GRAVITY. ¿Ya tienes la tuya? Tómate una foto, etiquétanos y te compartimos.\nLas 12 están en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+    },
+    {
+      "type": "carrusel",
+      "title": "Del boceto a la prenda",
+      "purpose": "Mostrar el trabajo de diseño que hay detrás, con un diseño de aquí, y abrir la puerta a la personalización.",
+      "phase": "sostenimiento",
+      "day": "D+7",
+      "format": "4:5, 1080x1350, 5 slides",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "uses": "03 FROM HERE: idea escrita, el cohete y el escudo del arte aprobado, el arte completo de la espalda, la lámina y la foto con modelo de frente. 0 créditos.",
+      "copy": "Slide 1: el cohete + microtexto FROM HERE · DE LA IDEA A LA PRENDA + ASÍ NACE / un diseño. Slide 2: LA IDEA: Un cohete que despega del patio de una casa de techo de zinc, como las de los pueblos de Sucre. + De aquí para el mundo. (+ el escudo del pecho). Slide 3: el arte de la espalda. Slide 4: la lámina de la prenda. Slide 5: la foto con la pareja + ¿TIENES UNA / idea propia? + La diseñamos contigo. Escríbenos por WhatsApp. HAZLO TUYO. Caption: Así nace un diseño de TOCLEX: idea, dibujo y camiseta.\nFROM HERE salió de los patios con techo de zinc de los pueblos de Sucre y terminó en la espalda de quien va lejos sin olvidar de dónde salió.\n¿Tienes una idea propia? La diseñamos contigo. Escríbenos por WhatsApp. HAZLO TUYO.\n#TOCLEX #HazloTuyo #NoGravity #Sucre"
+    }
+  ],
+  "texts": {
+    "headline": "Lo de todos los días, de otro planeta.",
+    "description": "NO GRAVITY es la segunda colección de TOCLEX: 12 camisetas donde lo de todos los días se va al espacio. El tinto de la mañana se vuelve galaxia, la luna hace siesta en su hamaca, un cohete despega del patio de una casa de zinc y un satélite se arregla con cinta y una chancleta. Diseño completo en la espalda y escudo en el pecho. Camiseta básica unisex con estampado DTF, hecha en Sucre. En negro y tres colores más según el diseño, tallas S a XL.",
+    "cta": "Ya disponible en toclex.com. ¿Prefieres el chat? Escríbenos por WhatsApp y te mandamos el link de pago.",
+    "hashtags": [
+      "#TOCLEX",
+      "#HazloTuyo",
+      "#NoGravity",
+      "#StreetwearColombia",
+      "#HechoEnColombia",
+      "#Sincelejo",
+      "#Sampues",
+      "#Sucre"
+    ],
+    "captions": [
+      {
+        "design": "01 LET IT FLOAT",
+        "text": "Suelta lo que te pesa.\nLET IT FLOAT: de una mano abierta suben un yunque, una cadena y un ladrillo, y arriba se vuelven planetas. Para los que aprendieron a soltar.\nEn negro, blanco, azul marino y vinotinto. Ya disponible en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "02 SPACE SIESTA",
+        "text": "Hoy no me molesten.\nSPACE SIESTA: una luna dormida en su hamaca, colgada entre dos estrellas. Para los que defienden su siesta como un derecho.\nEn negro, blanco, azul marino y verde militar. Etiqueta a quien no perdona la siesta. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "03 FROM HERE",
+        "text": "De aquí para el mundo.\nFROM HERE: un cohete despega del patio de una casa de techo de zinc, entre palmas. Para los que van lejos sin olvidar de dónde salieron.\nEn negro, blanco, beige y azul marino. Hecha en Sucre. Pídela en toclex.com o por WhatsApp.\n#TOCLEX #HazloTuyo #NoGravity #Sucre"
+      },
+      {
+        "design": "04 FLOATING TOWN",
+        "text": "Arma tu propio mundo.\nFLOATING TOWN: un pueblo entero sobre una isla que flota, con cascadas que caen al vacío. Para los que no esperan a que el mundo les quede bien: lo construyen.\nEn negro, blanco, azul marino y vinotinto. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "05 THE VISITOR",
+        "text": "Ser distinto está bien.\nTHE VISITOR: un alien con maleta espera el bus de noche y dejó el platillo mal parqueado. Para los que nunca encajaron del todo y lo llevan con estilo.\nEn negro, azul marino, vinotinto y verde botella. Comenta 05 si es la tuya. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "06 LONG DISTANCE",
+        "text": "Lejos, pero conectados.\nLONG DISTANCE: un astronauta habla con la Tierra por un teléfono de latas. Para los que tienen a su gente lejos y no la sueltan.\nEn negro, blanco, gris Oxford y azul marino. Para regalarle a quien extrañas, o para ti. Pídela en toclex.com o por WhatsApp.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "07 GOLAZO",
+        "text": "Un golazo de otro planeta.\nGOLAZO: un guayo patea un planeta con anillos y el planeta rompe la última O. Para los que viven el fútbol en la cancha, en el barrio y frente a la tele.\nEn negro, blanco, azul marino y vinotinto. Etiqueta a tu compañero de partido. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity #Sincelejo"
+      },
+      {
+        "design": "08 STAR FISHER",
+        "text": "Pesca tu propia estrella.\nSTAR FISHER: desde un cayuco, alguien lanza la atarraya al cielo y recoge estrellas. Los sueños se pescan con paciencia.\nEn negro, blanco, azul marino y vinotinto. Guárdala para cuando te decidas. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "09 RIDE THE RING",
+        "text": "Te caes, te paras, sigues.\nRIDE THE RING: un robot de juguete patina el anillo de un planeta, con una curita en la rodilla. Para los que se han caído mil veces y se vuelven a montar.\nEn negro, blanco, azul marino y vinotinto. Cómprala en toclex.com o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "10 TINTO",
+        "text": "Primero el tinto, después todo.\nTINTO: el vapor de un pocillo se enrosca hasta volverse una galaxia. Para los que arrancan el día con su tinto y un plan grande.\nEn negro, blanco, beige y azul marino. Comenta TINTO si sin tinto no arrancas. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "11 MADE IT WORK",
+        "text": "Con cinta y ganas, funciona.\nMADE IT WORK: un satélite viejo arreglado con cinta, alambre y una chancleta, que vuelve a dar señal. Para los que se rebuscan la solución con lo que tienen a mano.\nEn negro, blanco, azul marino y verde militar. Etiqueta al que todo lo arregla. Está en toclex.com.\n#TOCLEX #HazloTuyo #NoGravity"
+      },
+      {
+        "design": "12 WINDOWS DOWN",
+        "text": "Ventana abajo y a disfrutar.\nWINDOWS DOWN: un perro con casco saca la cabeza por la ventana de un carro que vuela entre planetas. Para los que disfrutan el camino tanto como llegar.\nEn negro, blanco, azul marino y vinotinto. Cómprala en toclex.com o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #NoGravity"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "day": "D-3",
+      "channel": "instagram",
+      "piece": "Teaser 2 · La hamaca"
+    },
+    {
+      "day": "D-3",
+      "channel": "facebook",
+      "piece": "Teaser 2 · La hamaca"
+    },
+    {
+      "day": "D-3",
+      "channel": "whatsapp",
+      "piece": "Teaser 2 · La hamaca"
+    },
+    {
+      "day": "D-2",
+      "channel": "instagram",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-2",
+      "channel": "tiktok",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-2",
+      "channel": "facebook",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-2",
+      "channel": "whatsapp",
+      "piece": "Teaser 1 · El tinto"
+    },
+    {
+      "day": "D-1",
+      "channel": "instagram",
+      "piece": "Historias de cuenta regresiva · El despegue"
+    },
+    {
+      "day": "D-1",
+      "channel": "facebook",
+      "piece": "Historias de cuenta regresiva · El despegue"
+    },
+    {
+      "day": "D-1",
+      "channel": "whatsapp",
+      "piece": "Historias de cuenta regresiva · El despegue"
+    },
+    {
+      "day": "D0",
+      "channel": "web",
+      "piece": "Portada web de la colección"
+    },
+    {
+      "day": "D0",
+      "channel": "whatsapp",
+      "piece": "Catálogo de WhatsApp"
+    },
+    {
+      "day": "D0",
+      "channel": "instagram",
+      "piece": "Reel 2 · Lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "tiktok",
+      "piece": "Reel 2 · Lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "facebook",
+      "piece": "Reel 2 · Lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "instagram",
+      "piece": "Historias del lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "facebook",
+      "piece": "Historias del lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "whatsapp",
+      "piece": "Historias del lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "instagram",
+      "piece": "Carrusel Los 12"
+    },
+    {
+      "day": "D0",
+      "channel": "facebook",
+      "piece": "Carrusel Los 12"
+    },
+    {
+      "day": "D+1",
+      "channel": "facebook",
+      "piece": "Marketplace y grupos de Facebook"
+    },
+    {
+      "day": "D+1",
+      "channel": "instagram",
+      "piece": "Lookbook de la sesión"
+    },
+    {
+      "day": "D+1",
+      "channel": "facebook",
+      "piece": "Lookbook de la sesión"
+    },
+    {
+      "day": "D+1",
+      "channel": "web",
+      "piece": "Lookbook de la sesión"
+    },
+    {
+      "day": "D+2",
+      "channel": "instagram",
+      "piece": "Reel 3 · ¿Cuál te toca?"
+    },
+    {
+      "day": "D+2",
+      "channel": "tiktok",
+      "piece": "Reel 3 · ¿Cuál te toca?"
+    },
+    {
+      "day": "D+2",
+      "channel": "facebook",
+      "piece": "Reel 3 · ¿Cuál te toca?"
+    },
+    {
+      "day": "D+3",
+      "channel": "instagram",
+      "piece": "Carrusel por diseño (plantilla x12)"
+    },
+    {
+      "day": "D+3",
+      "channel": "facebook",
+      "piece": "Carrusel por diseño (plantilla x12)"
+    },
+    {
+      "day": "D+4",
+      "channel": "instagram",
+      "piece": "Reel 4 · Una historia (plantilla x12)"
+    },
+    {
+      "day": "D+4",
+      "channel": "tiktok",
+      "piece": "Reel 4 · Una historia (plantilla x12)"
+    },
+    {
+      "day": "D+4",
+      "channel": "facebook",
+      "piece": "Reel 4 · Una historia (plantilla x12)"
+    },
+    {
+      "day": "D+7",
+      "channel": "instagram",
+      "piece": "Del boceto a la prenda"
+    },
+    {
+      "day": "D+7",
+      "channel": "facebook",
+      "piece": "Del boceto a la prenda"
+    },
+    {
+      "day": "D+8",
+      "channel": "facebook",
+      "piece": "Marketplace y grupos de Facebook"
+    },
+    {
+      "day": "D+11",
+      "channel": "instagram",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+11",
+      "channel": "facebook",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+11",
+      "channel": "whatsapp",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+11",
+      "channel": "tiktok",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+17",
+      "channel": "whatsapp",
+      "piece": "Catálogo de WhatsApp"
+    }
+  ],
+  "measure": [
+    "Expectativa: alcance, seguidores nuevos, recordatorios activados y personas que escriben al WhatsApp para que les avisen (meta orientativa: 30 en la lista de difusión). Si no crecen, cambiar el teaser por la foto de Sara en el aire y probar otro audio en TikTok.",
+    "Lanzamiento: visitas y compras en toclex.com y mensajes a WhatsApp; guardados del Reel 2 y votos de la encuesta tinto / siesta / golazo. Si hay alcance y no hay clics, fijar CÓMO COMPRAR, poner toclex.com en la primera línea y responder cada comentario con el enlace.",
+    "Facebook: mensajes de Marketplace y de grupos por diseño. Si un grupo no responde, cambiarlo por otro local; renovar Marketplace cada semana alternando foto de modelo y camiseta de color.",
+    "Sostenimiento: guardados, compartidos y etiquetas por diseño; ventas por diseño y por color. Más reels para los 3 o 4 que más etiquetan; el color que más vende va primero en sus fotos.",
+    "Siempre: preguntar por dónde nos vieron y si es para regalo; anotar ventas por diseño, color, talla y canal (carrito o link de Wompi); mover el esfuerzo al canal que vende y ajustar la hora con las estadísticas."
+  ],
+  "questions": [
+    "¿Confirmas el lanzamiento el viernes 26 de febrero de 2027 a las 12:00 con expectativa corta (martes 23, miércoles 24 y jueves 25)? Plan B: 16 de abril si se atrasa o si CONSTRUCTED SPIRITS no llega a 5 ventas al 29 de enero; 12 de marzo si CS se pasó al 29 de enero. Productos listos y programación a más tardar el lunes 22 de febrero.",
+    "¿Abrimos la venta un día antes, el jueves 25 de febrero a las 6:00 p. m., solo para la lista de WhatsApp y quienes compraron CONSTRUCTED SPIRITS (por chat con link de pago de Wompi), sin descuento, y para todos el viernes 26 a las 12:00? Si no, todos compran el viernes.",
+    "¿Cómo se abre la venta el día D: inventario por color y talla o bajo pedido? Si es bajo pedido, ¿qué tiempo de entrega se puede decir en el chat? Hoy los 12 están agotados a propósito.",
+    "Mientras estén agotados, ¿se ocultan de la tienda hasta el D-1? Si se ven como «agotado», el teaser pierde la sorpresa y parece que ya se vendieron. Recomendación: ocultarlos.",
+    "¿Se publican los $45.000 en el carrusel Los 12, el catálogo de WhatsApp y Marketplace? Los demás textos no llevan precio.",
+    "Opcional (Paso 8): ¿se autorizan 3 clips de 3 s con Samuel y Sara en movimiento para el Reel 2? Unos 4.600 créditos con la promo de mitad de precio o 9.200 sin ella.",
+    "¿Qué ciudad aparece en Marketplace (Sincelejo o Sampués) y hay envíos a otras ciudades? Ningún texto promete envíos hasta que lo confirmes."
+  ],
+  "style": {
+    "headingFont": "Unbounded",
+    "accentFont": "Instrument Serif",
+    "headingCase": "upper",
+    "paper": "#D8C3A5",
+    "ink": "#231C18",
+    "accent": "#A63A12",
+    "mark": "#6B4EF0",
+    "panel": "#17132B",
+    "markShape": "ring",
+    "background": "set",
+    "align": "center",
+    "notes": "Recortes del PNG sobre el panel noche: el vapor-galaxia de TINTO, la luna en su hamaca, el cohete de FROM HERE, la O rota de GOLAZO, el perro con casco. Texto café sobre arena, centrado; nunca el arte suelto sobre la arena. El eslogan sale de settings.general_settings.slogan (hoy «Hazlo tuyo») y va en mayúsculas en las piezas."
+  }
+}

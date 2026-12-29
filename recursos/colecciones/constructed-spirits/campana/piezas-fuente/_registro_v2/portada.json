@@ -1,0 +1,12 @@
+[
+ {
+  "title": "Portada web de la colección",
+  "file": "portada-web-de-la-coleccion/01-portada-16x9.jpg",
+  "label": "Banner web 16:9 · imagen principal sin texto (la tienda pone nombre y botón)"
+ },
+ {
+  "title": "Portada web de la colección",
+  "file": "portada-web-de-la-coleccion/02-portada-movil-4x5.jpg",
+  "label": "Recorte móvil 4:5 · 1080×1350, sin texto"
+ }
+]

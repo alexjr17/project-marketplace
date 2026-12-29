@@ -1,0 +1,148 @@
+{
+  "titulo": "Así funciona toclex.com",
+  "mostrarPrecio": false,
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "segundos": 2.2,
+      "fondo": "focos",
+      "texto": "¿Tu ropa habla de ti?",
+      "sub": "Así funciona toclex.com",
+      "voz": "¿Todavía usas ropa que no dice nada de ti?",
+      "emocion": "intensa",
+      "vozAudio": "voz/presentacion-pagina/956aed62.wav",
+      "vozSegundos": 2.77
+    },
+    {
+      "tipo": "web",
+      "segundos": 3.6,
+      "fondo": "oscuro",
+      "transicion": "zoom",
+      "producto": 21,
+      "texto": "Todo en un solo lugar",
+      "voz": "Entra y encuentra todo en un solo lugar.",
+      "emocion": "alegre",
+      "vozAudio": "voz/presentacion-pagina/35ea89eb.wav",
+      "vozSegundos": 2.69
+    },
+    {
+      "tipo": "coleccion",
+      "segundos": 3,
+      "fondo": "claro",
+      "transicion": "deslizar",
+      "productos": [
+        13,
+        21,
+        25,
+        29
+      ],
+      "texto": "Hoodies, suéteres, gorras y más",
+      "voz": "Hoodies, suéteres, gorras y más, hechos con intención.",
+      "emocion": "alegre",
+      "vozAudio": "voz/presentacion-pagina/e8a4cfc2.wav",
+      "vozSegundos": 4.2
+    },
+    {
+      "tipo": "giro3d",
+      "segundos": 3.6,
+      "fondo": "focos",
+      "transicion": "cortina",
+      "giro": "giros/oversize-blanco",
+      "plantilla": 5,
+      "texto": "Diseña la tuya",
+      "sub": "Sube tu diseño y míralo en 3D",
+      "voz": "¿Quieres algo único? Sube tu diseño y mira tu prenda en 3D antes de pedirla.",
+      "subida": "mi-diseño.png",
+      "giroDiseno": "giros/oversize-blanco-logo",
+      "emocion": "intensa",
+      "vozAudio": "voz/presentacion-pagina/eab2540d.wav",
+      "vozSegundos": 5.66
+    },
+    {
+      "tipo": "vitrina",
+      "segundos": 4,
+      "fondo": "rejilla",
+      "transicion": "deslizar",
+      "texto": "Tu diseño, donde quieras",
+      "voz": "Camisetas, buzos, gorras, tazas y cuadros: tu diseño va donde quieras.",
+      "modelos": [
+        {
+          "giro": "giros/v-oversize",
+          "nombre": "Oversize"
+        },
+        {
+          "giro": "giros/v-basica",
+          "nombre": "Básica"
+        },
+        {
+          "giro": "giros/v-buzo",
+          "nombre": "Buzo"
+        },
+        {
+          "giro": "giros/v-gorra",
+          "nombre": "Gorra",
+          "escala": 1.9
+        },
+        {
+          "giro": "giros/v-taza",
+          "nombre": "Taza",
+          "escala": 1.5
+        },
+        {
+          "giro": "giros/v-plancha",
+          "nombre": "Cuadro de metal",
+          "escala": 1.15
+        }
+      ],
+      "emocion": "alegre",
+      "vozAudio": "voz/presentacion-pagina/a7f1514f.wav",
+      "vozSegundos": 5.77
+    },
+    {
+      "tipo": "lista",
+      "segundos": 4,
+      "fondo": "diagonal",
+      "transicion": "subir",
+      "titulo": "Así compras",
+      "puntos": [
+        "Elige o diseña tu prenda",
+        "Escoge talla y color",
+        "Paga en línea",
+        "Te llega a tu casa"
+      ],
+      "voz": "Eliges tu prenda, escoges talla y color, pagas en línea, y te llega a casa.",
+      "emocion": "alegre",
+      "vozAudio": "voz/presentacion-pagina/33fc5657.wav",
+      "vozSegundos": 5.16
+    },
+    {
+      "tipo": "confianza",
+      "segundos": 3.6,
+      "fondo": "oscuro",
+      "transicion": "zoom",
+      "texto": "Pago seguro con Wompi",
+      "pagos": [
+        "Tarjeta",
+        "PSE",
+        "Nequi"
+      ],
+      "envios": "Enviamos a Sucre, Córdoba, Bolívar, Atlántico, Antioquia y Cundinamarca",
+      "voz": "Y pagas seguro con Wompi: tarjeta, PSE o Nequi.",
+      "emocion": "normal",
+      "vozAudio": "voz/presentacion-pagina/bf5438b8.wav",
+      "vozSegundos": 3.61
+    },
+    {
+      "tipo": "cierre",
+      "segundos": 3.5,
+      "fondo": "acento",
+      "transicion": "fundido",
+      "cta": "Diseña la tuya",
+      "voz": "Toclex. Hecho con intención. Diseña la tuya hoy.",
+      "emocion": "intensa",
+      "vozAudio": "voz/presentacion-pagina/847442f7.wav",
+      "vozSegundos": 4.09
+    }
+  ],
+  "locutor": "anuncio-mujer"
+}

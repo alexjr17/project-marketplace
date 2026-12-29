@@ -5,7 +5,7 @@
 > Lo que carga la app: `api/database/seeders/data/toclex/colecciones/no-gravity-campana.json` (dice lo mismo que este plan; lo carga `ToclexCampanaSeeder`, que ya incluye NO GRAVITY).
 > Textos listos: `TEXTOS-Y-GUIONES.md`. Qué foto o arte usa cada slide: `MANIFIESTO-PIEZAS.md`.
 > **Presupuesto de ElevenLabs: cero.** Todo sale de lo que ya existe y se arma en lote local o en la app y en Remotion. La única pieza con créditos (los modelos en movimiento del Paso 8) queda como **opcional**, con su cuota, para que el dueño decida después.
-> El eslogan sale de Configuración → General → Slogan (`BrandIdentityService::SLOGAN`, hoy «Hazlo tuyo»). En las piezas se escribe en mayúsculas: **HAZLO TUYO**. Si cambia allí, se cambia en todas las piezas, los textos y el hashtag.
+> El eslogan sale de Configuración → General → Slogan (se guarda en `settings.general_settings.slogan`, hoy «Hazlo tuyo»; la constante `BrandIdentityService::SLOGAN` no existe). En las piezas se escribe en mayúsculas: **HAZLO TUYO**. Si cambia allí, se cambia en todas las piezas, los textos y el hashtag.
 
 **Lo que ya está decidido y cómo pesa en el plan**
 
@@ -18,6 +18,28 @@
 | Canales | Los mismos de CS: Instagram, TikTok, página de Facebook (más Marketplace y grupos), WhatsApp, toclex.com con carrito y links de pago de Wompi por chat | Igual que CS |
 | Pauta | Cero | Todo orgánico |
 | Fecha | El dueño quiere CS en enero; NO GRAVITY va después | **Propuesta (2026-12-26): D0 = viernes 26 de febrero de 2027, a las 12:00 (hora de Colombia)**, 6 semanas después de CS (15 de enero). `launchDate` y `scheduledTime` en el plan. Por qué no el 29 de enero: sección 4 |
+
+**Qué cambió en la revisión del 2026-12-29**
+
+La idea, las 16 piezas, sus títulos, la fecha y el calendario siguen igual. Revisé las 209 imágenes y los 17 videos que ya se subieron (detalle en `INVENTARIO-RECURSOS.md`). La mayoría están bien. Estas son las correcciones:
+
+| Qué | Antes | Ahora |
+|---|---|---|
+| Catálogo de WhatsApp y Marketplace (piezas 9 y 10) | El plan decía «láminas a 1:1» | Abren con la **ficha**: la misma estructura de la lámina (espalda, frente y escudo en su planeta unidos por la órbita) con nombre, frase, colores y tallas. Las 12 fichas ya están subidas y cumplen |
+| Marketplace, foto 3 (frente) | En 10 de los 12 diseños la otra persona queda cortada en el borde y el logo se pierde | Recorte a una sola persona y logo claro. Se rehace en el lote local |
+| Catálogo y Marketplace, foto 2 (espalda) | Logo oscuro sobre camiseta negra | Logo claro. Se rehace en el lote local |
+| Reels 1 y 2 | Títulos a unos 150 a 180 px del borde de arriba (zona que tapa la app); en el Reel 2 el logo choca con el título; a los 11 s el satélite tapa el estampado de MADE IT WORK | Texto desde y≥260, logo fuera de la línea del título, los elementos que flotan no pasan por encima del estampado. Lo corrige `videos-toclex` |
+| Reel 4, las 12 portadas | Recorte rectangular borroso, sin la firma | Portada 4:5 dentro de 9:16 con el arte completo en su planeta, la órbita y dos o tres elementos que se escapan. Lo corrige `videos-toclex` |
+| Reel 4, arranque | D+5 | D+4, para no tener dos piezas por diseño el mismo día |
+| Lookbook, foto 6 (SPACE SIESTA, frente) | Sara queda cortada | Se rehace el recorte |
+| Láminas de prenda v2 | Hay 7 de 12 | Faltan 5. La ficha no depende de ellas (sale de `build.py`); quedan como pendiente técnico, sin créditos |
+
+**Lo que cuestiono (y cómo lo resolví)**
+
+1. **¿La ficha del catálogo debe ser una pieza nueva o la lámina?** Ninguna de las dos: es la lámina con texto. Usa la misma composición (espalda, frente y escudo en su planeta unidos por la órbita) y suma lo que se necesita para comprar por chat: nombre, frase, colores y tallas. Quien vio la lámina en el carrusel Los 12 la reconoce en WhatsApp, y la ficha se entiende sola sin leer el mensaje.
+2. **¿Sobra alguna pieza?** El Reel 3 (ruleta) es lo más cercano a relleno. Se queda porque es la pieza que más invita a comentar («¿cuál te tocó?») y no cuesta producirla. Si en D+2 no pasa de los comentarios del Reel 2, se cambia por un carrusel de los tres diseños que más guardan.
+3. **¿El tono infantil de algunas ilustraciones (robot, perro con casco) resta para el público adulto joven?** El riesgo existe. Lo resuelvo con la foto: en la campaña siempre va la prenda puesta en Samuel o Sara, nunca solo el dibujo. Así la ilustración se lee como una camiseta con estilo y no como ropa de niño.
+4. **¿Seis semanas entre CS y NG son demasiadas?** Son las justas: dan tiempo para ver qué diseños de CS se venden, para aprender de su calendario y para no cansar a la misma audiencia. Si CS pasa a su plan B (29 de enero), NG se corre al 12 de marzo para no pisar la serie de CS (sección 4).
 
 ---
 
@@ -165,8 +187,8 @@ Contraste comprobado: café sobre arena 9:1; mandarina tostado sobre arena 3,8:1
 | 6 | **Reel 2 · Lanzamiento** (25 s) | Lanzamiento · D0 | 9:16 | IG, TikTok, FB | Imagen principal + 12 espaldas + frentes + camisetas de color | `videos-toclex`; versión con modelos en movimiento: **opcional** (Paso 8) |
 | 7 | **Carrusel Los 12** | Lanzamiento · D0 | 4:5, 13 slides | IG, FB (álbum) | Portada sobre el set + 12 láminas | App o lote local |
 | 8 | **Historias del lanzamiento** | Lanzamiento · D0 | 9:16 | IG, FB, WhatsApp | Fotos 9:16 de 03, 10 y 07 + camisetas de color + CÓMO COMPRAR | App o lote local |
-| 9 | **Catálogo de WhatsApp** | Lanzamiento · D0 | 1:1 | WhatsApp | Láminas a 1:1 + fotos de color | Lote local; el dueño lo sube |
-| 10 | **Marketplace y grupos de Facebook** | Lanzamiento · D+1, se renueva D+8 | 1:1 / 4:5 | FB | Lámina + espalda y frente con modelo + 1 foto de color | El dueño publica; textos listos |
+| 9 | **Catálogo de WhatsApp** | Lanzamiento · D0 | 1:1 | WhatsApp | Ficha 1:1 (estructura de la lámina con texto) + espalda con modelo + 1 color | Lote local; el dueño lo sube |
+| 10 | **Marketplace y grupos de Facebook** | Lanzamiento · D+1, se renueva D+8 | 1:1 / 4:5 | FB | Ficha + espalda y frente con modelo (una persona) + 1 foto de color | El dueño publica; textos listos |
 | 11 | **Lookbook de la sesión** | Lanzamiento · D+1 | 4:5, 10 en IG, 12 en la página | IG, FB, Web | Portada con la imagen principal + 24 fotos con modelo | App o lote local |
 | 12 | **Reel 3 · ¿Cuál te toca?** (20 s) | Lanzamiento · D+2 | 9:16 | IG, TikTok, FB | Las 12 láminas en ruleta | `videos-toclex` |
 | 13 | **Carrusel por diseño (plantilla x12)** | Sostenimiento · desde D+3 | 4:5, 5 slides | IG, FB | Espalda + frente + detalle + colores + cierre | App o lote local |

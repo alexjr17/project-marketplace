@@ -1,0 +1,94 @@
+{
+  "_nota": "Reparto de voces de TOCLEX. Cada rol se clona con Chatterbox (modelo latino) desde una muestra de referencia en D:/laragon/www/chatterbox/voces/locutores/<ref>.wav, hecha con la voz 'base' de edge-tts leyendo el texto del 'estilo' (la muestra le enseña el timbre Y la manera de hablar). En el guion: \"locutor\": \"<rol>\". Para crear o rehacer las muestras: tools/voces.mjs.",
+  "estilos": {
+    "anuncio": {
+      "rate": "+6%",
+      "texto": "¿Buscas ropa que hable de ti? En Toclex hacemos ropa con intención. Elige tu prenda, ponle tu diseño y mírala en 3D antes de pedirla. Fácil, rápido y seguro. ¡Entra ya a toclex punto com!"
+    },
+    "produccion": {
+      "rate": "-4%",
+      "texto": "Aquí empieza todo. Primero cortamos la tela, pieza por pieza, con calma. Después viene el estampado: calor, presión y un poquito de paciencia. Cada prenda pasa por nuestras manos antes de llegar a las tuyas."
+    },
+    "tutorial": {
+      "rate": "+0%",
+      "texto": "Es muy fácil, te lo muestro paso a paso. Primero eliges la prenda que más te guste. Luego subes tu diseño y lo acomodas donde quieras. ¿Ves? Así de simple. Ahora escoges tu talla y listo."
+    },
+    "oferta": {
+      "rate": "+10%",
+      "texto": "¡Atención! Solo por este fin de semana, toda la tienda con descuento. Hoodies, gorras, camisetas, ¡todo! ¿Qué esperas? Corre, que se acaba. ¡Entra ya!"
+    },
+    "marca": {
+      "rate": "-2%",
+      "texto": "Toclex nació de una idea sencilla: que la ropa diga algo de quien la lleva. Por eso hacemos cada prenda con intención. No seguimos modas. Hacemos ropa que te representa."
+    }
+  },
+  "roles": {
+    "anuncio-mujer": {
+      "base": "es-CO-SalomeNeural",
+      "estilo": "anuncio",
+      "ref": "salome",
+      "exag": 0.65,
+      "ritmo": 0.5,
+      "usar": "Publicidad, lanzamientos, presentación de la tienda y de productos. Voz principal de la marca."
+    },
+    "anuncio-hombre": {
+      "base": "es-VE-SebastianNeural",
+      "estilo": "anuncio",
+      "ref": "sebastian",
+      "exag": 0.65,
+      "ritmo": 0.5,
+      "usar": "Publicidad cuando conviene voz masculina: joven y enérgico; alternar con anuncio-mujer para que no todos los anuncios suenen igual."
+    },
+    "produccion": {
+      "base": "es-CO-GonzaloNeural",
+      "estilo": "produccion",
+      "ref": "rol-produccion",
+      "exag": 0.5,
+      "ritmo": 0.45,
+      "usar": "Detrás de cámaras: taller, corte, estampado, confección, empaque, cómo se hace una prenda."
+    },
+    "tutorial": {
+      "base": "es-EC-AndreaNeural",
+      "estilo": "tutorial",
+      "ref": "rol-tutorial",
+      "exag": 0.5,
+      "ritmo": 0.5,
+      "usar": "Cómo personalizar, cómo comprar, guía de tallas, cuidado de prendas, uso de la página."
+    },
+    "oferta": {
+      "base": "es-US-AlonsoNeural",
+      "estilo": "oferta",
+      "ref": "rol-oferta",
+      "exag": 0.8,
+      "ritmo": 0.4,
+      "usar": "Descuentos, temporadas, promociones con tiempo límite, sorteos."
+    },
+    "marca": {
+      "base": "es-MX-JorgeNeural",
+      "estilo": "marca",
+      "ref": "rol-marca",
+      "exag": 0.45,
+      "ritmo": 0.45,
+      "usar": "Historia de TOCLEX, valores, contenido institucional para las páginas (quiénes somos)."
+    }
+  },
+  "emociones": {
+    "intensa": {
+      "exag": 0.7,
+      "ritmo": 0.5
+    },
+    "alegre": {
+      "exag": 0.65,
+      "ritmo": 0.5
+    },
+    "normal": {
+      "exag": 0.55,
+      "ritmo": 0.5
+    },
+    "calma": {
+      "exag": 0.45,
+      "ritmo": 0.5
+    }
+  },
+  "_emociones": "Las emociones no bajan el ritmo (cfg) de 0.5 ni suben la expresividad de 0.7: con cfg bajo o exag alto la voz pierde el acento latino de la muestra y suena gringa."
+}

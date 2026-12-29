@@ -30,6 +30,7 @@ Thumbs.db
 # Claude Code
 .claude/*
 !.claude/agents/
+!.claude/skills/
 
 # Logs
 logs/
@@ -62,3 +63,11 @@ api/routes/debug-*.php
 # Archivos sueltos que no van al repo
 *.zip
 /fotos-ia-3d/
+
+# Python
+__pycache__/
+*.pyc
+
+# No se suben (pesados o sensibles)
+recursos/modelos/
+docs/auditoria-seguridad-*.md

@@ -1,0 +1,53 @@
+MODELO: gemini-nano-banana-3 (ElevenLabs) · RELACIÓN 3:2 · RESOLUCIÓN 2K · 1 imagen, sin referencias
+(3:2 y no 16:9: la rejilla 3 x 2 de camisetas deja cada prenda más alta y el arte más legible.)
+Estado: Propuesta. Prueba de tablero para ver cómo interpreta el modelo final las 6 piezas.
+
+---------------------------------------------------------------- PROMPT (copiar desde aquí)
+
+A clean product-design board, 3:2, showing SIX black oversized streetwear t-shirts laid perfectly flat, BACK side facing the camera, in a 3 x 2 grid on a dark charcoal concrete surface. Even soft studio light from above, no props, no hangers, no people. Each t-shirt fills about 80 % of its grid cell, square and centered, dropped shoulders, boxy oversized cut, heavy black cotton, with a small gap between cells. Overlapping the lower right corner of each t-shirt (on the fabric hem, never over the back print) sits that design's CHEST CREST, shown enlarged as a die-cut emblem about one quarter of the shirt width, so each shirt and its crest read as one group.
+
+ART STYLE FOR ALL SIX (one family, six different stories):
+Late-night Y2K street poster art printed on black cotton: detailed comic-book illustration with bold confident ink lines, custom paint-shop attitude, airbrush feel, liquid chrome lettering, hand-cut sticker shapes, small four-point sparkles and stylized flames. Editorial poster quality: recognizable objects, depth, overlapping planes, a strong light source, one organic gesture crossing each scene. Every back is: a big chrome TITLE at the top, one illustrated SCENE in the middle that tells the idea literally and clearly, and a short PHRASE at the bottom in clean bold sans-serif capitals.
+
+PRINT-READY COLOR RULE (very important, this art will be recolored by ink later):
+The artwork uses ONLY five flat, opaque inks plus the black fabric showing through:
+ 1. bright electric violet #9D5CFF (main color, the biggest areas)
+ 2. acid lime #B7E33A (small accents only: one detail per scene and the phrase)
+ 3. chrome highlight, near-white cool silver #EEF0F7
+ 4. chrome mid, cool grey #A3A9BE
+ 5. violet steel shadow #4A3D78 (thin shadow bands and outlines only)
+No other colors: no skin tones, no orange, no red, no brown, no yellow, no blue, no pink, no dark purple fog.
+Chrome is built from hard-edged horizontal bands of inks 3, 4 and 5 (like classic chrome lettering), never a smooth photographic gradient. Airbrush glows, shading and smoke are drawn as a HALFTONE PATTERN OF SOLID ROUND DOTS of a single ink fading into the black fabric, never soft transparency, never blur. Everything that carries meaning (figures, hands, objects, faces) is filled with solid ink, not left as black fabric; black fabric is used only for small shadows, line gaps and the space around the art. No dark violet haze or big cloudy backgrounds: the scene sits on the black shirt with clear edges. Lines are bold and clean, no hairlines, no tiny specks.
+
+PEOPLE: all figures are androgynous and gender-neutral, slim neutral builds, fully clothed in loose oversized clothes, no bare torsos, no visible muscles, no makeup. Hands are drawn in chrome-grey and violet ink, not skin color, or wear work gloves.
+
+THE SIX SHIRTS, left to right, top row then bottom row:
+
+1) TOP LEFT. Title in chrome: "PIEZA ÚNICA". Scene: a plain flat grey t-shirt drawn front-on, with a long chunky zipper running from collar to hem down its center; the zipper is pulled open into a wide V by one hand holding the zipper pull, and through the opening we see a SECOND t-shirt underneath, fully customized: airbrushed violet flames, a polished chrome star, lime lightning-bolt stickers and small sparkles, glowing outward in halftone dots. The outer shirt is dull and plain, the inner one is alive. Phrase in lime: "LO MÍO VA POR DENTRO".
+   Chest crest 1: a chrome zipper pull opened a little, revealing a violet flame inside, in a die-cut sticker shape with a chrome rim.
+
+2) TOP CENTER. Title in chrome: "LO HICE YO". Scene: a staircase of chrome-grey bricks rising diagonally from a low flat neighborhood rooftop (water tank, clothesline) up to a huge violet crescent moon; on the top step a pair of hands in work gloves places the next brick with a trowel, building the stair while climbing it. Lime mortar lines between some bricks. Phrase in lime: "LADRILLO A LADRILLO".
+   Chest crest 2: one single brick with a trowel resting on it and a small crescent moon behind, die-cut with a chrome rim.
+
+3) TOP RIGHT. Title in chrome: "LOS DE SIEMPRE". Scene: two instant photos side by side, slightly tilted and overlapping, held by tape. Left photo, drawn in chrome greys only: five young androgynous friends on a neighborhood corner, arms over shoulders. Right photo, drawn in violet: the SAME five people, older, in the same order and the same pose, same corner. Around the photos, flat violet-steel silhouettes with wide theatrical mask smiles crowd in, holding camera flashes that burst as lime halftone starbursts; the friends ignore them. Phrase in lime: "LOS MISMOS DE LA FOTO".
+   Chest crest 3: two small overlapping instant photos, one grey and one violet, with the same tiny group silhouette, die-cut with a chrome rim.
+
+4) BOTTOM LEFT. Title in chrome: "SIN RUIDO". Scene: a workshop table seen from slightly above; a hand in a work glove polishes ONE large five-point chrome star with a rag until it shines with sparkles; around it, many discarded stars that are dull, chipped, cracked or half-finished, piled and scattered in violet-steel and grey; a small lime tag tied to the perfect star. Phrase in lime: "UNA DE CIEN".
+   Chest crest 4: one polished chrome five-point star with a sparkle, upright, inside a die-cut shape with a violet rim. The star is a normal upright star, not inside a circle, not inverted.
+
+5) BOTTOM CENTER. Title in chrome: "SIN MIEDO". Scene: a low barrio rooftop at night (one or two floors, laundry line, potted plants); an androgynous figure in a loose hoodie walks confidently, upright and mid-stride, onto a solid bridge-path made of violet moonlight that starts at the roof edge and curves up toward a full violet moon; the figure is already two steps out on the path, calm, never falling. Behind, on the rooftop, the figure's own shadow stays crouched and small, drawn in violet steel, left behind. Phrase in lime: "EL MIEDO SE QUEDÓ ATRÁS".
+   Chest crest 5: a single sneaker stepping onto a strip of violet moonlight with a small moon above, die-cut with a chrome rim.
+
+6) BOTTOM RIGHT. Title in chrome: "EN PAZ". Scene: a burned letter lying on the floor, edges charred, its writing only unreadable scribble lines; a hand with a small broom sweeps the grey ash into a soft pile, and from the ash pile a small bright lime sprout with two leaves grows upward, catching a sparkle of light. Thin smoke rising as violet halftone dots. Phrase in lime: "DE LO QUE SE FUE, ALGO NACE".
+   Chest crest 6: a small lime sprout growing out of a little ash pile, die-cut with a chrome rim.
+
+TEXT RULES: the only readable text on the whole board is the six titles and the six phrases exactly as written above, in Spanish, with their accents (Ú, Í, Ó, Á). Spell them exactly. No other words, letters or numbers anywhere: stickers, tags, letters, photos and crests carry symbols only. No collection name, no numbers like "01/06", no brand logos, no labels on the fabric.
+
+DO NOT INCLUDE: anarchy symbol, circle-A, pentagram, star inside a circle, inverted star, skulls, wolves, devils, weapons, money, cars or any vehicle, brand logos, music references, the letter K used instead of C, manga or anime style, graffiti tags, geometric flat vector art, grids, mechanical stripes, gradients with transparency, photorealistic skin, gendered bodies.
+
+---------------------------------------------------------------- FIN DEL PROMPT
+
+Notas para la sesión que lo genera:
+- Cotizar con estimate_only antes; 1 sola imagen.
+- Al recibirla, correr gratis: python recursos/colecciones/coleccion-03-oversize/tonalidad-clara/probar_tintas.py <tablero.png> [x0 y0 x1 y1]
+  por cada camiseta; saca original | 5 tintas sobre negro | par claro sobre blanco. Si "Violeta" sale en 0 % y "Acero" pasa del 15 % del arte, el modelo volvió a meter niebla violeta oscura: el arte no sirve para recolorear.

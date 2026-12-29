@@ -1,0 +1,14 @@
+{
+  "titulo": "Hoodies y gorras para el frío",
+  "mostrarPrecio": true,
+  "escenas": [
+    { "tipo": "gancho", "segundos": 2, "texto": "El frío llegó con estilo", "sub": "Hoodies nuevos en la tienda", "fondo": "focos" },
+    { "tipo": "producto", "segundos": 3, "producto": 21, "etiqueta": "NUEVO" },
+    { "tipo": "detalle", "segundos": 2.5, "producto": 21, "x": 0.5, "y": 0.4, "zoom": 1.9, "texto": "Estampado que dura" },
+    { "tipo": "coleccion", "segundos": 3.5, "productos": [17, 18, 19, 20], "texto": "Elige el tuyo" },
+    { "tipo": "giro3d", "segundos": 4, "giro": "giros/gorra-negra", "plantilla": 48, "texto": "Hazla tuya", "sub": "Con tu diseño al frente" },
+    { "tipo": "web", "segundos": 4, "producto": 21, "texto": "Pídelo en la web" },
+    { "tipo": "oferta", "segundos": 2.5, "valor": 15, "texto": "en suéteres", "fondo": "acento" },
+    { "tipo": "cierre", "segundos": 3.5, "cta": "Compra ya" }
+  ]
+}

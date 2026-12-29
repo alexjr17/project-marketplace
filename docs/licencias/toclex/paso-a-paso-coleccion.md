@@ -181,7 +181,13 @@ Los títulos cambian según el tema (en CS: «La grieta», «La luz»). El total
 
 1. Se revisa todo: las pruebas de la API, y en la web `tsc`, `eslint`, `vitest` y el `build` sin `.map`.
 2. Se hace commit y push a `main` en `api/` y en `web/`, solo cuando el dueño dice "sube todo".
-3. Al final el dueño corre en el servidor los seeders de lo que cambió, en este orden (cada uno se puede correr otra vez sin duplicar):
+3. Al final el dueño corre en el servidor la licencia completa, que llama a todos en el orden correcto y se puede correr otra vez sin duplicar:
+
+```
+php artisan db:seed --class=ToclexSeeder --force
+```
+
+Si solo cambió una parte, se puede correr el seeder suelto, en este orden (qué pone al día cada uno: `docs/seeders-licencias.md`):
 
 ```
 php artisan db:seed --class=ToclexModelosSeeder --force           # la pareja de la colección

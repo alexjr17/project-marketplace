@@ -4,7 +4,8 @@
 > Dice lo mismo que `api/database/seeders/data/toclex/colecciones/no-gravity-campana.json`.
 > **Antes de D0 los productos están agotados**: ningún texto de expectativa promete compra. Se pide activar las notificaciones o escribir por WhatsApp para que les avisemos. «Ya disponible» solo desde D0.
 > **Precio y tallas** ($45.000, S a XL) solo van en el carrusel Los 12, el catálogo, Marketplace y la historia CÓMO COMPRAR, y quedan sujetos a que el dueño confirme (pregunta 4 del plan). No se dice nada de envíos, existencias ni descuentos.
-> HAZLO TUYO sale de Configuración → General → Slogan (`BrandIdentityService::SLOGAN`). Si cambia allí, se cambia aquí y en el hashtag.
+> HAZLO TUYO sale de Configuración → General → Slogan, que se guarda en `settings.general_settings.slogan` (hoy «Hazlo tuyo»; la constante `BrandIdentityService::SLOGAN` no existe). Si cambia allí, se cambia aquí y en el hashtag.
+> **Ajuste 2026-12-29:** el catálogo y Marketplace abren con la **ficha** (la estructura de la lámina con texto), no con la lámina. Se corrigieron las reglas de los reels (zona segura, logo y elementos que no tapan el estampado), la portada del Reel 4 y la foto 6 del lookbook. El detalle está en `INVENTARIO-RECURSOS.md`.
 
 **Idea central:** Lo de todos los días, de otro planeta. NO GRAVITY toma lo de siempre (el tinto, la siesta, el patio, el fútbol, el rebusque) y lo vuelve algo fuera de este mundo, en 12 camisetas.
 
@@ -191,7 +192,10 @@ Aquí se escribe como habla una persona de la tienda: saludo, qué hay, cómo pe
 **Catálogo de WhatsApp Business (ficha por diseño, desde D0):**
 Nombre: [NOMBRE] · NO GRAVITY. Precio: $45.000.
 Descripción: [Frase del diseño]. Camiseta básica unisex con el diseño completo en la espalda y escudo en el pecho, estampado DTF. Colores: negro, [los 3 del diseño]. Tallas S a XL. Hecha en Sucre.
-Fotos: la lámina en 1:1 (primera), espalda con modelo 1:1 y una camiseta de color.
+Fotos:
+1. La ficha 1:1, que es la misma estructura de la lámina (espalda, frente y escudo en su planeta, unidos por la órbita) con nombre, frase, colores y tallas.
+2. La espalda con modelo 1:1.
+3. Una camiseta de color.
 
 **Respuestas rápidas:**
 1. (Antes de D0) ¡Hola! NO GRAVITY sale el [día]. Te guardo en la lista y ese día te mando los 12 diseños antes que a nadie.
@@ -205,7 +209,7 @@ Fotos: la lámina en 1:1 (primera), espalda con modelo 1:1 y una camiseta de col
 **Marketplace de Facebook (una publicación por diseño, desde D+1):**
 - Título: Camiseta estampada [NOMBRE] unisex · TOCLEX
 - Precio: $45.000. Estado: nuevo. Ubicación: [Sincelejo o Sampués, pendiente del dueño].
-- Fotos: lámina 1:1 + espalda con modelo + frente con modelo + una camiseta de color.
+- Fotos: la ficha 1:1 + espalda con modelo + frente de cerca (una sola persona, sin nadie cortado en el borde) + una camiseta de color.
 - Descripción: Camiseta básica unisex con el diseño [NOMBRE] en la espalda (hasta 30 × 38 cm) y escudo en el pecho (9 × 9 cm). Estampado DTF. [Frase del diseño]. Colores: negro, [los 3 del diseño]. Tallas S a XL. Diseñada y hecha en Sucre por TOCLEX. Cómprala en toclex.com o escríbenos por aquí y te mandamos el link de pago.
 - Se renueva cada semana alternando foto de modelo y camiseta de color.
 
@@ -230,7 +234,7 @@ Archivos: `api/database/seeders/data/toclex/colecciones/no-gravity/NN-modelo-{fr
 | 3 | 10 TINTO · espalda | El diseño más reconocible, con los dos sentados en calma |
 | 4 | 06 LONG DISTANCE · frente | Otro salto, de frente: movimiento |
 | 5 | 08 STAR FISHER · espalda | Los dos miran arriba: la red y el teal cambian el color |
-| 6 | 02 SPACE SIESTA · frente | Respiro: Sara sentada, sonriendo |
+| 6 | 02 SPACE SIESTA · frente | Respiro. **Rehacer el recorte:** el actual corta a Sara en el borde derecho. Va Samuel solo, de la cadera a la cabeza, o los dos completos |
 | 7 | 07 GOLAZO · espalda | Golpe gráfico cuando la gente decide si sigue deslizando |
 | 8 | 04 FLOATING TOWN · frente | Plano de pie, escudo pequeño |
 | 9 | 09 RIDE THE RING · espalda | El anillo amarillo, sentados |
@@ -245,6 +249,12 @@ Portada del carrusel: la imagen principal 4:5 (Samuel sostiene a Sara en el aire
 ## 6. Guiones de reels (los produce `videos-toclex` con Remotion)
 
 Reglas para todos: 9:16 (1080×1920), texto en zona segura (libres 250 px arriba, 340 px abajo y 120 px a la derecha), **máximo 5 palabras por toma** y los primeros 2 s dicen de qué va. Unbounded bold en mayúsculas, centrada, y una palabra en Instrument Serif itálica mandarina `#A63A12` (sobre la arena) o crema `#F4EEDF` (sobre foto o panel noche). Anillo violeta como firma. Cierre de 2 s con el logo TOCLEX + HAZLO TUYO sobre el set y «toclex.com».
+**Corrección 2026-12-29, para todos:**
+- Los textos empiezan en y ≥ 260; hoy el Reel 1 y el Reel 2 los ponen a unos 180 px, debajo de la interfaz.
+- El logo de arriba no comparte renglón con el titular; en el Reel 2, «TOCLEX» y «EL PATIO» se tocan. El logo va solo al cierre o abajo a la derecha.
+- Ningún elemento que se escapa tapa el estampado; a los 11 s del Reel 2, el satélite tapa «MADE IT WORK».
+- La palabra y la foto cambian en el mismo cuadro.
+
 **Sin voz y sin clips de IA**: solo fotos reales, arte exacto (PNG aprobado), láminas, camisetas de color, tipografía y movimiento de cámara (zoom lento, paneo, y el movimiento propio de la colección: **flotar**, subir y bajar 6 a 10 px en ciclos de 3 s). Nada de golpes de zoom bruscos. Pista libre de derechos tranquila con un pulso suave; al publicar en TikTok e Instagram se cambia por un audio en tendencia. Se suben nativos en cada red. Portada: 4:5 centrada.
 
 ### Reel 1 · Teaser (12 s) · D-2
@@ -284,8 +294,11 @@ Portada 4:5: ¿CUÁL / *te toca?*
 | 14–17 s | Se detiene en una (cambia en cada publicación); la lámina flota | ESA ES / *la tuya.* |
 | 17–20 s | Set + logo | COMENTA / *el número.* · toclex.com |
 
-### Reel 4 · Una historia (12 s, plantilla para los 12) · desde D+5
-Portada 4:5: el detalle del arte sobre el panel noche + la frase del diseño + su nombre. Ejemplo con 07 GOLAZO.
+### Reel 4 · Una historia (12 s, plantilla para los 12) · desde D+4
+Portada 4:5 (**rehacer las 12**):
+- **Qué falla hoy:** son recortes rectangulares del arte con el borde borroso, sin planeta ni órbita, y en varios el logo queda pegado al recorte.
+- **Cómo va:** el detalle del arte dentro de su **planeta** (círculo del panel noche, 760 px, con la órbita violeta delante y detrás) + 2 o 3 elementos del arte que se escapan y flotan fuera del planeta (`escapan.py`) + la frase del diseño + su nombre con el anillo. Es la misma familia del Teaser 1.
+- Ejemplo con 07 GOLAZO: el planeta con el guayo y el planeta de anillos que rompe la O se sale del círculo.
 
 | Tiempo | Imagen | Texto |
 |---|---|---|
@@ -296,7 +309,7 @@ Portada 4:5: el detalle del arte sobre el panel noche + la frase del diseño + s
 | 9–10,5 s | Las 3 camisetas de color del diseño, flotando una al lado de la otra | EN NEGRO / *y tres más.* |
 | 10,5–12 s | Lámina + logo | YA DISPONIBLE · toclex.com |
 
-Orden de publicación del Reel 4: 07 (D+5), 05 (D+9), 12 (D+14) y luego el ciclo del plan.
+Orden de publicación del Reel 4: el de la app (desde D+4, cada dos días, alternado con el carrusel por diseño). El orden recomendado es el del plan (10, 07, 05, 03, 02, 12, 06, 09, 11, 08, 01, 04), y después se reordena según guardados y etiquetas.
 
 ---
 

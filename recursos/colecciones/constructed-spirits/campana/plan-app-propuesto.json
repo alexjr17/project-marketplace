@@ -1,0 +1,546 @@
+{
+ "idea": "Lo que te construye, llévalo puesto.",
+ "objective": "Vender la primera tanda de CONSTRUCTED SPIRITS en toclex.com (carrito) y por WhatsApp con link de pago de Wompi, sin pauta: todo orgánico. Que la gente de Sincelejo, Sampués y la costa sepa que TOCLEX tiene colecciones propias, encuentre el diseño que la representa y lo pida.",
+ "audience": "Gente de 18 a 35 años de Sucre y la costa Caribe que se viste con estilo urbano, ve ropa en Instagram, TikTok y Facebook (también Marketplace y grupos) y prefiere cerrar por chat. Compra cuando la camiseta dice algo de quien la lleva, se ve de marca grande y está hecha cerca. Le hablamos de tú, claro y con buen gusto.",
+ "truth": "CONSTRUCTED SPIRITS quiere decir espíritus construidos: doce virtudes que construyen a una persona (firmar lo tuyo, subir con disciplina, ver más allá, proteger sin gritar, ser de aquí, estar en proceso, poner tus límites, levantarte después de un golpe, apoyarte en los tuyos, decidir, saltar sin esperar permiso, ir por más). Cada camiseta lleva una virtud: el diseño completo en la espalda y su escudo en el pecho; camiseta básica unisex en negro y tres colores más según el diseño (Blanco y Beige en todos, más Vinotinto o Azul Marino), tallas S a XL, hecha en Sucre y con referencias de aquí (la ceiba de ROOTED, los Montes de María de HORIZON). El arte las dibuja como estatuas de mármol con ropa de calle, y la campaña las muestra construyéndose: el bloque se parte y adentro está el diseño. Eso es imagen, no texto.",
+ "tone": "Como alguien de la tienda que sabe de diseño: cercano, claro y con buen gusto. Frases cortas en español de Colombia. Todo sale del concepto de la colección dicho simple: virtudes que te construyen y que llevas puestas. Cada texto dice qué es (camiseta, virtud, colección), qué transmite de quien la lleva y dónde se compra. Sin mármol, pedestales ni tallado en el texto: eso se queda en el arte.",
+ "visual": [
+  "Sistema propio «se construye a la vista»: el bloque de yeso del set se parte a golpes y adentro aparece la camiseta; en video las lascas caen y todo se asienta con peso (lo contrario de NO GRAVITY, donde todo flota).",
+  "La veta: una línea de mármol grafito #4E4945 con quiebres y ramas finas pasa por detrás de las fotos y se vuelve lima #ACCF4D al llegar a lo que se vende (el escudo, el número, el CTA). Una sola por pieza; nunca encima del arte. En el carrusel Los 12 la veta sale por el borde derecho y entra por el izquierdo del siguiente slide.",
+  "El bloque del set sirve de pedestal bajo la foto (como mucho el 12 % del alto, sombra pegada, larga hacia abajo a la derecha) o de contenedor que se parte; el detalle del arte va dentro de un fragmento con un solo borde quebrado; tres a seis lascas tocan el borde de donde salen.",
+  "El halo de semitono cobalto #3A62F0 va detrás del escudo, que siempre va completo en su círculo de tela, con margen, y unido al pecho por la veta. El muro: los 12 escudos en sillares cuadrados apilados 4-4-4.",
+  "Siempre el set de la colección (papel gris piedra y bloques de yeso, luz de escultura de arriba a la izquierda) y la pareja Mateo y Valentina; nada de calle ni stock.",
+  "La prenda ocupa del 65 al 80 % del ancho; el piso visible es como mucho el 15 % del alto; los secundarios (escudo, frente, colores) se tocan con el principal; sin rótulos técnicos en las piezas de campaña (las medidas van solo en la lámina).",
+  "Titular en Barlow Condensed bold en mayúsculas, alineado a la izquierda; una palabra de acento en Source Serif 4 itálica cobalto; microtexto con punto lima. Grafito #1E1E1E sobre el papel; crema solo sobre la tela negra; cobalto y lima nunca en el mismo bloque de texto.",
+  "Logo oficial TOCLEX + eslogan abajo a la derecha, unos 48 px de alto en 1080; oscuro sobre el papel; nunca redibujado. En 9:16 nada en los 250 px de arriba, los 340 de abajo ni los 120 de la derecha.",
+  "Movimiento: golpe de cincel, polvo y asentamiento; la cámara empuja hacia la prenda; cada plano abierto dura 1 s como mucho; los títulos se revelan con un barrido diagonal. En el texto nunca mármol, estatua, pedestal, tallar ni esculpir."
+ ],
+ "launchDate": "2027-01-15",
+ "scheduledTime": "12:00",
+ "pieces": [
+  {
+   "type": "post",
+   "title": "Teaser 1 · La grieta",
+   "purpose": "Abrir la expectativa con la frase de campaña sin mostrar ningún diseño completo.",
+   "phase": "expectativa",
+   "day": "D-2",
+   "format": "4:5, 1080x1350 + estado 9:16, 1080x1920",
+   "channels": [
+    "whatsapp"
+   ],
+   "uses": "Recorte del rostro de 08 MENDED dentro de un fragmento de borde partido; la costura lima del arte sale del fragmento y sigue como veta lima por el papel; tres lascas. Versión 4:5 y estado 9:16. Lote local, 0 créditos.",
+   "copy": "Placa: ¿QUÉ TE / construye a ti? + CONSTRUCTED SPIRITS · FALTAN 2 DÍAS (estado: … · ESCRÍBENOS Y TE AVISAMOS). Mensaje: ¡Hola! El viernes sale CONSTRUCTED SPIRITS, nuestra primera colección: 12 camisetas, cada una con una virtud en la espalda. Esta costura es de MENDED, la de «más fuerte por la cicatriz». ¿Te aviso cuando salga?"
+  },
+  {
+   "type": "reel",
+   "title": "Reel 1 · Teaser",
+   "purpose": "Intriga en movimiento: de la piedra quieta al primer golpe.",
+   "phase": "expectativa",
+   "day": "D-2",
+   "format": "9:16, 1080x1920; portada 4:5 centrada",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ],
+   "uses": "Remotion: el bloque del set se parte a golpes; adentro el rostro de MENDED, el farol de THE WATCHER con su halo y la espalda de LEAP de cerca que cae y se asienta; la veta se enciende en el cierre. Sin voz, audio en tendencia. 0 créditos.",
+   "copy": "0-2 s: set vacío, zoom lento al bloque de yeso; ambiente bajo. 2-5 s: golpe y corte al detalle de las costuras lima de MENDED; texto ¿QUÉ TE CONSTRUYE? 5-8 s: halo cobalto de THE WATCHER, el arte entra por capas (halo, figura, título); texto 12 virtudes. en serif itálica cobalto. 8-10 s: silueta de la pareja de espaldas; texto CONSTRUCTED SPIRITS; silencio. 10-12 s: set + logo TOCLEX HAZLO TUYO; texto FALTAN 2 DÍAS; golpe final. Portada 4:5: 12 VIRTUDES / para llevar puestas. + Faltan 2 días. En TikTok e Instagram, música de la biblioteca de la app con un audio en tendencia de ritmo lento. Caption: 12 virtudes para llevar puestas.\nEn 2 días sale CONSTRUCTED SPIRITS, la primera colección de TOCLEX: camisetas con una virtud en la espalda, hechas en Sucre. ¿Cuál es la que te construye a ti?\nSíguenos para verla primero.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+  },
+  {
+   "type": "post",
+   "title": "Teaser 2 · La luz",
+   "purpose": "Mantener la intriga y anticipar que cada diseño tiene una historia que se lee de cerca.",
+   "phase": "expectativa",
+   "day": "D-3",
+   "format": "4:5, 1080x1350 + estado 9:16, 1080x1920",
+   "channels": [
+    "instagram",
+    "facebook",
+    "whatsapp"
+   ],
+   "uses": "Fragmento con la figura y el farol de 03 THE WATCHER; la luz del farol se sale del fragmento como halo de semitono cobalto y descubre el titular. 4:5 y estado 9:16. Lote local, 0 créditos.",
+   "copy": "Placa: VES LO QUE / otros no ven. + CONSTRUCTED SPIRITS · FALTAN 3 DÍAS. Caption: Ves lo que otros no ven. Este farol va en la espalda de THE WATCHER, una de las 12 camisetas de CONSTRUCTED SPIRITS. Sale este viernes. Escríbenos por WhatsApp y te avisamos primero. #TOCLEX #HazloTuyo #ConstructedSpirits"
+  },
+  {
+   "type": "historia",
+   "title": "Historias de cuenta regresiva",
+   "purpose": "Juntar recordatorios y contactos de WhatsApp antes del lanzamiento.",
+   "phase": "expectativa",
+   "day": "D-1",
+   "format": "9:16, 1080x1920",
+   "channels": [
+    "instagram",
+    "facebook",
+    "whatsapp"
+   ],
+   "uses": "Cuatro cuadros: el bloque con la veta que sube al sticker de cuenta regresiva; el muro de los 12 escudos en sillares; tres escudos con halo (KINDRED, ROOTED, LEAP) para la encuesta; estado de WhatsApp con el muro. Lote local, 0 créditos.",
+   "copy": "1: CONSTRUCTED SPIRITS · MAÑANA. (sticker de cuenta regresiva). 2: MAÑANA SALEN / las 12. 3: ¿QUÉ TE / construye a ti? + encuesta Mi gente / Mi tierra / Mis ganas. 4 (estado): MAÑANA / sale. Mañana salen las 12 camisetas de CONSTRUCTED SPIRITS. Escríbenos y te las mandamos primero."
+  },
+  {
+   "type": "portada",
+   "title": "Portada web de la colección",
+   "purpose": "Primera impresión en la página de la colección y el banner de inicio de toclex.com, que es a donde llevan todos los enlaces.",
+   "phase": "lanzamiento",
+   "day": "D0",
+   "format": "16:9, 2560x1440 + recorte móvil 4:5, 1080x1350",
+   "channels": [
+    "web"
+   ],
+   "uses": "La imagen principal que ya existe (coverImage y coverImageMobile: la pareja con THE SIGNATURE entre bloques de mármol), sin texto: el nombre, el subtítulo y el botón los pone la tienda. No se hace otra. 0 créditos.",
+   "copy": "Subtítulo que pone la tienda: 12 camisetas, cada una con una virtud en la espalda y su escudo en el pecho. En negro y tres colores más. Hechas en Sucre. Botón: Ver los 12 diseños."
+  },
+  {
+   "type": "reel",
+   "title": "Reel 2 · Lanzamiento",
+   "purpose": "La pieza más fuerte del día: presentar los 12 diseños con la pareja en el set.",
+   "phase": "lanzamiento",
+   "day": "D0",
+   "format": "9:16, 1080x1920; portada 4:5 centrada",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ],
+   "uses": "Remotion: la pareja sale del bloque (imagen principal); 12 espaldas de cerca (acercamientos con modelo, 78 % del ancho) con corte de cincel y lascas, la palabra de cada una cambia en el mismo cuadro que la foto; frente con el escudo unido por la veta; tres camisetas de color aterrizan sobre bloques; cierre con el muro de los 12. Sin voz. 0 créditos.",
+   "copy": "0-2 s: set vacío; texto 12 VIRTUDES / para llevar puestas.; golpe. 2-4 s: la pareja aparece en el set (foto de 02 ASCEND con fundido corto); texto CONSTRUCTED SPIRITS · YA SALIÓ; entra la base. 4-16 s: 12 espaldas, 1 s cada una, con su sello lima y número; una palabra por foto: FIRMAR, SUBIR, MIRAR, PROTEGER, DE AQUÍ, EN PROCESO, MIS LÍMITES, REPARARSE, JUNTOS, DECIDIR, SALTAR, IR POR MÁS; golpe en cada corte. 16-20 s: 4 frentes en cuadrícula 2x2; texto DISEÑO EN LA ESPALDA. / Escudo en el pecho. 20-23 s: hoja de contacto de los 12 alejándose; texto CONSTRUCTED SPIRITS / la primera colección de TOCLEX. 23-25 s: set + logo; texto ¿CUÁL TE / construye a ti? + toclex.com. Portada 4:5: LO QUE TE CONSTRUYE, / llévalo puesto. Caption: Lo que te construye, llévalo puesto.\nYa salió CONSTRUCTED SPIRITS, la primera colección de TOCLEX: 12 camisetas negras y cada una lleva una virtud en la espalda. Firmar lo tuyo, no olvidar de dónde vienes, levantarte después de un golpe, saltar sin esperar permiso. Escudo en el pecho. Hechas en Sucre.\n¿Cuál te construye a ti? Las 12 están en toclex.com (enlace en el perfil) o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #ConstructedSpirits #StreetwearColombia #Sincelejo"
+  },
+  {
+   "type": "carrusel",
+   "title": "Carrusel Los 12",
+   "purpose": "Mostrar la colección completa para que cada quien escoja su número.",
+   "phase": "lanzamiento",
+   "day": "D0",
+   "format": "4:5, 1080x1350, 13 slides",
+   "channels": [
+    "instagram",
+    "facebook"
+   ],
+   "uses": "Slide 1: el muro de los 12 escudos. Slides 2 a 13: revelación con la estructura de la lámina v2 en 4:5 (espalda grande, frente, escudo en círculo con halo unido por la veta lima) + número, nombre y frase, sin rótulos técnicos; la veta pasa de un slide al siguiente a la misma altura. Lote local, 0 créditos.",
+   "copy": "Slide 1: set + 12 VIRTUDES / para llevar puestas. + DESLIZA Y ESCOGE LA TUYA. Slides 2-13: una lámina por diseño, con su sello lima y su número. Caption: 12 virtudes. ¿Cuál te construye a ti?\n01 Nadie firma por ti · 02 Subir es disciplina · 03 Ves lo que otros no ven · 04 La fuerza que no grita · 05 Soy de aquí · 06 En proceso, y está bien · 07 Mis límites los pongo yo · 08 Más fuerte por la cicatriz · 09 Nadie se construye solo · 10 Cuando decido, se nota · 11 Salta sin esperar permiso · 12 Voy por más.\nCada una va en la espalda de una camiseta negra, con su escudo en el pecho. Comenta el número de la tuya. Tallas y precio en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+  },
+  {
+   "type": "historia",
+   "title": "Historias del lanzamiento",
+   "purpose": "Llevar a la gente del reel a la tienda, con el chat como segunda vía.",
+   "phase": "lanzamiento",
+   "day": "D0",
+   "format": "9:16, 1080x1920",
+   "channels": [
+    "instagram",
+    "facebook",
+    "whatsapp"
+   ],
+   "uses": "Siete cuadros: HOY con el bloque partido y la espalda de 01; Reel 2 compartido; 08, 05 y 11 de cerca sobre su bloque con el escudo unido por la veta; colores (las tres de 08 sobre bloques escalonados); CÓMO COMPRAR con mini ficha. Lote local, 0 créditos.",
+   "copy": "1: HOY. + CONSTRUCTED SPIRITS · YA DISPONIBLE. 2: Reel 2. 3: MÁS FUERTE POR / la cicatriz. + encuesta ¿La llevarías? Sí / Ya la quiero. 4: SOY DE / aquí. 5: SALTA SIN / esperar permiso. 6: EN NEGRO / y tres colores más. + CADA DISEÑO TIENE LOS SUYOS. 7: CÓMO / comprar. 1. Escoge el número. 2. Escoge color y talla (S a XL) en toclex.com. 3. ¿Prefieres el chat? Escríbenos por WhatsApp y te mandamos el link de pago. Fijar en destacadas COMPRAR."
+  },
+  {
+   "type": "catalogo",
+   "title": "Catálogo de WhatsApp",
+   "purpose": "Que el chat tenga los 12 diseños listos para mandar y cerrar con link de pago de Wompi.",
+   "phase": "lanzamiento",
+   "day": "D0",
+   "format": "1:1, 1080x1080, 3 fotos por diseño",
+   "channels": [
+    "whatsapp"
+   ],
+   "uses": "Tres fotos 1:1 por diseño: 1) la ficha, que es la estructura de la lámina «Prenda» v2 (espalda, frente y escudo en círculo con halo, unidos por la veta que se vuelve lima) más el texto: número, nombre, frase, colores reales y tallas (ya armada: recursos/colecciones/constructed-spirits/campana/pruebas/ficha-v2/); 2) espalda con modelo; 3) camiseta de color. Lote local; el dueño las sube a WhatsApp Business. 0 créditos.",
+   "copy": "Ficha por diseño: [NN NOMBRE] · CONSTRUCTED SPIRITS. [Frase del diseño]. Diseño completo en la espalda y escudo en el pecho. Camiseta básica unisex con estampado DTF, en negro y [3 colores]. Tallas S a XL. Cómprala en toclex.com o pídela por aquí. Respuesta rápida 1: ¡Hola! Estos son los 12 diseños de CONSTRUCTED SPIRITS, nuestra primera colección: cada uno lleva una virtud. ¿Cuál te gustó? Dime el número. Respuesta rápida 2: Esa viene en negro y [3 colores], de la S a la XL. ¿Qué color y qué talla te mando? Respuesta rápida 3: Puedes comprarla en toclex.com o, si prefieres, te mando aquí el link de pago."
+  },
+  {
+   "type": "catalogo",
+   "title": "Marketplace y grupos de Facebook",
+   "purpose": "Llegar gratis a la gente que compra ropa por Facebook en Sincelejo, Sampués y la costa.",
+   "phase": "lanzamiento",
+   "day": "D+1",
+   "format": "1:1, 1080x1080, 4 fotos por diseño; grupos: carrusel Los 12",
+   "channels": [
+    "facebook"
+   ],
+   "uses": "Cuatro fotos 1:1 por diseño: la ficha v2 con texto, la espalda con modelo, el frente de cerca (el escudo se lee) y la camiseta de color; grupos: el carrusel Los 12. Lote local; el dueño publica. 0 créditos.",
+   "copy": "Título: Camiseta [NOMBRE] · CONSTRUCTED SPIRITS · TOCLEX. Descripción: Camiseta básica unisex con el diseño [NOMBRE] en la espalda y su escudo en el pecho. Estampado DTF. [Frase del diseño]. En negro y [3 colores]; tallas S a XL. Diseñada y hecha en Sucre por TOCLEX. Cómprala en toclex.com o escríbenos por aquí y te mandamos el link de pago. Grupos: ¡Hola! Somos TOCLEX, una marca de camisetas de Sucre. Sacamos CONSTRUCTED SPIRITS, nuestra primera colección: 12 camisetas, cada una con una virtud en la espalda (firmar lo tuyo, ser de aquí, saltar sin esperar permiso…), en negro y tres colores más. ¿Cuál es la tuya? Las 12 están en toclex.com, o escríbenos por WhatsApp."
+  },
+  {
+   "type": "lookbook",
+   "title": "Lookbook de la sesión",
+   "purpose": "Mostrar las camisetas puestas en la pareja, alternando frente y espalda, para que se vean como prenda real.",
+   "phase": "lanzamiento",
+   "day": "D+1",
+   "format": "4:5, 1080x1350, 10 fotos en Instagram y 12 en la página",
+   "channels": [
+    "instagram",
+    "facebook",
+    "web"
+   ],
+   "uses": "Portada: la imagen principal 4:5 a sangre, con la veta que se vuelve lima en el escudo. Fotos: se alternan las de cuerpo entero de la sesión con acercamientos (la camiseta se lee); 10 en redes y 12 en la página. Lote local, 0 créditos.",
+   "copy": "Portada: LO QUE TE CONSTRUYE, / llévalo puesto. + LOOKBOOK · CONSTRUCTED SPIRITS. Caption: Lo que te construye, llévalo puesto. Así se ven en la sesión: cada camiseta de CONSTRUCTED SPIRITS lleva una virtud en la espalda y su escudo en el pecho. ¿Cuál te llevas? Las 12 están en toclex.com, o pídela por WhatsApp. #TOCLEX #HazloTuyo #ConstructedSpirits"
+  },
+  {
+   "type": "reel",
+   "title": "Reel 3 · ¿Cuál te toca?",
+   "purpose": "Sacar comentarios, guardados y compartidos, que es lo que mueve el alcance orgánico de una cuenta que arranca.",
+   "phase": "lanzamiento",
+   "day": "D+2",
+   "format": "9:16, 1080x1920; portada 4:5 centrada",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ],
+   "uses": "Remotion: el muro de los 12 escudos baja como ruleta y frena; un golpe parte el sillar y sale la ficha v2 del diseño (la primera vez, 09). Sin voz, audio en tendencia. 0 créditos.",
+   "copy": "0-2 s: set; texto ¿CUÁL / TE TOCA? 2-14 s: las 12 láminas pasan rápido como ruleta y se van frenando; texto PAUSA / la pantalla. 14-17 s: se detiene en una (cambia en cada publicación); texto LA QUE TE TOCÓ / dice algo de ti. 17-20 s: logo; texto COMENTA / el número. + toclex.com. Caption: Pausa el video. La que te salió es la tuya.\nComenta el número y te contamos qué virtud lleva. Etiqueta con quién llevarías la 09.\nLas 12 están en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+  },
+  {
+   "type": "carrusel",
+   "title": "Carrusel por diseño (plantilla x12)",
+   "purpose": "Vender diseño por diseño en sostenimiento, uno por publicación.",
+   "phase": "sostenimiento",
+   "day": "D+3",
+   "format": "4:5, 1080x1350, 5 slides",
+   "channels": [
+    "instagram",
+    "facebook"
+   ],
+   "uses": "Cinco slides por diseño: 1 espalda de cerca sobre su bloque + frase; 2 frente de cerca + escudo en círculo con halo unido por la veta; 3 detalle del arte dentro de un fragmento + la línea del detalle; 4 sus tres camisetas de color sobre bloques escalonados; 5 cierre con su ficha. Lote local, 0 créditos.",
+   "copy": "1: frase del diseño. 2: ESCUDO EN / el pecho. 3: DETALLE + línea del detalle. 4: EN NEGRO Y / tres colores más. + los nombres. 5: CÓMPRALA EN / toclex.com + o escríbenos por WhatsApp. + CONSTRUCTED SPIRITS · TOCLEX · HAZLO TUYO. Caption: los de cada diseño (texts.captions)."
+  },
+  {
+   "type": "reel",
+   "title": "Reel 4 · Una virtud (plantilla x12)",
+   "purpose": "Contar un diseño en 12 segundos, alternando con su carrusel.",
+   "phase": "sostenimiento",
+   "day": "D+4",
+   "format": "9:16, 1080x1920; portada 4:5 centrada",
+   "channels": [
+    "instagram",
+    "tiktok",
+    "facebook"
+   ],
+   "uses": "Remotion, 12 s por diseño: el detalle en el fragmento se parte y queda el arte completo; empuje a la espalda de cerca; frente y escudo con la veta; sus tres colores aterrizan; ficha v2 y logo. Las 12 portadas que ya existen se quedan. 0 créditos.",
+   "copy": "0-2 s: detalle de la espalda, quieto; texto con la frase del diseño (ej.: MÁS FUERTE POR / la cicatriz.). 2-6 s: el arte se arma por capas sobre negro: halo cobalto, figura, título, chispa lima; texto con el nombre del diseño. 6-9 s: foto con modelo de espalda, zoom lento hacia atrás; frase del diseño en inglés, pequeña (la misma de la prenda). 9-10 s: foto de frente; texto ESCUDO / en el pecho. 10-12 s: lámina + logo; texto toclex.com. Portada 4:5: el arte del diseño + su frase + su nombre. Caption: el del diseño (ver captions)."
+  },
+  {
+   "type": "otro",
+   "title": "Los primeros en llevarla",
+   "purpose": "Prueba social y alcance gratis: los primeros compradores y la gente de aquí cuentan la colección por nosotros.",
+   "phase": "sostenimiento",
+   "day": "D+10",
+   "format": "Tarjeta 1:1, historias 9:16, post 4:5 y plantilla 9:16",
+   "channels": [
+    "instagram",
+    "facebook",
+    "whatsapp",
+    "tiktok"
+   ],
+   "uses": "Tarjeta 1:1 con la espalda de 01 en su bloque y el escudo con halo; historia 9:16 y post 4:5 de invitación con la foto en un marco de mármol; plantilla 9:16 con el marco vacío sobre un bloque para la foto real del cliente (con su permiso). Lote local, 0 créditos.",
+   "copy": "Tarjeta: GRACIAS POR / tu compra. Si te tomas una foto con tu camiseta y nos etiquetas en Instagram, TikTok o Facebook, te compartimos. HAZLO TUYO. Invitación: ¿YA TIENES LA TUYA? / Muéstranos. + ETIQUÉTANOS Y TE COMPARTIMOS. Con foto real: YA TIENE / la suya. + mención."
+  },
+  {
+   "type": "carrusel",
+   "title": "Del boceto a la prenda",
+   "purpose": "Mostrar el trabajo de diseño que hay detrás y separar a TOCLEX de la ropa genérica de catálogo.",
+   "phase": "sostenimiento",
+   "day": "D+7",
+   "format": "4:5, 1080x1350, 5 slides",
+   "channels": [
+    "instagram",
+    "facebook"
+   ],
+   "uses": "06 UNFINISHED: 1 el arte saliendo de un bloque real; 2 la idea + el escudo grande con halo; 3 el arte completo en un fragmento, sin rótulos; 4 espalda, frente y escudo con la veta; 5 frente de cerca + idea propia. Lote local, 0 créditos.",
+   "copy": "1: ASÍ NACE / un diseño. + UNFINISHED · DE LA IDEA A LA PRENDA. 2: LA IDEA: Una figura que todavía está saliendo del bloque, con las últimas letras sin terminar. + En proceso, y está bien. 5: ¿TIENES UNA / idea propia? La diseñamos contigo. Escríbenos por WhatsApp. HAZLO TUYO. Caption: Así nace un diseño de TOCLEX: idea, dibujo y camiseta. UNFINISHED pasó por todo esto antes de llegar a la espalda de quien la lleva. En proceso, y está bien. ¿Tienes una idea propia? La diseñamos contigo. Escríbenos por WhatsApp. HAZLO TUYO. #TOCLEX #HazloTuyo #ConstructedSpirits"
+  }
+ ],
+ "texts": {
+  "headline": "Lo que te construye, llévalo puesto.",
+  "description": "CONSTRUCTED SPIRITS es la primera colección de TOCLEX: 12 camisetas y cada una lleva en la espalda una virtud de las que construyen a una persona, desde firmar lo tuyo y no olvidar de dónde vienes hasta levantarte después de un golpe y saltar sin esperar permiso. En el pecho, su escudo. En negro y tres colores más, tallas S a XL. Estampado DTF, diseñadas y hechas en Sucre, Colombia.",
+  "cta": "Cómprala en toclex.com. ¿Prefieres el chat? Escríbenos por WhatsApp y te mandamos el link de pago.",
+  "hashtags": [
+   "#TOCLEX",
+   "#HazloTuyo",
+   "#ConstructedSpirits",
+   "#StreetwearColombia",
+   "#HechoEnColombia",
+   "#Sincelejo",
+   "#Sampues",
+   "#Sucre"
+  ],
+  "captions": [
+   {
+    "design": "01 THE SIGNATURE",
+    "text": "Nadie firma por ti.\nTHE SIGNATURE: una mano escribe el título y la tinta todavía corre. Para quien hace las cosas a su manera.\nEn negro, blanco, beige y vinotinto. Cómprala en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "02 ASCEND",
+    "text": "Subir es disciplina.\nASCEND: tres bloques, uno encima del otro, hasta llegar arriba. Para quien sabe que nadie sube de un salto.\nEn negro, blanco, azul marino y beige. Está en toclex.com o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "03 THE WATCHER",
+    "text": "Ves lo que otros no ven.\nTHE WATCHER: un farol que alumbra solo una parte del título. Para quien se fija en los detalles.\nComenta 03 si es la tuya. En negro, blanco, beige y vinotinto, en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "04 THE GUARDIAN",
+    "text": "La fuerza que no grita.\nTHE GUARDIAN cubre una llama con el manto para que el viento no la apague. Para quien cuida a los suyos sin hacer ruido.\nCómprala en toclex.com o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "05 ROOTED",
+    "text": "Soy de aquí.\nROOTED: las piernas se vuelven raíces de ceiba y abrazan las letras. Diseñada en Sucre, para quien no olvida de dónde viene.\nEn negro, blanco, azul marino y beige. En toclex.com, o escríbenos y te mandamos el link de pago.\n#TOCLEX #HazloTuyo #ConstructedSpirits #Sucre"
+   },
+   {
+    "design": "06 UNFINISHED",
+    "text": "En proceso, y está bien.\nUNFINISHED: la figura sale del bloque con las últimas letras sin terminar. Para quien sigue creciendo y no lo esconde.\nGuárdala para cuando te decidas. Está en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "07 BOUNDARY",
+    "text": "Mis límites los pongo yo.\nBOUNDARY: el título es un muro y una mano lo sostiene; el caos se queda del otro lado.\n¿Conoces a alguien que necesite esta? Etiqueta a esa persona. La encuentras en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "08 MENDED",
+    "text": "Más fuerte por la cicatriz.\nMENDED: rota y reparada con costuras lima. Lo que pasaste también se lleva con orgullo.\nEn negro, blanco, azul marino y beige. Cómprala en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "09 KINDRED",
+    "text": "Nadie se construye solo.\nKINDRED: dos figuras espalda con espalda, unidas por una cinta. Para llevarla con tu parcero, tu pareja o tu hermana.\nPide las dos por WhatsApp, cada una en su color, o cómpralas en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "10 SIGNAL",
+    "text": "Cuando decido, se nota.\nSIGNAL parte la palabra en dos y levanta una bengala, la única luz de la escena.\nComenta 10 si ya decidiste. Está en toclex.com.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "11 LEAP",
+    "text": "Salta sin esperar permiso.\nLEAP: salta mientras la base se agrieta bajo sus pies. Para quien no se queda esperando el momento perfecto.\nEn negro, blanco, beige y vinotinto. Cómprala en toclex.com o pídela por WhatsApp.\n#TOCLEX #HazloTuyo #ConstructedSpirits"
+   },
+   {
+    "design": "12 HORIZON",
+    "text": "Voy por más.\nHORIZON: de espaldas frente al sol, con los Montes de María al fondo. Para quien tiene la meta lejos y sabe a dónde va.\nHecha en Sucre. En toclex.com o por WhatsApp.\n#TOCLEX #HazloTuyo #ConstructedSpirits #HechoEnColombia"
+   }
+  ]
+ },
+ "calendar": [
+  {
+   "day": "D-3",
+   "channel": "instagram",
+   "piece": "Teaser 2 · La luz"
+  },
+  {
+   "day": "D-3",
+   "channel": "facebook",
+   "piece": "Teaser 2 · La luz"
+  },
+  {
+   "day": "D-3",
+   "channel": "whatsapp",
+   "piece": "Teaser 2 · La luz"
+  },
+  {
+   "day": "D-2",
+   "channel": "whatsapp",
+   "piece": "Teaser 1 · La grieta"
+  },
+  {
+   "day": "D-2",
+   "channel": "instagram",
+   "piece": "Reel 1 · Teaser"
+  },
+  {
+   "day": "D-2",
+   "channel": "tiktok",
+   "piece": "Reel 1 · Teaser"
+  },
+  {
+   "day": "D-2",
+   "channel": "facebook",
+   "piece": "Reel 1 · Teaser"
+  },
+  {
+   "day": "D-1",
+   "channel": "instagram",
+   "piece": "Historias de cuenta regresiva"
+  },
+  {
+   "day": "D-1",
+   "channel": "facebook",
+   "piece": "Historias de cuenta regresiva"
+  },
+  {
+   "day": "D-1",
+   "channel": "whatsapp",
+   "piece": "Historias de cuenta regresiva"
+  },
+  {
+   "day": "D0",
+   "channel": "web",
+   "piece": "Portada web de la colección"
+  },
+  {
+   "day": "D0",
+   "channel": "instagram",
+   "piece": "Reel 2 · Lanzamiento"
+  },
+  {
+   "day": "D0",
+   "channel": "tiktok",
+   "piece": "Reel 2 · Lanzamiento"
+  },
+  {
+   "day": "D0",
+   "channel": "facebook",
+   "piece": "Reel 2 · Lanzamiento"
+  },
+  {
+   "day": "D0",
+   "channel": "instagram",
+   "piece": "Carrusel Los 12"
+  },
+  {
+   "day": "D0",
+   "channel": "facebook",
+   "piece": "Carrusel Los 12"
+  },
+  {
+   "day": "D0",
+   "channel": "instagram",
+   "piece": "Historias del lanzamiento"
+  },
+  {
+   "day": "D0",
+   "channel": "facebook",
+   "piece": "Historias del lanzamiento"
+  },
+  {
+   "day": "D0",
+   "channel": "whatsapp",
+   "piece": "Historias del lanzamiento"
+  },
+  {
+   "day": "D0",
+   "channel": "whatsapp",
+   "piece": "Catálogo de WhatsApp"
+  },
+  {
+   "day": "D+1",
+   "channel": "facebook",
+   "piece": "Marketplace y grupos de Facebook"
+  },
+  {
+   "day": "D+1",
+   "channel": "instagram",
+   "piece": "Lookbook de la sesión"
+  },
+  {
+   "day": "D+1",
+   "channel": "facebook",
+   "piece": "Lookbook de la sesión"
+  },
+  {
+   "day": "D+1",
+   "channel": "web",
+   "piece": "Lookbook de la sesión"
+  },
+  {
+   "day": "D+2",
+   "channel": "instagram",
+   "piece": "Reel 3 · ¿Cuál te toca?"
+  },
+  {
+   "day": "D+2",
+   "channel": "tiktok",
+   "piece": "Reel 3 · ¿Cuál te toca?"
+  },
+  {
+   "day": "D+2",
+   "channel": "facebook",
+   "piece": "Reel 3 · ¿Cuál te toca?"
+  },
+  {
+   "day": "D+3",
+   "channel": "instagram",
+   "piece": "Carrusel por diseño (plantilla x12)"
+  },
+  {
+   "day": "D+3",
+   "channel": "facebook",
+   "piece": "Carrusel por diseño (plantilla x12)"
+  },
+  {
+   "day": "D+4",
+   "channel": "instagram",
+   "piece": "Reel 4 · Una virtud (plantilla x12)"
+  },
+  {
+   "day": "D+4",
+   "channel": "tiktok",
+   "piece": "Reel 4 · Una virtud (plantilla x12)"
+  },
+  {
+   "day": "D+4",
+   "channel": "facebook",
+   "piece": "Reel 4 · Una virtud (plantilla x12)"
+  },
+  {
+   "day": "D+7",
+   "channel": "instagram",
+   "piece": "Del boceto a la prenda"
+  },
+  {
+   "day": "D+7",
+   "channel": "facebook",
+   "piece": "Del boceto a la prenda"
+  },
+  {
+   "day": "D+8",
+   "channel": "facebook",
+   "piece": "Marketplace y grupos de Facebook"
+  },
+  {
+   "day": "D+10",
+   "channel": "instagram",
+   "piece": "Los primeros en llevarla"
+  },
+  {
+   "day": "D+10",
+   "channel": "facebook",
+   "piece": "Los primeros en llevarla"
+  },
+  {
+   "day": "D+10",
+   "channel": "whatsapp",
+   "piece": "Los primeros en llevarla"
+  },
+  {
+   "day": "D+10",
+   "channel": "tiktok",
+   "piece": "Los primeros en llevarla"
+  },
+  {
+   "day": "D+14",
+   "channel": "whatsapp",
+   "piece": "Catálogo de WhatsApp"
+  }
+ ],
+ "measure": [
+  "Expectativa: alcance, seguidores nuevos y mensajes al WhatsApp (meta orientativa: 30 a 50 contactos en la lista antes del D0). Si no crecen, cambiar el teaser por la espalda de LEAP de cerca y probar otro audio en tendencia en TikTok.",
+  "Lanzamiento: visitas y compras en toclex.com, mensajes a WhatsApp, guardados del Reel 2 y votos de la encuesta gente / tierra / ganas. Si hay alcance y no hay clics, fijar la historia CÓMO COMPRAR, poner toclex.com en la primera línea del caption y responder cada comentario con el enlace.",
+  "Facebook: mensajes de Marketplace y de grupos por diseño. Si un grupo no responde, cambiarlo por otro local; renovar Marketplace cada sábado poniendo de primera la foto de color.",
+  "Sostenimiento: guardados y compartidos por diseño, ventas por diseño y por color, preguntas repetidas. Adelantar en la serie los 3 o 4 que más se guardan; si un color vende más, ponerlo primero en sus fotos; las preguntas repetidas van a la destacada COLORES Y TALLAS.",
+  "Todo: ventas por diseño, color, talla y canal (preguntar «¿por dónde nos viste?» y anotar si fue carrito o link de Wompi). Mover el esfuerzo al canal que vende y ajustar la hora con las estadísticas de la primera semana."
+ ],
+ "questions": [
+  "¿Se publica el precio ($45.000) en el catálogo de WhatsApp, Marketplace y el carrusel Los 12? Hoy las piezas solo dicen colores y tallas.",
+  "¿Los 12 productos tendrán existencias o venta bajo pedido a más tardar el lunes 11 de enero? Hoy tienen existencias en 0. Si es bajo pedido, ¿qué tiempo de entrega se puede decir en el chat? Si no se llega: plan B, viernes 29 de enero, sin rehacer piezas.",
+  "¿Qué ciudad aparece en Marketplace (Sincelejo o Sampués) y hay envíos a otras ciudades? Ningún texto lo promete hasta que lo digas.",
+  "Opcional (fase 2): ¿se autorizan tres clips de 3 s de la pareja en movimiento para el Reel 2 (≈ 4.600 créditos con la promo de mitad de precio, ≈ 9.200 sin ella)? No hace falta para lanzar."
+ ],
+ "style": {
+  "headingFont": "Barlow Condensed",
+  "accentFont": "Source Serif 4",
+  "headingCase": "upper",
+  "paper": "#B8B1A7",
+  "ink": "#1E1E1E",
+  "accent": "#3A62F0",
+  "mark": "#ACCF4D",
+  "panel": "#141414",
+  "markShape": "dot",
+  "background": "set",
+  "align": "left",
+  "notes": "Firma de la colección: la veta de mármol grafito que pasa por detrás de las fotos y se vuelve lima al llegar al escudo, al número o al CTA; el escudo completo en su círculo de tela con el halo de semitono cobalto, unido al pecho por la veta; el bloque de yeso del set como pedestal bajo la foto; lascas que tocan el borde de donde salen. Recortes de detalle (del PNG de la espalda): la mano con la pluma (01), los tres bloques (02), el farol y su halo (03), las manos con la llama (04), las raíces (05), el cincel y el bloque (06), la mano contra el muro (07), el rostro con la costura lima (08), la cinta (09), la bengala (10), la base que se agrieta (11), los Montes de María y el sol (12). Texto grafito sobre el papel gris piedra, alineado a la izquierda; nada de crema sobre gris; sin rótulos técnicos."
+ }
+}

@@ -107,12 +107,12 @@ Remotion. Tomas y textos en `TEXTOS-Y-GUIONES.md` §6.
 | 6 | `SET` | CÓMO COMPRAR (3 pasos, ver textos) + sticker de enlace |
 
 ### 9. Catálogo de WhatsApp (1:1, 1080×1080)
-- Foto 1 por diseño: `LAM(NN)` sobre papel `#D8C3A5`, encajada entera (no recortada) en 1080×1080.
+- Foto 1 por diseño: la **ficha** 1:1 (la estructura de la lámina con texto): espalda grande a la izquierda, frente con modelo a la derecha y el escudo en su planeta unido al pecho por la órbita; arriba nombre del diseño y su frase; abajo colores, «CAMISETA UNISEX · TALLAS S A XL», logo y HAZLO TUYO (del Slogan de Configuración). La genera `piezas-fuente/build.py` (`ficha`). Ajuste 2026-12-29: antes decía «la lámina encajada».
 - Foto 2: `MOD-E(NN)` recortada a 1:1 centrada en la espalda (foco vertical 30 %).
 - Foto 3: una `COLOR(NN, …, espalda)` (el primer color no blanco del diseño; en 05, vinotinto) recortada a 1:1.
 
 ### 10. Marketplace y grupos de Facebook
-- Por diseño, 4 fotos 1:1: `LAM(NN)` (como el catálogo), `MOD-E(NN)`, `MOD-F(NN)` y una `COLOR(NN, …, espalda)`, con `LOGO` claro abajo a la derecha en las fotos de modelo. En la app: plantilla Marketplace.
+- Por diseño, 4 fotos 1:1: la ficha (como el catálogo), `MOD-E(NN)`, `MOD-F(NN)` recortada a **una sola persona** (nadie cortado en el borde) y una `COLOR(NN, …, espalda)`, con `LOGO` **claro** abajo a la derecha en las fotos de modelo (sobre camiseta negra el logo oscuro no se ve). En la app: plantilla Marketplace.
 - Grupos: el carrusel Los 12 tal cual.
 - Renovación semanal: se cambia la foto 1 por la de color o la de modelo.
 

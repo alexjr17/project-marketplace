@@ -1,0 +1,988 @@
+{
+  "pieces": [
+    {
+      "title": "Teaser 1 · La grieta",
+      "assets": [
+        {
+          "file": "teaser-1-la-grieta/01-teaser.jpg",
+          "label": "Post 4:5 · ¿QUÉ TE construye a ti? (rostro de MENDED; la costura lima sale de la piedra)"
+        },
+        {
+          "file": "teaser-1-la-grieta/02-estado-whatsapp.jpg",
+          "label": "Estado de WhatsApp 9:16 · FALTAN 2 DÍAS · ESCRÍBENOS Y TE AVISAMOS"
+        }
+      ]
+    },
+    {
+      "title": "Reel 1 · Teaser",
+      "assets": [
+        {
+          "file": "reel-1-teaser/01-teaser.mp4",
+          "label": "Reel 9:16 · 12 s · el bloque se parte y aparece la colección · sin voz"
+        },
+        {
+          "file": "reel-1-teaser/01-teaser-portada.jpg",
+          "label": "Portada 4:5 · ¿QUÉ TE construye a ti? · FALTAN 2 DÍAS"
+        }
+      ]
+    },
+    {
+      "title": "Teaser 2 · La luz",
+      "assets": [
+        {
+          "file": "teaser-2-la-luz/01-teaser.jpg",
+          "label": "Post 4:5 · VES LO QUE otros no ven. (el farol de THE WATCHER; su luz se sale de la piedra)"
+        },
+        {
+          "file": "teaser-2-la-luz/02-estado-whatsapp.jpg",
+          "label": "Estado de WhatsApp 9:16 · FALTAN 3 DÍAS · ESCRÍBENOS Y TE AVISAMOS"
+        }
+      ]
+    },
+    {
+      "title": "Historias de cuenta regresiva",
+      "assets": [
+        {
+          "file": "historias-de-cuenta-regresiva/01-manana.jpg",
+          "label": "Historia 1 · MAÑANA. (el recuadro marca dónde va el sticker de cuenta regresiva)"
+        },
+        {
+          "file": "historias-de-cuenta-regresiva/02-pedestal.jpg",
+          "label": "Historia 2 · MAÑANA SALEN las 12. (los 12 escudos en su muro)"
+        },
+        {
+          "file": "historias-de-cuenta-regresiva/03-preguntas.jpg",
+          "label": "Historia 3 · ¿QUÉ TE construye a ti? (KINDRED, ROOTED, LEAP; el recuadro es para la encuesta Mi gente · Mi tierra · Mis ganas)"
+        },
+        {
+          "file": "historias-de-cuenta-regresiva/04-estado-whatsapp.jpg",
+          "label": "Estado de WhatsApp · MAÑANA sale."
+        }
+      ]
+    },
+    {
+      "title": "Portada web de la colección",
+      "assets": [
+        {
+          "file": "portada-web-de-la-coleccion/01-portada-16x9.jpg",
+          "label": "Banner web 16:9 · imagen principal sin texto (la tienda pone nombre y botón)"
+        },
+        {
+          "file": "portada-web-de-la-coleccion/02-portada-movil-4x5.jpg",
+          "label": "Recorte móvil 4:5 · 1080×1350, sin texto"
+        }
+      ]
+    },
+    {
+      "title": "Reel 2 · Lanzamiento",
+      "assets": [
+        {
+          "file": "reel-2-lanzamiento/01-lanzamiento.mp4",
+          "label": "Reel 9:16 · 25 s · las 12 espaldas de cerca y los colores · sin voz"
+        },
+        {
+          "file": "reel-2-lanzamiento/01-lanzamiento-portada.jpg",
+          "label": "Portada 4:5 · LO QUE TE CONSTRUYE, llévalo puesto."
+        }
+      ]
+    },
+    {
+      "title": "Carrusel Los 12",
+      "assets": [
+        {
+          "file": "carrusel-los-12/01-portada.jpg",
+          "label": "Slide 1 · Portada: los 12 escudos + ¿QUÉ TE construye a ti?"
+        },
+        {
+          "file": "carrusel-los-12/02-the-signature.jpg",
+          "label": "Slide 2 · 01 THE SIGNATURE · Nadie firma por ti."
+        },
+        {
+          "file": "carrusel-los-12/03-ascend.jpg",
+          "label": "Slide 3 · 02 ASCEND · Subir es disciplina."
+        },
+        {
+          "file": "carrusel-los-12/04-the-watcher.jpg",
+          "label": "Slide 4 · 03 THE WATCHER · Ves lo que otros no ven."
+        },
+        {
+          "file": "carrusel-los-12/05-the-guardian.jpg",
+          "label": "Slide 5 · 04 THE GUARDIAN · La fuerza que no grita."
+        },
+        {
+          "file": "carrusel-los-12/06-rooted.jpg",
+          "label": "Slide 6 · 05 ROOTED · Soy de aquí."
+        },
+        {
+          "file": "carrusel-los-12/07-unfinished.jpg",
+          "label": "Slide 7 · 06 UNFINISHED · En proceso, y está bien."
+        },
+        {
+          "file": "carrusel-los-12/08-boundary.jpg",
+          "label": "Slide 8 · 07 BOUNDARY · Mis límites los pongo yo."
+        },
+        {
+          "file": "carrusel-los-12/09-mended.jpg",
+          "label": "Slide 9 · 08 MENDED · Más fuerte por la cicatriz."
+        },
+        {
+          "file": "carrusel-los-12/10-kindred.jpg",
+          "label": "Slide 10 · 09 KINDRED · Nadie se construye solo."
+        },
+        {
+          "file": "carrusel-los-12/11-signal.jpg",
+          "label": "Slide 11 · 10 SIGNAL · Cuando decido, se nota."
+        },
+        {
+          "file": "carrusel-los-12/12-leap.jpg",
+          "label": "Slide 12 · 11 LEAP · Salta sin esperar permiso."
+        },
+        {
+          "file": "carrusel-los-12/13-horizon.jpg",
+          "label": "Slide 13 · 12 HORIZON · Voy por más."
+        }
+      ]
+    },
+    {
+      "title": "Historias del lanzamiento",
+      "assets": [
+        {
+          "file": "historias-del-lanzamiento/01-hoy.jpg",
+          "label": "Historia 1 · HOY. (el bloque se parte y sale THE SIGNATURE)"
+        },
+        {
+          "file": "historias-del-lanzamiento/02-mended.jpg",
+          "label": "Historia 3 · MENDED de espalda (espacio arriba de la foto para la encuesta ¿La llevarías?)"
+        },
+        {
+          "file": "historias-del-lanzamiento/03-rooted.jpg",
+          "label": "Historia 4 · ROOTED de espalda"
+        },
+        {
+          "file": "historias-del-lanzamiento/04-leap.jpg",
+          "label": "Historia 5 · LEAP de espalda (mención: etiqueta a quien salta sin esperar permiso)"
+        },
+        {
+          "file": "historias-del-lanzamiento/05-colores.jpg",
+          "label": "Historia 6 · EN NEGRO y tres colores más (MENDED en azul marino, blanco y beige)"
+        },
+        {
+          "file": "historias-del-lanzamiento/06-como-comprar.jpg",
+          "label": "Historia 7 · CÓMO comprar (sticker de enlace a toclex.com; fijar en destacadas COMPRAR)"
+        }
+      ]
+    },
+    {
+      "title": "Catálogo de WhatsApp",
+      "assets": [
+        {
+          "file": "catalogo-de-whatsapp/01-the-signature-1-ficha.jpg",
+          "label": "THE SIGNATURE · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/01-the-signature-2-espalda.jpg",
+          "label": "THE SIGNATURE · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/01-the-signature-3-vinotinto.jpg",
+          "label": "THE SIGNATURE · 3 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/02-ascend-1-ficha.jpg",
+          "label": "ASCEND · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/02-ascend-2-espalda.jpg",
+          "label": "ASCEND · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/02-ascend-3-azul-marino.jpg",
+          "label": "ASCEND · 3 camiseta azul marino 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/03-the-watcher-1-ficha.jpg",
+          "label": "THE WATCHER · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/03-the-watcher-2-espalda.jpg",
+          "label": "THE WATCHER · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/03-the-watcher-3-vinotinto.jpg",
+          "label": "THE WATCHER · 3 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/04-the-guardian-1-ficha.jpg",
+          "label": "THE GUARDIAN · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/04-the-guardian-2-espalda.jpg",
+          "label": "THE GUARDIAN · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/04-the-guardian-3-vinotinto.jpg",
+          "label": "THE GUARDIAN · 3 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/05-rooted-1-ficha.jpg",
+          "label": "ROOTED · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/05-rooted-2-espalda.jpg",
+          "label": "ROOTED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/05-rooted-3-azul-marino.jpg",
+          "label": "ROOTED · 3 camiseta azul marino 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/06-unfinished-1-ficha.jpg",
+          "label": "UNFINISHED · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/06-unfinished-2-espalda.jpg",
+          "label": "UNFINISHED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/06-unfinished-3-azul-marino.jpg",
+          "label": "UNFINISHED · 3 camiseta azul marino 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/07-boundary-1-ficha.jpg",
+          "label": "BOUNDARY · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/07-boundary-2-espalda.jpg",
+          "label": "BOUNDARY · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/07-boundary-3-azul-marino.jpg",
+          "label": "BOUNDARY · 3 camiseta azul marino 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/08-mended-1-ficha.jpg",
+          "label": "MENDED · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/08-mended-2-espalda.jpg",
+          "label": "MENDED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/08-mended-3-azul-marino.jpg",
+          "label": "MENDED · 3 camiseta azul marino 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/09-kindred-1-ficha.jpg",
+          "label": "KINDRED · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/09-kindred-2-espalda.jpg",
+          "label": "KINDRED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/09-kindred-3-azul-marino.jpg",
+          "label": "KINDRED · 3 camiseta azul marino 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/10-signal-1-ficha.jpg",
+          "label": "SIGNAL · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/10-signal-2-espalda.jpg",
+          "label": "SIGNAL · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/10-signal-3-vinotinto.jpg",
+          "label": "SIGNAL · 3 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/11-leap-1-ficha.jpg",
+          "label": "LEAP · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/11-leap-2-espalda.jpg",
+          "label": "LEAP · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/11-leap-3-vinotinto.jpg",
+          "label": "LEAP · 3 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/12-horizon-1-ficha.jpg",
+          "label": "HORIZON · 1 ficha 1:1 (lámina con texto)"
+        },
+        {
+          "file": "catalogo-de-whatsapp/12-horizon-2-espalda.jpg",
+          "label": "HORIZON · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "catalogo-de-whatsapp/12-horizon-3-vinotinto.jpg",
+          "label": "HORIZON · 3 camiseta vinotinto 1:1"
+        }
+      ]
+    },
+    {
+      "title": "Marketplace y grupos de Facebook",
+      "assets": [
+        {
+          "file": "marketplace-y-grupos-de-facebook/01-the-signature-1-ficha.jpg",
+          "label": "THE SIGNATURE · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/01-the-signature-2-espalda.jpg",
+          "label": "THE SIGNATURE · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/01-the-signature-3-frente.jpg",
+          "label": "THE SIGNATURE · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/01-the-signature-4-vinotinto.jpg",
+          "label": "THE SIGNATURE · 4 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/02-ascend-1-ficha.jpg",
+          "label": "ASCEND · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/02-ascend-2-espalda.jpg",
+          "label": "ASCEND · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/02-ascend-3-frente.jpg",
+          "label": "ASCEND · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/02-ascend-4-azul-marino.jpg",
+          "label": "ASCEND · 4 camiseta azul marino 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/03-the-watcher-1-ficha.jpg",
+          "label": "THE WATCHER · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/03-the-watcher-2-espalda.jpg",
+          "label": "THE WATCHER · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/03-the-watcher-3-frente.jpg",
+          "label": "THE WATCHER · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/03-the-watcher-4-vinotinto.jpg",
+          "label": "THE WATCHER · 4 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/04-the-guardian-1-ficha.jpg",
+          "label": "THE GUARDIAN · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/04-the-guardian-2-espalda.jpg",
+          "label": "THE GUARDIAN · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/04-the-guardian-3-frente.jpg",
+          "label": "THE GUARDIAN · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/04-the-guardian-4-vinotinto.jpg",
+          "label": "THE GUARDIAN · 4 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/05-rooted-1-ficha.jpg",
+          "label": "ROOTED · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/05-rooted-2-espalda.jpg",
+          "label": "ROOTED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/05-rooted-3-frente.jpg",
+          "label": "ROOTED · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/05-rooted-4-azul-marino.jpg",
+          "label": "ROOTED · 4 camiseta azul marino 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/06-unfinished-1-ficha.jpg",
+          "label": "UNFINISHED · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/06-unfinished-2-espalda.jpg",
+          "label": "UNFINISHED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/06-unfinished-3-frente.jpg",
+          "label": "UNFINISHED · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/06-unfinished-4-azul-marino.jpg",
+          "label": "UNFINISHED · 4 camiseta azul marino 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/07-boundary-1-ficha.jpg",
+          "label": "BOUNDARY · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/07-boundary-2-espalda.jpg",
+          "label": "BOUNDARY · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/07-boundary-3-frente.jpg",
+          "label": "BOUNDARY · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/07-boundary-4-azul-marino.jpg",
+          "label": "BOUNDARY · 4 camiseta azul marino 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/08-mended-1-ficha.jpg",
+          "label": "MENDED · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/08-mended-2-espalda.jpg",
+          "label": "MENDED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/08-mended-3-frente.jpg",
+          "label": "MENDED · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/08-mended-4-azul-marino.jpg",
+          "label": "MENDED · 4 camiseta azul marino 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/09-kindred-1-ficha.jpg",
+          "label": "KINDRED · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/09-kindred-2-espalda.jpg",
+          "label": "KINDRED · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/09-kindred-3-frente.jpg",
+          "label": "KINDRED · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/09-kindred-4-azul-marino.jpg",
+          "label": "KINDRED · 4 camiseta azul marino 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/10-signal-1-ficha.jpg",
+          "label": "SIGNAL · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/10-signal-2-espalda.jpg",
+          "label": "SIGNAL · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/10-signal-3-frente.jpg",
+          "label": "SIGNAL · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/10-signal-4-vinotinto.jpg",
+          "label": "SIGNAL · 4 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/11-leap-1-ficha.jpg",
+          "label": "LEAP · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/11-leap-2-espalda.jpg",
+          "label": "LEAP · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/11-leap-3-frente.jpg",
+          "label": "LEAP · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/11-leap-4-vinotinto.jpg",
+          "label": "LEAP · 4 camiseta vinotinto 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/12-horizon-1-ficha.jpg",
+          "label": "HORIZON · 1 ficha 1:1 (foto principal)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/12-horizon-2-espalda.jpg",
+          "label": "HORIZON · 2 espalda con modelo 1:1"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/12-horizon-3-frente.jpg",
+          "label": "HORIZON · 3 frente de cerca 1:1 (escudo en el pecho)"
+        },
+        {
+          "file": "marketplace-y-grupos-de-facebook/12-horizon-4-vinotinto.jpg",
+          "label": "HORIZON · 4 camiseta vinotinto 1:1"
+        }
+      ]
+    },
+    {
+      "title": "Lookbook de la sesión",
+      "assets": [
+        {
+          "file": "lookbook-de-la-sesion/00-portada.jpg",
+          "label": "Portada en redes · LO QUE TE CONSTRUYE, llévalo puesto. (reemplaza la foto 1 en Instagram y Facebook)"
+        },
+        {
+          "file": "lookbook-de-la-sesion/01-the-signature-espalda-entero.jpg",
+          "label": "Foto 1 · THE SIGNATURE espalda, entero"
+        },
+        {
+          "file": "lookbook-de-la-sesion/02-the-signature-espalda-cerca.jpg",
+          "label": "Foto 2 · THE SIGNATURE espalda, de cerca"
+        },
+        {
+          "file": "lookbook-de-la-sesion/03-ascend-frente-entero.jpg",
+          "label": "Foto 3 · ASCEND frente, entero"
+        },
+        {
+          "file": "lookbook-de-la-sesion/04-leap-espalda-cerca.jpg",
+          "label": "Foto 4 · LEAP espalda, de cerca"
+        },
+        {
+          "file": "lookbook-de-la-sesion/05-rooted-frente-cerca.jpg",
+          "label": "Foto 5 · ROOTED frente, de cerca"
+        },
+        {
+          "file": "lookbook-de-la-sesion/06-mended-espalda-entero.jpg",
+          "label": "Foto 6 · MENDED espalda, entero"
+        },
+        {
+          "file": "lookbook-de-la-sesion/07-unfinished-frente-entero.jpg",
+          "label": "Foto 7 · UNFINISHED frente, entero"
+        },
+        {
+          "file": "lookbook-de-la-sesion/08-kindred-espalda-cerca.jpg",
+          "label": "Foto 8 · KINDRED espalda, de cerca"
+        },
+        {
+          "file": "lookbook-de-la-sesion/09-the-guardian-frente-entero.jpg",
+          "label": "Foto 9 · THE GUARDIAN frente, entero"
+        },
+        {
+          "file": "lookbook-de-la-sesion/10-horizon-espalda-entero.jpg",
+          "label": "Foto 10 · HORIZON espalda, entero (cierre en redes)"
+        },
+        {
+          "file": "lookbook-de-la-sesion/11-boundary-espalda-cerca.jpg",
+          "label": "Foto 11 · BOUNDARY espalda, de cerca (solo en la página)"
+        },
+        {
+          "file": "lookbook-de-la-sesion/12-the-watcher-espalda-cerca.jpg",
+          "label": "Foto 12 · THE WATCHER espalda, de cerca (solo en la página)"
+        },
+        {
+          "file": "lookbook-de-la-sesion/13-signal-espalda-cerca.jpg",
+          "label": "Foto 13 · SIGNAL espalda, de cerca (solo en la página)"
+        }
+      ]
+    },
+    {
+      "title": "Reel 3 · ¿Cuál te toca?",
+      "assets": [
+        {
+          "file": "reel-3-cual-te-toca/01-cual-te-toca.mp4",
+          "label": "Reel 9:16 · 20 s · el muro de los 12 se detiene en uno · sin voz"
+        },
+        {
+          "file": "reel-3-cual-te-toca/01-cual-te-toca-portada.jpg",
+          "label": "Portada 4:5 · ¿CUÁL te toca?"
+        }
+      ]
+    },
+    {
+      "title": "Carrusel por diseño (plantilla x12)",
+      "assets": [
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/01-espalda.jpg",
+          "label": "THE SIGNATURE · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/02-frente.jpg",
+          "label": "THE SIGNATURE · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/03-detalle.jpg",
+          "label": "THE SIGNATURE · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/04-colores.jpg",
+          "label": "THE SIGNATURE · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/01-the-signature/05-cierre.jpg",
+          "label": "THE SIGNATURE · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/02-ascend/01-espalda.jpg",
+          "label": "ASCEND · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/02-ascend/02-frente.jpg",
+          "label": "ASCEND · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/02-ascend/03-detalle.jpg",
+          "label": "ASCEND · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/02-ascend/04-colores.jpg",
+          "label": "ASCEND · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/02-ascend/05-cierre.jpg",
+          "label": "ASCEND · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/01-espalda.jpg",
+          "label": "THE WATCHER · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/02-frente.jpg",
+          "label": "THE WATCHER · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/03-detalle.jpg",
+          "label": "THE WATCHER · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/04-colores.jpg",
+          "label": "THE WATCHER · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/03-the-watcher/05-cierre.jpg",
+          "label": "THE WATCHER · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/01-espalda.jpg",
+          "label": "THE GUARDIAN · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/02-frente.jpg",
+          "label": "THE GUARDIAN · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/03-detalle.jpg",
+          "label": "THE GUARDIAN · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/04-colores.jpg",
+          "label": "THE GUARDIAN · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/04-the-guardian/05-cierre.jpg",
+          "label": "THE GUARDIAN · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/05-rooted/01-espalda.jpg",
+          "label": "ROOTED · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/05-rooted/02-frente.jpg",
+          "label": "ROOTED · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/05-rooted/03-detalle.jpg",
+          "label": "ROOTED · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/05-rooted/04-colores.jpg",
+          "label": "ROOTED · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/05-rooted/05-cierre.jpg",
+          "label": "ROOTED · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/01-espalda.jpg",
+          "label": "UNFINISHED · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/02-frente.jpg",
+          "label": "UNFINISHED · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/03-detalle.jpg",
+          "label": "UNFINISHED · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/04-colores.jpg",
+          "label": "UNFINISHED · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/06-unfinished/05-cierre.jpg",
+          "label": "UNFINISHED · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/07-boundary/01-espalda.jpg",
+          "label": "BOUNDARY · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/07-boundary/02-frente.jpg",
+          "label": "BOUNDARY · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/07-boundary/03-detalle.jpg",
+          "label": "BOUNDARY · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/07-boundary/04-colores.jpg",
+          "label": "BOUNDARY · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/07-boundary/05-cierre.jpg",
+          "label": "BOUNDARY · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/08-mended/01-espalda.jpg",
+          "label": "MENDED · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/08-mended/02-frente.jpg",
+          "label": "MENDED · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/08-mended/03-detalle.jpg",
+          "label": "MENDED · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/08-mended/04-colores.jpg",
+          "label": "MENDED · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/08-mended/05-cierre.jpg",
+          "label": "MENDED · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/09-kindred/01-espalda.jpg",
+          "label": "KINDRED · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/09-kindred/02-frente.jpg",
+          "label": "KINDRED · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/09-kindred/03-detalle.jpg",
+          "label": "KINDRED · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/09-kindred/04-colores.jpg",
+          "label": "KINDRED · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/09-kindred/05-cierre.jpg",
+          "label": "KINDRED · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/10-signal/01-espalda.jpg",
+          "label": "SIGNAL · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/10-signal/02-frente.jpg",
+          "label": "SIGNAL · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/10-signal/03-detalle.jpg",
+          "label": "SIGNAL · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/10-signal/04-colores.jpg",
+          "label": "SIGNAL · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/10-signal/05-cierre.jpg",
+          "label": "SIGNAL · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/11-leap/01-espalda.jpg",
+          "label": "LEAP · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/11-leap/02-frente.jpg",
+          "label": "LEAP · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/11-leap/03-detalle.jpg",
+          "label": "LEAP · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/11-leap/04-colores.jpg",
+          "label": "LEAP · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/11-leap/05-cierre.jpg",
+          "label": "LEAP · 5 CÓMPRALA EN toclex.com (ficha)"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/12-horizon/01-espalda.jpg",
+          "label": "HORIZON · 1 espalda de cerca en su base + escudo"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/12-horizon/02-frente.jpg",
+          "label": "HORIZON · 2 frente: ESCUDO EN el pecho"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/12-horizon/03-detalle.jpg",
+          "label": "HORIZON · 3 DETALLE del arte"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/12-horizon/04-colores.jpg",
+          "label": "HORIZON · 4 EN NEGRO Y tres colores más"
+        },
+        {
+          "file": "carrusel-por-diseno-plantilla-x12/12-horizon/05-cierre.jpg",
+          "label": "HORIZON · 5 CÓMPRALA EN toclex.com (ficha)"
+        }
+      ]
+    },
+    {
+      "title": "Reel 4 · Una virtud (plantilla x12)",
+      "assets": [
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/01-the-signature.mp4",
+          "label": "01 THE SIGNATURE · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/01-the-signature-portada.jpg",
+          "label": "01 THE SIGNATURE · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/02-ascend.mp4",
+          "label": "02 ASCEND · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/02-ascend-portada.jpg",
+          "label": "02 ASCEND · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/03-the-watcher.mp4",
+          "label": "03 THE WATCHER · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/03-the-watcher-portada.jpg",
+          "label": "03 THE WATCHER · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/04-the-guardian.mp4",
+          "label": "04 THE GUARDIAN · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/04-the-guardian-portada.jpg",
+          "label": "04 THE GUARDIAN · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/05-rooted.mp4",
+          "label": "05 ROOTED · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/05-rooted-portada.jpg",
+          "label": "05 ROOTED · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/06-unfinished.mp4",
+          "label": "06 UNFINISHED · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/06-unfinished-portada.jpg",
+          "label": "06 UNFINISHED · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/07-boundary.mp4",
+          "label": "07 BOUNDARY · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/07-boundary-portada.jpg",
+          "label": "07 BOUNDARY · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/08-mended.mp4",
+          "label": "08 MENDED · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/08-mended-portada.jpg",
+          "label": "08 MENDED · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/09-kindred.mp4",
+          "label": "09 KINDRED · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/09-kindred-portada.jpg",
+          "label": "09 KINDRED · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/10-signal.mp4",
+          "label": "10 SIGNAL · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/10-signal-portada.jpg",
+          "label": "10 SIGNAL · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/11-leap.mp4",
+          "label": "11 LEAP · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/11-leap-portada.jpg",
+          "label": "11 LEAP · portada 4:5"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/12-horizon.mp4",
+          "label": "12 HORIZON · reel 9:16 · 12 s"
+        },
+        {
+          "file": "reel-4-una-virtud-plantilla-x12/12-horizon-portada.jpg",
+          "label": "12 HORIZON · portada 4:5"
+        }
+      ]
+    },
+    {
+      "title": "Los primeros en llevarla",
+      "assets": [
+        {
+          "file": "los-primeros-en-llevarla/01-tarjeta-entrega.jpg",
+          "label": "Tarjeta para la entrega 1:1 (WhatsApp y dentro del paquete)"
+        },
+        {
+          "file": "los-primeros-en-llevarla/02-historia-invitacion.jpg",
+          "label": "Historia de invitación 9:16 · ¿YA TIENES LA TUYA? Muéstranos."
+        },
+        {
+          "file": "los-primeros-en-llevarla/03-post-invitacion.jpg",
+          "label": "Post de invitación 4:5 · ¿YA TIENES LA TUYA? Muéstranos."
+        },
+        {
+          "file": "los-primeros-en-llevarla/04-plantilla-foto-cliente.jpg",
+          "label": "Plantilla 9:16 para la foto real del cliente · YA TIENE la suya. (se pone la foto dentro del marco)"
+        }
+      ]
+    },
+    {
+      "title": "Del boceto a la prenda",
+      "assets": [
+        {
+          "file": "del-boceto-a-la-prenda/01-asi-nace.jpg",
+          "label": "Slide 1 · ASÍ NACE un diseño. (UNFINISHED sale del bloque)"
+        },
+        {
+          "file": "del-boceto-a-la-prenda/02-la-idea.jpg",
+          "label": "Slide 2 · La idea + el escudo"
+        },
+        {
+          "file": "del-boceto-a-la-prenda/03-el-arte.jpg",
+          "label": "Slide 3 · El arte de la espalda completo"
+        },
+        {
+          "file": "del-boceto-a-la-prenda/04-la-prenda.jpg",
+          "label": "Slide 4 · La prenda: espalda, frente y escudo"
+        },
+        {
+          "file": "del-boceto-a-la-prenda/05-hazlo-tuyo.jpg",
+          "label": "Slide 5 · ¿TIENES UNA idea propia? La diseñamos contigo."
+        }
+      ]
+    }
+  ]
+}
