@@ -1,0 +1,5 @@
+{"muestra": "LOS DE",
+ "oscura": [["Violeta eléctrico", "#AA72FF", "foto: medios tonos"], ["Hueso", "#EEE8DC", "luces y título"], ["Lima", "#B7E33A", "marcador"]],
+ "clara": [["Violeta noche", "#3B1A78", "sombras y título"], ["Violeta medio", "#7C4DDB", "medios tonos"], ["Lima noche", "#3F7A00", "marcador"]],
+ "telas_o": [["Negro", "#1A1A1A"], ["Azul Marino", "#1E3A5F"], ["Vinotinto", "#6B1F2E"]],
+ "telas_c": [["Blanco", "#FFFFFF"], ["Beige", "#D9C9A8"], ["Rosa Palo", "#E8C4C4"], ["Lila", "#C4B5FD"]]}

@@ -1,0 +1,38 @@
+{
+ "foto": "frente-b-abriendo-2k-final.jpg",
+ "tamano": [
+  1672,
+  2090
+ ],
+ "nota": "zona frente = abajo a la izquierda de quien la lleva (izquierda de cada persona en la foto); ancho de tela en el ruedo ~60 cm (oversize L)",
+ "personas": {
+  "joel": {
+   "zona_libre_final": [
+    315,
+    1490,
+    555,
+    1700
+   ],
+   "ruedo_y_final": 1710,
+   "tela_x_final": [
+    300,
+    825
+   ],
+   "px_por_cm_aprox": 8.8
+  },
+  "keila": {
+   "zona_libre_final": [
+    920,
+    1610,
+    1160,
+    1845
+   ],
+   "ruedo_y_final": 1855,
+   "tela_x_final": [
+    905,
+    1465
+   ],
+   "px_por_cm_aprox": 9.3
+  }
+ }
+}

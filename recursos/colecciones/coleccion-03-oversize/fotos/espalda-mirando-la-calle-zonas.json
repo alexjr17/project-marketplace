@@ -1,0 +1,54 @@
+{
+ "foto": "espalda-mirando-la-calle-2k-final.jpg",
+ "tamano": [
+  1817,
+  2272
+ ],
+ "nota": "centro de la espalda medido entre costuras laterales (no por el cuello: Keila gira la cabeza). Caja 30x38 cm a 10 cm bajo el cuello, escala con ancho de cuerpo ~58 cm.",
+ "personas": {
+  "keila": {
+   "cuello_y": 915,
+   "costuras_x": [
+    400,
+    775
+   ],
+   "ruedo_y": 1760,
+   "centro_x": 588,
+   "px_por_cm": 6.47,
+   "caja_30x38": [
+    491,
+    980,
+    684,
+    1225
+   ],
+   "zona_libre": [
+    400,
+    915,
+    775,
+    1760
+   ]
+  },
+  "joel": {
+   "cuello_y": 810,
+   "costuras_x": [
+    1000,
+    1455
+   ],
+   "ruedo_y": 1680,
+   "centro_x": 1228,
+   "px_por_cm": 7.84,
+   "caja_30x38": [
+    1110,
+    888,
+    1345,
+    1187
+   ],
+   "zona_libre": [
+    1000,
+    810,
+    1455,
+    1680
+   ]
+  }
+ }
+}

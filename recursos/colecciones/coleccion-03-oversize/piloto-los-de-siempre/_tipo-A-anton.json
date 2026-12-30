@@ -1,0 +1,154 @@
+{
+ "foto": "foto-base-nb3.jpg",
+ "salida": "tipos/A-anton",
+ "recorte": [
+  0,
+  70,
+  1024,
+  1024
+ ],
+ "figura_src": [
+  258,
+  315,
+  770,
+  830
+ ],
+ "foto_ancho_mm": 320,
+ "titulo": "LOS DE SIEMPRE",
+ "titulo_ancho": 0.8,
+ "titulo_solape_mm": 12,
+ "calado_mm": 2.0,
+ "desgaste": 0.035,
+ "fuente": {
+  "archivo": "Anton-Regular.ttf"
+ },
+ "celda_mm": 2.0,
+ "punto_min_mm": 0.4,
+ "suave_mm": 0.6,
+ "fondo_suave_mm": 2.5,
+ "negro": 0.04,
+ "blanco": 0.85,
+ "lima": {
+  "h_lo": 28,
+  "h_hi": 48,
+  "s_min": 110,
+  "v_min": 110
+ },
+ "lima_min_mm": 2.8,
+ "figura": {
+  "cx": 0.5,
+  "cy": 0.62,
+  "rx": 0.3,
+  "ry": 0.36,
+  "suave": 0.4
+ },
+ "frente": {
+  "lineas": [
+   "LOS MISMOS",
+   "DE LA FOTO"
+  ],
+  "ancho_mm": 88,
+  "interlinea": 0.12,
+  "trazo_recorte": [
+   140,
+   160,
+   880,
+   620
+  ],
+  "trazo_ancho_mm": 128,
+  "trazo_alto": 1.0,
+  "trazo_desfase_mm": [
+   3,
+   1
+  ]
+ },
+ "tonos": {
+  "oscura": {
+   "tintas": {
+    "a": "#AA72FF",
+    "b": "#EEE8DC",
+    "marcador": "#B7E33A",
+    "texto": "#EEE8DC",
+    "texto_frente": "#AA72FF"
+   },
+   "gamma": 1.0,
+   "a_rango": [
+    0.12,
+    0.52
+   ],
+   "a_tope": 0.66,
+   "b_rango": [
+    0.48,
+    0.97
+   ],
+   "b_solido": 0.98,
+   "foco": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "rx": 0.45,
+    "ry": 0.5,
+    "suave": 0.33,
+    "ruido": 0.28
+   },
+   "telas": {
+    "negro": "#1A1A1A",
+    "azul-marino": "#1E3A5F",
+    "vinotinto": "#6B1F2E"
+   },
+   "fondo_peso": 0.65
+  },
+  "clara": {
+   "tintas": {
+    "a": "#7C4DDB",
+    "b": "#3B1A78",
+    "marcador": "#3F7A00",
+    "texto": "#3B1A78",
+    "texto_frente": "#3B1A78"
+   },
+   "gamma": 1.0,
+   "a_rango": [
+    0.1,
+    0.45
+   ],
+   "a_tope": 0.58,
+   "b_rango": [
+    0.55,
+    0.85
+   ],
+   "b_tope": 0.72,
+   "foco": {
+    "cx": 0.5,
+    "cy": 0.58,
+    "rx": 0.42,
+    "ry": 0.47,
+    "suave": 0.5,
+    "ruido": 0.18
+   },
+   "telas": {
+    "blanco": "#FFFFFF",
+    "beige": "#D9C9A8",
+    "rosa-palo": "#E8C4C4"
+   },
+   "b_caida": [
+    0.86,
+    0.98,
+    0.55
+   ],
+   "fondo_peso": 0.38
+  }
+ },
+ "lima_mover": [
+  [
+   [
+    830,
+    0,
+    900,
+    80
+   ],
+   [
+    -6,
+    22
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "espalda-oscura": {
+  "px": [
+   3307,
+   4914
+  ],
+  "cm": [
+   28.0,
+   41.6
+  ],
+  "tinta_pct": 34.5,
+  "por_tinta_pct": {
+   "violeta": 18.2,
+   "hueso": 13.7,
+   "lima": 2.6
+  },
+  "alfa_parcial": 0
+ },
+ "frente-oscura": {
+  "px": [
+   1299,
+   1154
+  ],
+  "cm": [
+   11.0,
+   9.8
+  ],
+  "tinta_pct": 42.9,
+  "por_tinta_pct": {
+   "violeta": 13.5,
+   "hueso": 26.9,
+   "lima": 2.5
+  },
+  "alfa_parcial": 0
+ },
+ "espalda-clara": {
+  "px": [
+   3307,
+   4913
+  ],
+  "cm": [
+   28.0,
+   41.6
+  ],
+  "tinta_pct": 35.6,
+  "por_tinta_pct": {
+   "violeta_noche": 25.1,
+   "violeta_medio": 7.9,
+   "lima_noche": 2.5
+  },
+  "alfa_parcial": 0
+ },
+ "frente-clara": {
+  "px": [
+   1299,
+   1154
+  ],
+  "cm": [
+   11.0,
+   9.8
+  ],
+  "tinta_pct": 42.9,
+  "por_tinta_pct": {
+   "violeta_noche": 32.0,
+   "violeta_medio": 8.5,
+   "lima_noche": 2.4
+  },
+  "alfa_parcial": 0
+ }
+}

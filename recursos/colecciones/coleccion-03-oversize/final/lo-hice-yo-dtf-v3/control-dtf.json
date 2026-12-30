@@ -1,0 +1,20 @@
+{
+ "frente-clara": {
+  "px": [
+   1240,
+   1065
+  ],
+  "cm": [
+   10.5,
+   9.0
+  ],
+  "tinta_pct": 37.7,
+  "por_tinta_pct": {
+   "violeta_noche": 22.4,
+   "violeta_medio": 14.0,
+   "lima_noche": 1.3
+  },
+  "alfa_parcial": 0,
+  "curva": 0.9
+ }
+}

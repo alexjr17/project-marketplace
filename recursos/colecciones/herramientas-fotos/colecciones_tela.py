@@ -2,7 +2,10 @@
 
 Por colección, en <colección>/poses-pareja/:
   frente-a-2k.jpg ... espalda-c-2k.jpg   las 6 poses en pareja con la camiseta lisa
-  puntos.json                            puntos de la camiseta de cada persona en cada pose (m = él, v = ella)
+  puntos-auto.json + tela/               puntos y máscara de cada camiseta que encuentra SOLO detectar_camiseta.py
+                                         (la primera vez que se estampa una pose; borrar el archivo para volver a medir)
+  puntos.json                            solo lo que se corrige a mano en el editor (m = él, v = ella): manda sobre lo
+                                         automático; la máscara de la tela se sigue usando para que brazos y pelo tapen
   ajustes.json                           lo que el dueño mueve en el editor: {"combo": {"NN": "ab"},
                                          "NN": {"frente": {"m": [dx, dy, escala], "v": [...]}, "espalda": {...}}}
 Las fotos salen en <colección>/fotos-pareja/NN-slug/ (01-principal, 02-espalda y sus 9x16).
@@ -41,6 +44,19 @@ COLECCIONES = {
                     7: 'boundary', 8: 'mended', 9: 'kindred', 10: 'signal', 11: 'leap', 12: 'horizon'},
         'combo': {1: 'aa', 2: 'bb', 3: 'cc', 4: 'ab', 5: 'bc', 6: 'ca', 7: 'ac', 8: 'ba', 9: 'cb', 10: 'ab', 11: 'bc', 12: 'ca'},
     },
+    # OVERSIZE: prenda oversize (patrón PATRON_OVERSIZE de estampar_tela.py, caja con la medida real del arte) y el arte
+    # aprobado de la carpeta final de la colección (todavía no está en la BD); las fotos son en camiseta negra: tono oscura.
+    'c3': {
+        'titulo': 'COLECCIÓN 03 · OVERSIZE', 'dir': 'coleccion-03-oversize', 'prenda': 'oversize',
+        'arte_dir': 'final/dtf-final', 'tono': 'oscura', 'busto': False,
+        'modelos': {'m': 'Joel', 'v': 'Keila'},
+        'nombres': {1: 'pieza-unica', 2: 'a-mi-ritmo', 3: 'los-de-siempre', 4: 'sin-ruido', 5: 'sin-miedo', 6: 'en-paz',
+                    7: 'la-promesa'},
+        # frente a = Frente A, b = Llegando, c = La risa; espalda a = Mirando la calle, b = Se van, c = El taller
+        'combo': {1: 'aa', 2: 'bb', 3: 'cc', 4: 'ac', 5: 'ba', 6: 'ca', 7: 'ab'},
+        # quién está a la izquierda de la foto en cada pose (para ponerle nombre a lo que detecta detectar_camiseta.py)
+        'izquierda': {'frente-a': 'm', 'frente-b': 'v', 'frente-c': 'v', 'espalda-a': 'v', 'espalda-b': 'v', 'espalda-c': 'v'},
+    },
 }
 # profundidad de la tela en el pecho (estampar_tela.py --busto): busto de ella con la tela en puente y cayendo recta
 # por debajo; pectoral leve de él. cm del patrón: sep, alto del pezón bajo el cuello, ancho, arriba, caída, profundidad
@@ -62,12 +78,39 @@ def _leer(p, defecto):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else defecto
 
 
+def auto(col, pose):
+    """Puntos y máscara de la camiseta de cada persona, encontrados solos (detectar_camiseta.py), guardados en caché."""
+    f = poses(col) / 'puntos-auto.json'
+    d = _leer(f, {})
+    izq = COLECCIONES[col].get('izquierda', {}).get(pose)
+    if pose in d or not izq or not (poses(col) / f'{pose}-2k.jpg').exists():
+        return d.get(pose, {})
+    TMP.mkdir(exist_ok=True)
+    tmp = TMP / f'{col}-{pose}-auto.json'
+    r = subprocess.run([sys.executable, str(TOOL / 'detectar_camiseta.py'), str(poses(col) / f'{pose}-2k.jpg'), str(tmp),
+                        '--mascaras', str(poses(col) / 'tela'), '--lado', pose.split('-')[0], '--ver', str(TMP / f'{col}-{pose}-auto.jpg')],
+                       capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError('detectar_camiseta.py: ' + (r.stderr.strip().splitlines() or ['falló'])[-1])
+    det = json.loads(tmp.read_text(encoding='utf-8'))
+    otro = 'v' if izq == 'm' else 'm'
+    d[pose] = {izq: det['p1'], otro: det['p2']}
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
+    return d[pose]
+
+
 def puntos(col):
-    return _leer(poses(col) / 'puntos.json', {})
+    """Lo automático de base; lo corregido a mano en puntos.json manda (la máscara de tela se conserva)."""
+    mano = _leer(poses(col) / 'puntos.json', {})
+    todo = {}
+    for pose in set(COLECCIONES[col].get('izquierda', {})) | set(mano):
+        a = auto(col, pose)
+        todo[pose] = {k: dict(a.get(k, {}), **mano.get(pose, {}).get(k, {})) for k in set(a) | set(mano.get(pose, {}))}
+    return todo
 
 
 def guardar_puntos(col, pose, modelo, pts):
-    d = puntos(col)
+    d = _leer(poses(col) / 'puntos.json', {})
     d.setdefault(pose, {})[modelo] = pts
     (poses(col) / 'puntos.json').write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
 
@@ -100,7 +143,12 @@ _arte = {}
 
 
 def arte(col, n):
-    """El arte APROBADO de la BD (frontImage, backImage): nunca las versiones de las carpetas."""
+    """El arte APROBADO de la BD (frontImage, backImage): nunca las versiones de las carpetas. Excepción: una colección
+    con 'arte_dir' (aún sin BD) toma su carpeta final, NN-slug/{frente,espalda}-<tono>.png."""
+    c = COLECCIONES[col]
+    if c.get('arte_dir') and (col, n) not in _arte:
+        d = carpeta(col) / c['arte_dir'] / f"{n:02d}-{c['nombres'][n]}"
+        _arte[(col, n)] = {lado: d / f"{lado}-{c.get('tono', 'oscura')}.png" for lado in ('frente', 'espalda')}
     if (col, n) not in _arte:
         q = ("select p.frontImage, p.backImage from design_collection_pieces p join design_collections c on c.id=p.collectionId "
              f"where c.isActive=1 and c.name like '{COLECCIONES[col]['bd']}%' and p.sortOrder>=0 and p.name like '{n:02d} %' "
@@ -120,19 +168,27 @@ def _correr(args, en_proceso):
         r = subprocess.run([sys.executable, '-I', str(TOOL / 'estampar_tela.py'), *args], capture_output=True, text=True)
         if r.returncode:
             raise RuntimeError(r.stderr.strip().splitlines()[-1] if r.stderr else 'falló estampar_tela.py')
-        return
+        return r.stdout
     import contextlib, io, runpy
     viejo = sys.argv
     sys.argv = [str(TOOL / 'estampar_tela.py'), *args]
-    err = io.StringIO()
+    err, sal = io.StringIO(), io.StringIO()
     try:
-        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(err):
+        with contextlib.redirect_stdout(sal), contextlib.redirect_stderr(err):
             runpy.run_path(str(TOOL / 'estampar_tela.py'), run_name='__main__')
     except SystemExit as e:
         if e.code:
             raise RuntimeError((err.getvalue().strip().splitlines() or ['falló estampar_tela.py'])[-1])
     finally:
         sys.argv = viejo
+    return sal.getvalue()
+
+
+def _visible(texto):
+    for l in (texto or '').splitlines():
+        if l.startswith('visible '):
+            return float(l.split()[1])
+    return 1.0
 
 
 def estampar(col, n, lado, salida, pts=None, ajs=None, contornos=None, solo=None, capas=False, en_proceso=False):
@@ -150,17 +206,40 @@ def estampar(col, n, lado, salida, pts=None, ajs=None, contornos=None, solo=None
         fp = TMP / f'{col}-{pose}-{modelo}.json'
         fp.write_text(json.dumps(p), encoding='utf-8')
         fc = TMP / f'{col}-{pose}-{modelo}-c.json'
-        extra = list(OPCIONES[lado]) + (['--busto', BUSTO[modelo]] if lado == 'frente' else [])
+        c = COLECCIONES[col]
+        extra = list(OPCIONES[lado]) + (['--busto', BUSTO[modelo]] if lado == 'frente' and c.get('busto', True) else [])
+        if c.get('prenda') == 'oversize':
+            extra += ['--prenda', 'oversize', '--caja=' + caja_oversize(arte(col, n)[lado], lado)]
         if capas:
             extra += ['--capa', str(TMP / f'{col}-{pose}-{modelo}-capa.png')]
-        _correr([str(foto), str(arte(col, n)[lado]), str(salida), str(fp), '--zona', lado,
-                 '--ajuste=' + ','.join(map(str, aj)), '--contorno', str(fc), *extra], en_proceso)
+        base = [str(foto), str(arte(col, n)[lado]), str(salida), str(fp), '--zona', lado]
+        r = _correr(base + ['--ajuste=' + ','.join(map(str, aj)), '--contorno', str(fc), *extra], en_proceso)
+        # el frente va a un lado: si un brazo que cuelga o una mano lo tapa, se corre hacia el centro hasta que se vea
+        # (solo si nadie lo ubicó a mano en el editor)
+        manual = (ajs or {}).get(modelo) or ajustes(col).get(f'{n:02d}', {}).get(lado, {}).get(modelo)
+        corrido = 0.0
+        while lado == 'frente' and not manual and _visible(r) < 0.97 and corrido < 7:
+            corrido += 1.0
+            aj2 = [aj[0] + corrido, aj[1], aj[2]]
+            r = _correr(base + ['--ajuste=' + ','.join(map(str, aj2)), '--contorno', str(fc), *extra], en_proceso)
         foto = salida
         if contornos is not None:
             contornos[modelo] = json.loads(fc.read_text(encoding='utf-8'))
     if foto != salida:  # nadie con puntos: la foto lisa
         Image.open(foto).save(salida, quality=93)
     return pose
+
+
+def caja_oversize(png, lado):
+    """Caja en cm del patrón oversize con la medida REAL del arte (300 ppp): espalda centrada a 9 cm del cuello; frente
+    abajo a la izquierda de la foto, 10 cm sobre el ruedo (en el patrón el ruedo está a 64 cm del cuello) y 8 cm de la
+    costura medidos sobre la tela: puesta, la costura queda en el borde de la silueta (x = -19,5) y esos 8 cm dan la
+    vuelta al costado, así que de frente se ven unos 3,5 cm (x0 = -16)."""
+    im = Image.open(png)
+    bb = im.getchannel('A').getbbox()
+    w, h = (bb[2] - bb[0]) / 300 * 2.54, (bb[3] - bb[1]) / 300 * 2.54
+    x0, y0 = (-w / 2, 9.0) if lado == 'espalda' else (-16.0, 64 - 10 - h)
+    return f'{x0:.2f},{y0:.2f},{w:.2f},{h:.2f}'
 
 
 def vertical(img, salida):

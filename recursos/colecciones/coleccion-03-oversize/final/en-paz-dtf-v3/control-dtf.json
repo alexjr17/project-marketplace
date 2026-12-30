@@ -1,0 +1,38 @@
+{
+ "espalda-oscura": {
+  "px": [
+   3307,
+   4904
+  ],
+  "cm": [
+   28.0,
+   41.5
+  ],
+  "tinta_pct": 52.6,
+  "por_tinta_pct": {
+   "violeta": 13.9,
+   "hueso": 38.0,
+   "lima": 0.7
+  },
+  "alfa_parcial": 0,
+  "curva": 1.0
+ },
+ "frente-oscura": {
+  "px": [
+   1299,
+   1242
+  ],
+  "cm": [
+   11.0,
+   10.5
+  ],
+  "tinta_pct": 26.8,
+  "por_tinta_pct": {
+   "violeta": 4.9,
+   "hueso": 20.5,
+   "lima": 1.4
+  },
+  "alfa_parcial": 0,
+  "curva": 1.1
+ }
+}

@@ -370,7 +370,7 @@ function pintarPanel() {
     p.appendChild(n2);
   }
   const acc = document.createElement('div'); acc.className = 'acciones';
-  acc.innerHTML = `<button class="pri" id="gen1">Generar fotos de este diseño</button><button id="gen12">Generar los 12</button>
+  acc.innerHTML = `<button class="pri" id="gen1">Generar fotos de este diseño</button><button id="gen12">Generar los ${S.d.disenos.length}</button>
     <div class="nota">Las fotos salen en la carpeta fotos-pareja de la colección. No cambian las fotos aprobadas de la tienda hasta que se suban.</div>`;
   acc.querySelector('#gen1').onclick = () => generar(S.n);
   acc.querySelector('#gen12').onclick = () => generar(null);
@@ -378,7 +378,7 @@ function pintarPanel() {
 }
 
 async function generar(n) {
-  estado(n ? 'Generando las fotos…' : 'Generando los 12 (puede tardar un minuto)…');
+  estado(n ? 'Generando las fotos…' : `Generando los ${S.d.disenos.length} (puede tardar unos minutos)…`);
   try { const r = await api('/api/generar', { col: S.col, n }); estado(`Listo: ${r.hechas.length} diseño(s)`, 'ok'); }
   catch (e) { estado(e.message, 'err'); }
 }
@@ -420,7 +420,11 @@ window.addEventListener('pagehide', () => {
   const cols = await api('/api/colecciones');
   for (const c of cols) $('#col').add(new Option(c.titulo, c.col));
   $('#col').onchange = e => { S.n = 1; cargarCol(e.target.value); };
-  cargarCol(cols[0].col);
+  // abre en la colección de la dirección (?col=c3) o en la última de la lista (la más reciente)
+  const pedida = new URLSearchParams(location.search).get('col');
+  const ini = cols.some(c => c.col === pedida) ? pedida : cols[cols.length - 1].col;
+  $('#col').value = ini;
+  cargarCol(ini);
 })();
 </script>
 </body>

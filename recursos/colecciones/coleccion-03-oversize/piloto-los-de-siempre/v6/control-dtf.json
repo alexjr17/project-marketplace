@@ -1,0 +1,76 @@
+{
+ "espalda-oscura": {
+  "px": [
+   3780,
+   3831
+  ],
+  "cm": [
+   32.0,
+   32.4
+  ],
+  "semitransparentes": 0,
+  "pixeles_fuera_de_paleta": 0,
+  "tinta_%_del_rectangulo": 19.9,
+  "por_tinta_%": {
+   "#AA72FF": 6.9,
+   "#B7E33A": 4.9,
+   "#EEE8DC": 8.1
+  },
+  "tela_libre_en_la_figura_%": 71.1
+ },
+ "frente-oscura": {
+  "px": [
+   1510,
+   1026
+  ],
+  "cm": [
+   12.8,
+   8.7
+  ],
+  "semitransparentes": 0,
+  "pixeles_fuera_de_paleta": 0,
+  "tinta_%_del_rectangulo": 31.0,
+  "por_tinta_%": {
+   "#AA72FF": 16.4,
+   "#B7E33A": 14.7,
+   "#EEE8DC": 0.0
+  }
+ },
+ "espalda-clara": {
+  "px": [
+   3780,
+   3831
+  ],
+  "cm": [
+   32.0,
+   32.4
+  ],
+  "semitransparentes": 0,
+  "pixeles_fuera_de_paleta": 0,
+  "tinta_%_del_rectangulo": 23.0,
+  "por_tinta_%": {
+   "#3B1A78": 11.5,
+   "#3F7A00": 4.9,
+   "#7C4DDB": 6.6
+  },
+  "tela_libre_en_la_figura_%": 53.4
+ },
+ "frente-clara": {
+  "px": [
+   1510,
+   1026
+  ],
+  "cm": [
+   12.8,
+   8.7
+  ],
+  "semitransparentes": 0,
+  "pixeles_fuera_de_paleta": 0,
+  "tinta_%_del_rectangulo": 31.0,
+  "por_tinta_%": {
+   "#3B1A78": 16.4,
+   "#3F7A00": 14.7,
+   "#7C4DDB": 0.0
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "espalda-oscura": {
+  "px": [
+   3780,
+   4932
+  ],
+  "cm": [
+   32.0,
+   41.8
+  ],
+  "tinta_pct": 33.8,
+  "por_tinta_pct": {
+   "violeta": 11.0,
+   "hueso": 21.1,
+   "lima": 1.7
+  },
+  "alfa_parcial": 0,
+  "curva": 1.0
+ }
+}

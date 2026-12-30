@@ -1,0 +1,134 @@
+{
+ "frente-c": {
+  "v": {
+   "cuello": [
+    681,
+    1133
+   ],
+   "hombro_i": [
+    424,
+    1112
+   ],
+   "hombro_d": [
+    801,
+    1135
+   ],
+   "axila_i": [
+    374,
+    1259
+   ],
+   "axila_d": [
+    818,
+    1437
+   ],
+   "ruedo_i": [
+    368,
+    1859
+   ],
+   "ruedo_d": [
+    828,
+    1846
+   ],
+   "ruedo_c": [
+    621,
+    1882
+   ],
+   "giro": 21.3,
+   "tela": "D:\\laragon\\www\\project-marketplace\\recursos\\colecciones\\coleccion-03-oversize\\poses-pareja\\tela\\frente-c-2k-p1.png"
+  },
+  "m": {
+   "cuello": [
+    1219,
+    1075
+   ],
+   "hombro_i": [
+    1029,
+    1101
+   ],
+   "hombro_d": [
+    1551,
+    1113
+   ],
+   "axila_i": [
+    1004,
+    1414
+   ],
+   "axila_d": [
+    1495,
+    1466
+   ],
+   "ruedo_i": [
+    1001,
+    1813
+   ],
+   "ruedo_d": [
+    1508,
+    1860
+   ],
+   "ruedo_c": [
+    1285,
+    1871
+   ],
+   "lado_i": [
+    1004,
+    1637
+   ],
+   "giro": -6.7,
+   "tela": "D:\\laragon\\www\\project-marketplace\\recursos\\colecciones\\coleccion-03-oversize\\poses-pareja\\tela\\frente-c-2k-p2.png"
+  }
+ },
+ "espalda-c": {
+  "v": {
+   "cuello": [
+    625,
+    967
+   ],
+   "giro": 9.8
+  },
+  "m": {
+   "cuello": [
+    1194,
+    850
+   ],
+   "giro": 2.4
+  }
+ },
+ "espalda-b": {
+  "v": {
+   "cuello": [
+    526,
+    915
+   ],
+   "hombro_i": [
+    312,
+    991
+   ],
+   "hombro_d": [
+    779,
+    968
+   ],
+   "axila_i": [
+    379,
+    1344
+   ],
+   "axila_d": [
+    738,
+    1337
+   ],
+   "ruedo_i": [
+    350,
+    1706
+   ],
+   "ruedo_d": [
+    781,
+    1697
+   ],
+   "ruedo_c": [
+    570,
+    1721
+   ],
+   "giro": 0,
+   "tela": "D:\\laragon\\www\\project-marketplace\\recursos\\colecciones\\coleccion-03-oversize\\poses-pareja\\tela\\espalda-b-2k-p1.png"
+  }
+ }
+}

@@ -36,14 +36,32 @@ PATRON = {
 }
 # espalda 30x38 arriba a 11 cm del cuello; escudo 9x9 con el centro a 11,3 cm del centro y arriba a 11,3 cm del cuello
 CAJA = {'espalda': (-15, 11, 30, 38), 'frente': (11.3 - 4.5, 11.3, 9, 9)}  # x0, y0, ancho, alto (cm)
+# OVERSIZE (colección 03): cm VISIBLES sobre el cuerpo, medidos en las fotos de Joel y Keila (como el de la básica se
+# midió en las de CS), con el largo real de la prenda: 71,5 cm del cuello al ruedo atrás y 64 adelante. Puesta, la
+# oversize se ve de unos 38-40 cm de ancho (no los 61 de la prenda plana: la tela da la vuelta al cuerpo).
+# Puntos: cuello = centro del borde del cuello; hombro = donde la silueta del hombro caído pasa a la manga; axila = en
+# la oversize la axila queda tapada por la manga: se marca el borde del cuerpo justo bajo el ruedo de la manga.
+# La caja la da --caja con la medida real del arte (colecciones_tela.py).
+PATRON_OVERSIZE = {
+    'espalda': {'cuello': (0, 0), 'hombro_i': (-21, 8), 'hombro_d': (21, 8), 'axila_i': (-18.5, 39),
+                'axila_d': (18.5, 39), 'centro': (0, 39), 'ruedo_i': (-19, 70.7), 'ruedo_d': (19, 70.7), 'ruedo_c': (0, 71.5),
+             'lado_i': (-18.75, 54.85), 'lado_d': (18.75, 54.85)},
+    'frente': {'cuello': (0, 0), 'hombro_i': (-21, 5), 'hombro_d': (21, 5), 'axila_i': (-18.5, 35),
+               'axila_d': (18.5, 35), 'centro': (0, 35), 'ruedo_i': (-19.5, 63.2), 'ruedo_d': (19.5, 63.2), 'ruedo_c': (0, 64),
+            'lado_i': (-19, 49.1), 'lado_d': (19, 49.1)},
+}
 
 
-def tps_fit(src, dst, suave=0.0):
+def tps_fit(src, dst, suave=0.0, exactos=()):
+    """exactos: índices de puntos por los que el ajuste pasa SIN suavizar (el cuello: la línea central de la prenda
+    tiene que salir del centro del cuello aunque el torso esté girado)."""
     n = len(src)
     d = np.linalg.norm(src[:, None] - src[None], axis=2)
     K = np.where(d > 0, d ** 2 * np.log(d + 1e-12), 0)
     P = np.hstack([np.ones((n, 1)), src])
-    A = np.zeros((n + 3, n + 3)); A[:n, :n] = K + np.eye(n) * (1e-6 + suave * np.abs(K).mean()); A[:n, n:] = P; A[n:, :n] = P.T
+    reg = np.full(n, 1e-6 + suave * np.abs(K).mean())
+    reg[list(exactos)] = 1e-6
+    A = np.zeros((n + 3, n + 3)); A[:n, :n] = K + np.diag(reg); A[:n, n:] = P; A[n:, :n] = P.T
     b = np.zeros((n + 3, 2)); b[:n] = dst
     return src, np.linalg.solve(A, b)
 
@@ -77,6 +95,9 @@ ap.add_argument('--ajuste', default='0,0,1', help='"dx,dy,escala": mueve el arte
                 'la foto, y hacia abajo) y lo agranda o achica desde la ubicación calibrada. Lo pone el editor manual.')
 ap.add_argument('--capa', default='', help='archivo .png donde se escribe solo el arte ya estampado (RGBA, recortado a su zona; editor)')
 ap.add_argument('--contorno', default='', help='archivo .json donde se escribe el borde del arte en la foto y los px por cm (editor)')
+ap.add_argument('--prenda', choices=['basica', 'oversize'], default='basica', help='patrón de la camiseta (ver PATRON_OVERSIZE)')
+ap.add_argument('--caja', default='', help='"x0,y0,ancho,alto" en cm del patrón; si falta, la CAJA calibrada de la básica')
+ap.add_argument('--tela', default='', help='máscara png de la camiseta (detectar_camiseta.py): el arte solo se pinta sobre la tela; brazos, manos, pelo u otra persona por delante lo tapan')
 ap.add_argument('--suave', type=float, default=0.15, help='0 = pasa exacto por los puntos; más alto = tela más tensa, menos dobleces')
 a = ap.parse_args()
 
@@ -86,8 +107,12 @@ base = cv2.cvtColor(img, cv2.COLOR_BGR2RGB).astype(np.float32) / 255.0
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32)
 
 pts = json.load(open(a.puntos, encoding='utf-8'))
-pat = dict(PATRON[a.zona])
-MEDIO = 20.0  # medio ancho visible del torso en cm (axila a axila ~40 cm)
+TELA = pts.pop('tela', '')     # máscara de detectar_camiseta.py guardada con los puntos
+if TELA and not a.tela:
+    a.tela = TELA
+TAPA = pts.pop('tapa', None)  # polígonos (px de la foto) de lo que va DELANTE de la camiseta: brazo, mano, pelo
+pat = dict((PATRON_OVERSIZE if a.prenda == 'oversize' else PATRON)[a.zona])
+MEDIO = 19.5 if a.prenda == 'oversize' else 20.0  # medio ancho del torso en cm (básica: ~40 cm visibles de axila a axila)
 
 # giro del torso: el cuello va sobre la columna o el esternón; si no está en el medio de la silueta, el torso giró
 pares = [(pts[i], pts[d]) for i, d in (('axila_i', 'axila_d'), ('ruedo_i', 'ruedo_d'), ('hombro_i', 'hombro_d')) if i in pts and d in pts]
@@ -167,14 +192,15 @@ pat['cuello'] = (MEDIO * np.sin(giro), pat['cuello'][1])
 claves = [k for k in pat if k in pts]
 src_img = np.float64([pts[k] for k in claves])
 src_pat = np.float64([pat[k] for k in claves])
-img2pat = tps_fit(src_img, src_pat, a.suave)
-pat2img = tps_fit(src_pat, src_img, a.suave)
+ex = [claves.index('cuello')] if 'cuello' in claves else []
+img2pat = tps_fit(src_img, src_pat, a.suave, ex)
+pat2img = tps_fit(src_pat, src_img, a.suave, ex)
 
 art = Image.open(a.arte).convert('RGBA')
 art = art.crop(art.getchannel('A').getbbox())
 art = np.asarray(art).astype(np.float32) / 255.0
 ah, aw = art.shape[:2]
-bx, by, bw, bh = CAJA[a.zona]
+bx, by, bw, bh = map(float, a.caja.split(',')) if a.caja else CAJA[a.zona]
 s = min(bw / aw, bh / ah)                     # cm por px del arte
 tw, th = aw * s, ah * s
 x0, y0 = bx + (bw - tw) / 2, by               # arriba y centrado en la caja
@@ -253,6 +279,23 @@ rgb = np.clip(rgb * shade[..., None] * a.tinta + grain[..., None] * 1.6, 0, 1)
 rng = np.random.default_rng(7)
 rgb = np.clip(rgb + rng.normal(0, 0.012, rgb.shape[:2])[..., None], 0, 1)
 alpha = alpha * 0.95
+if a.tela:
+    tm = (cv2.imread(a.tela, cv2.IMREAD_GRAYSCALE) > 127).astype(np.uint8)
+    if tm.shape != gray.shape:
+        tm = cv2.resize(tm, (gray.shape[1], gray.shape[0]), interpolation=cv2.INTER_NEAREST)
+    tm = cv2.GaussianBlur(cv2.erode(tm, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), 1.2)
+    antes = float(alpha.sum())
+    alpha = alpha * tm[Y0:Y1, X0:X1, None]
+    print(f'visible {alpha.sum() / max(antes, 1e-6):.3f}')   # cuánto del arte queda sobre tela (colecciones_tela.py lo usa)
+if TAPA:   # dentro de cada polígono, lo que no es tela oscura (piel, pelo con luz) tapa el arte
+    tp = np.zeros(gray.shape, np.uint8)
+    for poly in TAPA:
+        cv2.fillPoly(tp, [np.int32(poly)], 1)
+    r_b = base[..., 0] - base[..., 2]
+    piel = ((gray > 42) | (r_b > 0.04)).astype(np.float32) * tp
+    piel = cv2.morphologyEx(piel, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
+    piel = cv2.GaussianBlur(piel, (0, 0), 1.5)
+    alpha = alpha * (1 - piel[Y0:Y1, X0:X1, None])
 base[Y0:Y1, X0:X1] = rgb * alpha + zona * (1 - alpha)
 if a.capa:
     Image.fromarray((np.dstack([rgb, alpha]) * 255).astype(np.uint8), 'RGBA').save(a.capa)

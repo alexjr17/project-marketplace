@@ -1,0 +1,36 @@
+{
+ "espalda-clara": {
+  "px": [
+   3543,
+   4961
+  ],
+  "cm": [
+   30.0,
+   42.0
+  ],
+  "tinta_pct": 65.6,
+  "por_tinta_pct": {
+   "violeta_noche": 41.2,
+   "violeta_medio": 22.5,
+   "lima_noche": 1.9
+  },
+  "alfa_parcial": 0
+ },
+ "frente-clara": {
+  "px": [
+   1299,
+   1173
+  ],
+  "cm": [
+   11.0,
+   9.9
+  ],
+  "tinta_pct": 28.0,
+  "por_tinta_pct": {
+   "violeta_noche": 21.3,
+   "violeta_medio": 6.1,
+   "lima_noche": 0.7
+  },
+  "alfa_parcial": 0
+ }
+}
