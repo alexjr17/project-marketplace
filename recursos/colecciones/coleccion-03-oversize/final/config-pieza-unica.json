@@ -1,0 +1,11 @@
+{"hoja": "01-pieza-unica-4k-v1.jpg", "salida": "pieza-unica-dtf",
+ "artes": [
+  {"nombre": "espalda-oscura", "caja": [140, 510, 1650, 2575], "ancho_cm": 30, "fondo": "#000000",
+   "tintas": {"violeta": "#AA72FF", "hueso": "#EEE8DC", "lima": "#B7E33A"}},
+  {"nombre": "frente-oscura", "caja": [1762, 1027, 2617, 2064], "ancho_cm": 9.5, "fondo": "#000000",
+   "tintas": {"violeta": "#AA72FF", "hueso": "#EEE8DC", "lima": "#B7E33A"}},
+  {"nombre": "espalda-clara", "caja": [2860, 510, 4377, 2576], "ancho_cm": 30, "fondo": "#FFFFFF",
+   "tintas": {"violeta_noche": "#3B1A78", "violeta_medio": "#7C4DDB", "lima_noche": "#3F7A00"}},
+  {"nombre": "frente-clara", "caja": [4462, 1027, 5331, 2065], "ancho_cm": 9.5, "fondo": "#FFFFFF",
+   "tintas": {"violeta_noche": "#3B1A78", "violeta_medio": "#7C4DDB", "lima_noche": "#3F7A00"}}
+ ]}

@@ -1,0 +1,57 @@
+PIEZA PILOTO · LOS DE SIEMPRE · prompt para ElevenLabs (Nano Banana 3, gemini-nano-banana-3)
+Versión 1 · 2026-12-29 · Estado: Propuesta. NO generado.
+Ajustes: relación 16:9, resolución normal (no 2K: la trama se hace en local y esconde el detalle fino),
+1 imagen, sin fotos de referencia. Costo estimado ≈ 204 créditos (cotizar con estimate_only antes).
+Después: separar los dos paneles, rembg isnet en el panel izquierdo, y herramientas-arte/foto_intervenida.py
+con "foto" = panel izquierdo y "foto_clara" = panel derecho (ver DIRECCION-ARTE.md §6).
+
+---------------------------------------------------------------- PROMPT
+
+One single 16:9 image made of TWO square panels side by side, separated by a plain vertical gap. Both panels show
+EXACTLY THE SAME photograph, same camera, same people, same pose, same framing, same hand-drawn marks in the same
+places. The left panel is the version designed to be printed on a BLACK t-shirt; the right panel is the version
+designed to be printed on a WHITE t-shirt. This is print artwork, not a mockup: no t-shirts, no frames, no borders,
+no text anywhere.
+
+THE PHOTOGRAPH (both panels): a real candid street photograph at night, on a working-class neighborhood corner in
+a Latin American city. Five young friends stand shoulder to shoulder seen from behind, arms over each other's
+shoulders, in loose oversized hoodies, wide jeans and worn sneakers. They are androgynous and gender-neutral, slim
+neutral builds, fully clothed, faces not visible. Two wear plain caps with no logos. Behind them: closed metal
+roll-up shop shutters that are plain and clean (no graffiti, no tags, no writing, no signs), a concrete utility
+pole with tangled wires, one streetlamp above lighting the group from the top. Wet asphalt in the foreground with
+their long shadows. At the left and right edges of the frame, two extra people step in, blurred and partly cut by
+the frame, holding phones up to take a picture of the group.
+The photo sits centered in the panel and its edges dissolve into the background as a coarse halftone of round
+dots that get smaller toward the edges: no rectangle, no frame, no hard edge, no vignette blur. Inside the photo,
+tones are smooth and continuous (no halftone, no film grain, no noise): the halftone exists only at the outer
+edge.
+
+HAND-DRAWN INTERVENTION (both panels, identical shape and position): drawn over the photo with a thick spray-paint
+marker, flat solid ink, opaque, hard clean edges, no glow, no mist, no splatter specks:
+ - one big loose oval line enclosing the five friends, its start and end overlapping on the left, with two short
+   drips at the bottom right;
+ - a small simple crown drawn above each of the five heads;
+ - a big X crossing out each of the two people at the edges;
+ - a small crescent moon in the upper right sky, far from the top edge.
+
+LEFT PANEL, for a black t-shirt. Background pure black #000000 (the fabric, not printed). Only three inks:
+ - violet #AA72FF for the midtones: the volume of hoodies, jeans, shutters and street;
+ - bone white #EEE8DC for the highlights: the lamp light on hoodie tops, shoulders and caps;
+ - lime #B7E33A only for the marker marks.
+Shadows and the night sky are pure black #000000. The light comes from above: the group glows, the street
+fades to black.
+
+RIGHT PANEL, for a white t-shirt, designed for white, NOT a negative and NOT an inverted copy of the left. Background
+pure white #FFFFFF (the fabric, not printed). Only three inks:
+ - deep violet #3B1A78 for the shadows: the folds of the hoodies, the dark jeans, the space between the bodies, the
+   shadows on the ground under their feet;
+ - mid violet #7C4DDB for the midtones;
+ - dark lime green #3F7A00 only for the marker marks.
+The five friends are drawn clearly with ink, like a photo printed in a newspaper, and the light parts of their
+hoodies stay white. The night sky, the shutters and the far street are almost white, barely suggested with light
+violet, so that the group stands out as the darkest, clearest shape. No big dark mass anywhere.
+
+DO NOT INCLUDE: any letters, words, numbers or logos (the title is added later), graffiti, tags, brand logos on
+clothes, cars or vehicles, skulls, weapons, anarchy symbol, star in a circle, the letter K, manga or anime style,
+bare skin on torsos, gendered bodies, faces looking at the camera, colored skin tones, any color outside the hex
+codes above, gradients with transparency, glow, smoke, mist, film grain.

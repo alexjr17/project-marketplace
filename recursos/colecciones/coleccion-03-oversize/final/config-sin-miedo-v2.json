@@ -1,0 +1,70 @@
+{
+ "hoja": "05-sin-miedo-4k-v2.jpg",
+ "salida": "sin-miedo-dtf-v2",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    140,
+    540,
+    1624,
+    2634
+   ],
+   "ancho_cm": 29.5,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   }
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    1728,
+    1237,
+    2592,
+    1963
+   ],
+   "ancho_cm": 12,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   }
+  },
+  {
+   "nombre": "espalda-clara",
+   "caja": [
+    2860,
+    541,
+    4338,
+    2624
+   ],
+   "ancho_cm": 29.5,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   }
+  },
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    4449,
+    1237,
+    5302,
+    1957
+   ],
+   "ancho_cm": 12,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   }
+  }
+ ]
+}

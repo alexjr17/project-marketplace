@@ -1,0 +1,35 @@
+LOS DE SIEMPRE · letra integrada a la imagen · gpt-image-2 calidad baja, 16:9 (~34 créditos, precio completo)
+Versión 4 · 2026-12-29 · Por qué: en la v2 el prompt pidió «letra plana sólida como Anton» encima de la foto y salió
+pegada, como plantilla. Cambiar solo la fuente encima (6 pruebas) no lo arregló. Aquí la IA hace la letra dentro de la
+imagen, con profundidad, la misma impresión y el mismo gesto del marcador. Dos caminos en una sola imagen, prenda negra.
+
+One flat 16:9 print-artwork sheet on solid pure black #000000, for BLACK oversized t-shirts. No t-shirts, no mockups, no
+frames, no labels. Two complete designs side by side (LEFT half = design A, RIGHT half = design B), each with its BACK print
+large at the top and its small FRONT print below it, with wide empty black gutters; nothing touches another artwork.
+
+Shared image in both designs: a candid night street photo of five young friends seen from behind on a Caribbean
+neighborhood corner, arms over each other's shoulders, loose hoodies, wide jeans, short hair or plain caps, androgynous
+slim builds, faces not visible; closed metal shop shutters, a utility pole with wires, one streetlamp, wet asphalt.
+Rendered as a coarse round-dot screen-print halftone in violet #AA72FF with bone #EEE8DC highlight dots, edges dissolving
+into dots (no rectangle). A thick hand-drawn spray-marker intervention in solid lime #B7E33A: a small crown over each head,
+a small crescent moon in the sky.
+
+DESIGN A (left), lettering of a Caribbean neighborhood street sign: the title "LOS DE SIEMPRE" in heavy hand-painted
+sign-painter block letters, like the lettering painted on a corner shop wall or a sound-system speaker in a Colombian
+coastal barrio, slightly irregular brush edges, bone #EEE8DC letters with a solid violet #AA72FF drop shadow. The title is
+BEHIND the group: it fills the sky above the street and the friends' heads and shoulders overlap and hide the lower part
+of the letters. The letters carry the same print wear as the photo (small round gaps, light misregistration).
+FRONT A: a tight fragment of the same photo (only the five heads with their lime crowns), with "LOS MISMOS DE LA FOTO" in
+the same painted sign lettering, small, behind the heads the same way.
+
+DESIGN B (right), lettering of a street poster: the title "LOS DE SIEMPRE" huge, in extra-bold compressed letters slightly
+italic, stacked in two lines "LOS DE" / "SIEMPRE", cropped by the edges of the artwork, printed in the SAME violet and bone
+halftone dots as the photo so letters and photo are one print; the group stands IN FRONT of the lower line. A lime marker
+underline cuts across the title.
+FRONT B: the words "LOS MISMOS" / "DE LA FOTO" in the same compressed italic letters filled with the same halftone, a
+tiny fragment of the five heads with lime crowns over the first line.
+
+Only flat inks: black, violet #AA72FF, bone #EEE8DC, lime #B7E33A. Solid round halftone dots, no gradients. Only the texts
+"LOS DE SIEMPRE" (twice) and "LOS MISMOS DE LA FOTO" (twice), spelled exactly. DO NOT INCLUDE: graffiti, tags, brand
+logos, cars, skulls, weapons, anarchy symbol, star in a circle, gothic blackletter, manga or anime style, faces, gendered
+bodies, any other color, glow, smoke.

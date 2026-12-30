@@ -1,0 +1,92 @@
+{
+ "hoja": "02-a-mi-ritmo-2k-v1.jpg",
+ "salida": "a-mi-ritmo-dtf",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    68,
+    279,
+    810,
+    1318
+   ],
+   "ancho_cm": 30,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.45,
+    0.85
+   ],
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.395
+    ]
+   ],
+   "mascara": {
+    "centro": [
+     0.5,
+     0.68
+    ],
+    "radio": [
+     0.6,
+     0.4
+    ],
+    "suave": 0.4,
+    "ruido": 0.09,
+    "ruido_cm": 3.5
+   },
+   "celda_mm": 1.3,
+   "nitidez": 1.0
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    880,
+    619,
+    1283,
+    984
+   ],
+   "ancho_cm": 11,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "plano_std": 14,
+   "celda_mm": 0.8,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.48
+    ]
+   ],
+   "suavizado": 0.3,
+   "curva": 1.1,
+   "nitidez": 1.0
+  }
+ ]
+}

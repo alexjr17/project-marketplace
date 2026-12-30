@@ -1,0 +1,184 @@
+{
+ "hoja": "04-sin-ruido-4k-v2.jpg",
+ "salida": "sin-ruido-dtf-v3",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    140,
+    480,
+    1627,
+    2625
+   ],
+   "ancho_cm": 29,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.395
+    ]
+   ]
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    1736,
+    1078,
+    2581,
+    2070
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.66
+    ]
+   ]
+  },
+  {
+   "nombre": "espalda-clara",
+   "caja": [
+    2859,
+    481,
+    4346,
+    2624
+   ],
+   "ancho_cm": 29,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "anillo": "violeta_medio",
+   "centro": "violeta_noche",
+   "marcador": "lima_noche",
+   "reparto": "tono",
+   "curva": 1.0,
+   "reparto_umbral": [
+    0.3,
+    0.62
+   ],
+   "tope": 0.9,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.395
+    ]
+   ],
+   "mascara": {
+    "centro": [
+     0.5,
+     0.75
+    ],
+    "radio": [
+     0.56,
+     0.36
+    ],
+    "suave": 0.42,
+    "ruido": 0.1,
+    "ruido_cm": 3.5
+   },
+   "noche_baja": 0,
+   "cobertura": "luz",
+   "luz_umbral": [
+    0.08,
+    0.92
+   ],
+   "escena_una_tinta": true,
+   "tope_modo": "escala",
+   "clahe": 2.2
+  },
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    4448,
+    1078,
+    5309,
+    2075
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "anillo": "violeta_medio",
+   "centro": "violeta_noche",
+   "marcador": "lima_noche",
+   "reparto": "tono",
+   "curva": 1.0,
+   "reparto_umbral": [
+    0.3,
+    0.62
+   ],
+   "tope": 0.9,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.66
+    ]
+   ],
+   "mascara": {
+    "centro": [
+     0.5,
+     0.84
+    ],
+    "radio": [
+     0.66,
+     0.28
+    ],
+    "suave": 0.3,
+    "ruido": 0.07,
+    "ruido_cm": 2
+   },
+   "noche_baja": 0,
+   "cobertura": "luz",
+   "luz_umbral": [
+    0.08,
+    0.92
+   ],
+   "escena_una_tinta": true,
+   "tope_modo": "escala",
+   "clahe": 2.2
+  }
+ ]
+}

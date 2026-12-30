@@ -1,0 +1,13 @@
+LO HICE YO · prueba v3 · gpt-image-2 1K low 16:9 sin referencia
+
+T-shirt print design sheet in a screen-print poster style: a real documentary black-and-white NIGHT photograph of a Colombian Caribbean barrio, shot with flash, gritty, deep shadows, converted to a COARSE halftone of solid round dots; the photo edges dissolve into dots on the fabric (never a rectangle); very heavy, WIDE, fat hand-painted sign-painter block letters with a solid offset drop shadow; the photo subject overlaps the base of the title; thick spray-marker marks in solid flat ink. NOT illustration, NOT vector, NOT cartoon.
+
+One single 16:9 sheet split vertically into TWO halves: LEFT HALF solid pure black #000000, RIGHT HALF solid pure white #FFFFFF, the same design in both, each colored for its fabric. In each half: the BACK print on the left (about 62 % of the half's width, almost full height) and the small FRONT print on the right (about 28 % of the half's width, vertically centered), wide empty gutters, the two prints never touch. No t-shirts, no mockups, no labels.
+
+BACK PRINT: title "LO HICE" / "YO" at the top. Photo: inside a tiny barrio tailor workshop at night seen from the street, its metal roll-up shutter half open, a bare bulb hanging; on the counter, two hands sewing a patch onto a worn denim jacket with needle and thread, the jacket and the hands the brightest bone highlights. A small marker crown above the patch, lime marker tally marks in groups of five on the shutter, the last group ends with a small marker crescent moon.
+FRONT PRINT: "CON ESTAS" / "MANOS" in the same letters, a group of five lime tally marks right after "MANOS"; under it a small halftone fragment: the needle and thread pulling through the patch.
+
+COLORS, LEFT HALF (black fabric), only these flat inks: letters bone #EEE8DC with violet #AA72FF drop shadow; photo halftone violet #AA72FF midtones with bone #EEE8DC highlight dots, shadows are the black fabric; marker marks lime #B7E33A.
+COLORS, RIGHT HALF (white fabric), designed for white exactly like the reference's right half, NOT an inverted negative: letters deep violet #3B1A78 with mid violet #7C4DDB drop shadow; photo halftone deep violet #3B1A78 dots in the shadows and mid violet #7C4DDB in the midtones, lit areas stay white; marker marks dark lime green #3F7A00.
+
+Only the texts "LO HICE YO" and "CON ESTAS MANOS" may appear, each once per half, spelled exactly. No other letters, words or numbers. DO NOT INCLUDE: illustration style, vector shapes, cartoon, graffiti, tags, brand logos, faces, skulls, weapons, gradients, glow, any color outside the hex codes above.

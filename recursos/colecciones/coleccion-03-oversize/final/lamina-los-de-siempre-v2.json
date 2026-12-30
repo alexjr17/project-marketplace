@@ -1,0 +1,7 @@
+{"salida": "03-los-de-siempre-lamina-v2.jpg",
+ "titulo": "LOS DE SIEMPRE · v2 · rótulo de barrio detrás del grupo · Nano Banana 3 4K separado a tintas",
+ "medida_espalda": "32 × 37,2 cm", "medida_frente": "12,8 × 9,8 cm",
+ "filas": [
+  {"tela": "#151515", "nombre": "Negro", "espalda": "los-de-siempre-dtf-v2/espalda-oscura.png", "frente": "los-de-siempre-dtf-v2/frente-oscura.png"},
+  {"tela": "#F4F3F0", "nombre": "Blanco", "espalda": "los-de-siempre-dtf-v2/espalda-clara.png", "frente": "los-de-siempre-dtf-v2/frente-clara.png"}
+ ]}

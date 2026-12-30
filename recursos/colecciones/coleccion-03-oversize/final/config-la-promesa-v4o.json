@@ -1,0 +1,44 @@
+{
+ "hoja": "07-la-promesa-4k-v2.jpg",
+ "salida": "la-promesa-dtf-v4",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    139,
+    595,
+    1626,
+    2535
+   ],
+   "ancho_cm": 32,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "mascara": {
+    "centro": [
+     0.5,
+     0.65
+    ],
+    "radio": [
+     0.62,
+     0.42
+    ],
+    "suave": 0.4,
+    "ruido": 0.09,
+    "ruido_cm": 3.5
+   }
+  }
+ ]
+}

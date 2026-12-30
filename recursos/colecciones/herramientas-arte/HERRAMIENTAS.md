@@ -8,7 +8,7 @@ Todas se corren con Python 3.10 (`python`; con `-I` si leen archivos descargados
 
 | Herramienta | Para qué | Uso |
 |---|---|---|
-| `herramientas-arte/paletas.py` | Hoja con las paletas de prenda oscura y de prenda clara sobre cada color de prenda del módulo, con el contraste WCAG medido de cada tinta. Edita las listas `oscura`, `clara`, `telas_o` y `telas_c` arriba del archivo. | `python paletas.py salida.png` |
+| `herramientas-arte/paletas.py` | Hoja con las paletas de prenda oscura y de prenda clara sobre cada color de prenda del módulo, con el contraste WCAG medido de cada tinta; marca «NO» lo que no llega a 3:1. Las paletas y telas van en un JSON (modelo: `coleccion-03-oversize/direccion-arte/paletas-v2.json`; los hex de las telas están en la tabla `colors` de la base). | `python paletas.py salida.png config.json` |
 | `constructed-spirits/tonalidad-clara/remapear.py` (y su copia en `no-gravity/`) | Réplica local del `remap()` de la app: cambia cada tinta por su par `light`. Solo sirve para **arte de tintas planas**. | ver la cabecera del archivo |
 | `coleccion-03-oversize/tonalidad-clara/probar_tintas.py` | Lleva un tablero o arte a las tintas de la colección y a su versión clara con la lógica de la app, para probar gratis. | `python probar_tintas.py imagen.png [x0 y0 x1 y1]` |
 | `herramientas-arte/fuentes/` | Fuentes de licencia libre (OFL), con su licencia: Anton, Big Shoulders Display, Archivo (ancho variable, tiene Extra Condensed) y Oswald. | `ImageFont.truetype(...)`; en las variables, `set_variation_by_name` |
@@ -26,6 +26,11 @@ Todas se corren con Python 3.10 (`python`; con `-I` si leen archivos descargados
 | `coleccion-02/tools-preparar_dtf_c02.py` | Preparación DTF de NO GRAVITY y **defringe** (quita el filo oscuro del fondo negro). Pasar siempre antes de dar un arte por listo. | ver cabecera |
 | `constructed-spirits/tools/armar_paquetes.py` | Arma paquetes de generación por pieza (carpetas con imágenes numeradas) para otra IA. | ver cabecera |
 | `coleccion-02/tools-gen_prompts.py` | Genera los prompts de las piezas de NO GRAVITY. Sirve de modelo. | |
+| `herramientas-arte/foto_intervenida.py` | **La de producción para arte fotográfico en semitono** (colección 03). Usa el motor de `trama.py` y hace las **dos tonalidades diseñadas**: en oscura la tinta dibuja las luces y en clara las sombras, con la noche que no se imprime como masa y la figura con su punto mínimo. Además: marcador lima sólido (con la foto rellenada debajo), bordes que se deshacen en puntos, fondo más suave que el protagonista (silueta real con rembg), título y frase del frente en sólido con la tipografía de la colección, y control DTF (alfa binario, hex exactos, cobertura del rectángulo y tela libre en la figura). Acepta un panel claro diseñado aparte (`foto_clara`). | `python foto_intervenida.py config.json` (modelo: `coleccion-03-oversize/piloto-los-de-siempre/config-v6.json`) |
+| `herramientas-arte/separar_arte_ia.py` | Separa para DTF un arte **completo que hizo la IA** (espalda y frente, prenda negra y blanca en una hoja 16:9): recorta por cajas, amplía a 300 ppp, pasa a las tintas exactas (vecino más cercano en Lab) con alfa binario, limpia motas de menos de 0,4 mm y mide la cobertura. Se usó en las **claras** de la colección 03. | `python separar_arte_ia.py config.json` (modelo: `coleccion-03-oversize/final/config-a-mi-ritmo-clara.json`) |
+| `herramientas-arte/separar_tonal.py` | **La de las oscuras de la colección 03.** Separa una foto en semitono a tres tintas con trama propia a 45° y celda en mm: la tinta del anillo (violeta) para los medios, la del centro (hueso) para las luces y el marcador (lima) sólido. Opciones: `zona_solida` (los sólidos solo donde hay texto, para que la foto nunca se vuelva masa y no se pierda el fondo detrás de las letras), `mascara` (borde orgánico que se deshace en puntos: nunca un cuadro), `celda_mm` (1,3 para que una figura chica se lea; 0,8 en los frentes), `nitidez`, `plano_std`, `curva`, `reparto_umbral` (con [0,45, 0,85] el hueso queda solo en las luces). | `python separar_tonal.py config.json` (modelo: `coleccion-03-oversize/final/config-a-mi-ritmo.json`) |
+| `herramientas-arte/mascara_organica.py` | Le quita el **cuadro** a un PNG ya separado (sobre todo las claras): fuera de una elipse con ruido, el borde vuelve a tramarse en puntos de 2 mm. Protege el marcador y los sólidos grandes de arriba (las letras). Con `rampa_cm`, la foto nace en puntos bajo el título, sin una fila recta ni bloques pegados a la letra. | `python mascara_organica.py ent.png sal.png cx cy rx ry 0.4 <base_del_título> "#3F7A00" 3` |
+| `herramientas-arte/letras_desde_oscura.py` | En la clara, cuando la noche de la foto se pega a las letras, las rehace con la forma de la mitad oscura de la hoja (donde la letra se separa limpia) y les deja un anillo de tela alrededor. | `python letras_desde_oscura.py hoja.jpg x0,y0,x1,y1(oscura) x0,y0,x1,y1(clara) clara.png <alto_letras>` (las dos cajas del mismo tamaño, la clara = la oscura + media hoja) |
 | `herramientas-arte/semitono.py` | **Prueba rápida**: semitono a toda una foto, versión oscura y clara, con cobertura medida. No es de producción (celda en px, sin luces sólidas). | `python semitono.py foto.png "TÍTULO" prefijo [celda]` |
 | `herramientas-arte/frente.py` | Prueba de la frase del frente en bloque, en las dos tonalidades. | `python frente.py "LÍNEA 1\|LÍNEA 2" prefijo` |
 
@@ -33,6 +38,7 @@ Todas se corren con Python 3.10 (`python`; con `-I` si leen archivos descargados
 
 | Herramienta | Para qué |
 |---|---|
+| `herramientas-arte/lamina_oversize.py` | Lámina de camiseta **oversize** plana (talla M, 60 × 74 cm, hombro caído), dibujada en local, de espalda y de frente, en tela oscura y clara, con el arte DTF a su medida real: espalda a 9 cm del cuello y frase a 10 cm del ruedo y 8 cm de la costura. También saca la versión de 360 px. |
 | `herramientas-arte/maqueta.py` | Maqueta rápida: borra el estampado de una camiseta de un tablero generado (inpaint) y pone el arte encima. Solo para mirar. |
 | `herramientas-fotos/mockup_tela.py` | Mockup de la prenda sola por color (las 4 bases de la colección). Sin créditos. |
 | `herramientas-fotos/estampar.py`, `estampar_tela.py`, `curvar.py` | Estampan el arte en una foto con perspectiva, pliegues, luz y grano, siguiendo la tela. Son del fotógrafo (`fotografo-toclex`). |
@@ -42,12 +48,12 @@ Todas se corren con Python 3.10 (`python`; con `-I` si leen archivos descargados
 
 ## 4. Programas y librerías instalados
 
-- **Python 3.10** con Pillow 12, NumPy 2.2, OpenCV 5.1 (incluye inpaint, morfología y contornos), fontTools 4.65, vtracer 1.0 (vectoriza un PNG a SVG) y reportlab 5.1 (PDF).
+- **Python 3.10** con Pillow 12, NumPy 2.2, OpenCV 5.1 (incluye inpaint, morfología y contornos), fontTools 4.65, vtracer 1.0 (vectoriza un PNG a SVG), reportlab 5.1 (PDF) y **rembg 2.0** con onnxruntime (silueta del protagonista de una foto; el modelo `isnet-general-use` es el que funcionó con las figuras de la colección 03 y se baja solo la primera vez, unos 170 MB, a `~/.u2net`).
 - **Blender** en `D:\Blender\` (render 3D; lo usan las prendas 3D).
 - **Node.js** y **Remotion** en `D:\Remotion\toclex` (video; trae su propio ffmpeg).
 - **ElevenLabs** (imágenes y video) por el conector MCP: gasta créditos del dueño, siempre con permiso y monto.
 
-**No están instalados** (instálalos si los necesitas, ver abajo): scikit-image, SciPy, rembg (quitar fondo), CairoSVG (SVG a PNG), ImageMagick, Inkscape, potrace y ffmpeg suelto.
+**No están instalados** (instálalos si los necesitas, ver abajo): scikit-image, SciPy, CairoSVG (SVG a PNG), ImageMagick, Inkscape, potrace y ffmpeg suelto.
 
 ## 5. Si te falta algo
 

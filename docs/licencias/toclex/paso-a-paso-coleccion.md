@@ -48,6 +48,8 @@ En la app, cada paso tiene su agente de IA con dos caminos: **Aquí mismo** y **
 
 ## Paso 2. Fotos en pareja (fotógrafo)
 
+**Antes del primer crédito (lección de OVERSIZE, 29-dic-2026).** Se escribe la lista de todo lo que sale de la sesión y para qué sirve cada imagen: fotos de producto, portada de la página (16:9 y 4:5), set de la colección, mockups por color y redes. Se busca qué imagen sirve para varias cosas, se suma el total con margen para una repetición y el dueño aprueba ese presupuesto una vez. El orden no se salta: pareja → escenografía elegida por el dueño (que sirve para las fotos, la portada y los mockups) → poses una por una → portada → mockups. En OVERSIZE se hizo una pose antes de elegir el set y se perdieron 764 créditos. El detalle está en el agente `fotografo-toclex` («Orden de la sesión de fotos»).
+
 1. **Primero se le pregunta al dueño qué modelos usar.** Puede elegir entre dos caminos:
    - usar la pareja que ya está en **Administración → Modelos** (en CS fueron Mateo y Valentina);
    - generar una pareja nueva que encaje con el tema de la colección. Antes se le muestra la cuota y se espera su aprobación. Los modelos nuevos quedan guardados en Administración → Modelos para usarlos en la campaña y en los videos.

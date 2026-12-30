@@ -1,0 +1,207 @@
+{
+ "hoja": "02-lo-hice-yo-4k-v2-corregida.jpg",
+ "salida": "lo-hice-yo-dtf-v3",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    140,
+    625,
+    1625,
+    2635
+   ],
+   "ancho_cm": 29,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.265
+    ],
+    [
+     0.35,
+     0.265,
+     0.68,
+     0.372
+    ]
+   ],
+   "mascara": {
+    "centro": [
+     0.5,
+     0.67
+    ],
+    "radio": [
+     0.6,
+     0.43
+    ],
+    "suave": 0.35,
+    "ruido": 0.09,
+    "ruido_cm": 3.5
+   }
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    1735,
+    1235,
+    2585,
+    1965
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.4
+    ]
+   ],
+   "suavizado": 0.3,
+   "celda_mm": 0.8,
+   "curva": 1.1,
+   "nitidez": 1.0,
+   "plano_std": 14,
+   "mascara": {
+    "centro": [
+     0.5,
+     0.74
+    ],
+    "radio": [
+     0.6,
+     0.36
+    ],
+    "suave": 0.35,
+    "ruido": 0.07,
+    "ruido_cm": 2
+   }
+  },
+  {
+   "nombre": "espalda-clara",
+   "caja": [
+    2859,
+    625,
+    4344,
+    2635
+   ],
+   "ancho_cm": 29,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "anillo": "violeta_medio",
+   "centro": "violeta_noche",
+   "marcador": "lima_noche",
+   "reparto": "tono",
+   "reparto_umbral": [
+    0.4,
+    0.75
+   ],
+   "curva": 1.2,
+   "tope": 0.85,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.265
+    ]
+   ],
+   "mascara": {
+    "centro": [
+     0.5,
+     0.67
+    ],
+    "radio": [
+     0.6,
+     0.43
+    ],
+    "suave": 0.35,
+    "ruido": 0.09,
+    "ruido_cm": 3.5
+   }
+  },
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    4455,
+    1235,
+    5305,
+    1965
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "anillo": "violeta_medio",
+   "centro": "violeta_noche",
+   "marcador": "lima_noche",
+   "reparto": "tono",
+   "reparto_umbral": [
+    0.4,
+    0.75
+   ],
+   "curva": 1.2,
+   "tope": 0.85,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.4
+    ]
+   ],
+   "suavizado": 0.3,
+   "celda_mm": 0.8,
+   "nitidez": 1.0,
+   "plano_std": 14,
+   "mascara": {
+    "centro": [
+     0.5,
+     0.74
+    ],
+    "radio": [
+     0.6,
+     0.36
+    ],
+    "suave": 0.35,
+    "ruido": 0.07,
+    "ruido_cm": 2
+   }
+  }
+ ]
+}

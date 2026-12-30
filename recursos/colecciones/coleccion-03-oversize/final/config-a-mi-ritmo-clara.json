@@ -1,0 +1,40 @@
+{
+ "hoja": "02-a-mi-ritmo-2k-v1.jpg",
+ "salida": "a-mi-ritmo-dtf",
+ "artes": [
+  {
+   "nombre": "espalda-clara",
+   "caja": [
+    1428,
+    279,
+    2170,
+    1318
+   ],
+   "ancho_cm": 30,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "marcador": "lima_noche"
+  },
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    2241,
+    619,
+    2643,
+    982
+   ],
+   "ancho_cm": 11,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "marcador": "lima_noche"
+  }
+ ]
+}

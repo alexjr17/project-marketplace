@@ -1,0 +1,13 @@
+{"hoja": "03-los-de-siempre-4k-v1.jpg", "salida": "los-de-siempre-dtf",
+ "artes": [
+  {"nombre": "espalda-oscura", "caja": [205, 285, 2515, 2408], "ancho_cm": 32, "fondo": "#000000",
+   "tintas": {"violeta": "#AA72FF", "hueso": "#EEE8DC", "lima": "#B7E33A"}, "protegidas": ["lima"],
+   "foto": [283, 635, 2444, 2408], "banda_cm": 2.2, "celda_mm": 2.0},
+  {"nombre": "frente-oscura", "caja": [1600, 2458, 2525, 2965], "ancho_cm": 12.8, "fondo": "#000000",
+   "tintas": {"violeta": "#AA72FF", "lima": "#B7E33A"}},
+  {"nombre": "espalda-clara", "caja": [2925, 285, 5235, 2408], "ancho_cm": 32, "fondo": "#FFFFFF",
+   "tintas": {"violeta_noche": "#3B1A78", "violeta_medio": "#7C4DDB", "lima_noche": "#3F7A00"}, "protegidas": ["lima_noche"],
+   "foto": [3002, 635, 5157, 2408], "banda_cm": 2.2, "celda_mm": 2.0},
+  {"nombre": "frente-clara", "caja": [4290, 2458, 5240, 2965], "ancho_cm": 12.8, "fondo": "#FFFFFF",
+   "tintas": {"violeta_noche": "#3B1A78", "lima_noche": "#3F7A00"}}
+ ]}

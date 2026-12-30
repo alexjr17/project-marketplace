@@ -1,0 +1,57 @@
+{
+ "hoja": "02-lo-hice-yo-4k-v2-corregida.jpg",
+ "salida": "lo-hice-yo-dtf-v3",
+ "artes": [
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    4455,
+    1235,
+    5305,
+    1965
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   },
+   "anillo": "violeta_medio",
+   "centro": "violeta_noche",
+   "marcador": "lima_noche",
+   "reparto": "tono",
+   "reparto_umbral": [
+    0.3,
+    0.6
+   ],
+   "curva": 0.9,
+   "tope": 1.0,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.4
+    ]
+   ],
+   "suavizado": 0.3,
+   "celda_mm": 0.8,
+   "nitidez": 1.3,
+   "plano_std": 14,
+   "mascara": {
+    "centro": [
+     0.5,
+     0.74
+    ],
+    "radio": [
+     0.6,
+     0.36
+    ],
+    "suave": 0.35,
+    "ruido": 0.07,
+    "ruido_cm": 2
+   }
+  }
+ ]
+}

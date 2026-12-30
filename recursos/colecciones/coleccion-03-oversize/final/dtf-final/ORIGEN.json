@@ -1,0 +1,45 @@
+{
+ "01-pieza-unica": {
+  "espalda-oscura": "pieza-unica-dtf-v3/espalda-oscura.png",
+  "frente-oscura": "pieza-unica-dtf-v3/frente-oscura.png",
+  "espalda-clara": "pieza-unica-dtf/espalda-clara.png",
+  "frente-clara": "pieza-unica-dtf/frente-clara.png"
+ },
+ "02-a-mi-ritmo": {
+  "espalda-oscura": "a-mi-ritmo-dtf/espalda-oscura.png (hoja 02-a-mi-ritmo-2k-v1.jpg)",
+  "frente-oscura": "a-mi-ritmo-dtf/frente-oscura.png",
+  "espalda-clara": "a-mi-ritmo-dtf/espalda-clara-sin-cuadro.png (letras rehechas desde la oscura)",
+  "frente-clara": "a-mi-ritmo-dtf/frente-clara.png",
+  "configs": "config-a-mi-ritmo.json + config-a-mi-ritmo-clara.json; mascara_organica 0.5 0.68 0.56 0.37 0.4 0.30; letras_desde_oscura 0.42"
+ },
+ "03-los-de-siempre": {
+  "espalda-oscura": "los-de-siempre-dtf-v3/espalda-oscura.png",
+  "frente-oscura": "los-de-siempre-dtf-v3/frente-oscura.png",
+  "espalda-clara": "los-de-siempre-dtf-v2/espalda-clara.png",
+  "frente-clara": "los-de-siempre-dtf-v2/frente-clara.png"
+ },
+ "04-sin-ruido": {
+  "espalda-oscura": "sin-ruido-dtf-v3/espalda-oscura.png",
+  "frente-oscura": "sin-ruido-dtf-v3/frente-oscura.png",
+  "espalda-clara": "sin-ruido-dtf-v3/espalda-clara-sin-cuadro.png",
+  "frente-clara": "sin-ruido-dtf-v2/frente-clara.png"
+ },
+ "05-sin-miedo": {
+  "espalda-oscura": "sin-miedo-dtf-v4/espalda-oscura.png (config-sin-miedo-v4o.json, con máscara orgánica: sin cuadro)",
+  "frente-oscura": "sin-miedo-dtf-v3/frente-oscura.png",
+  "espalda-clara": "sin-miedo-dtf-v4/espalda-clara.png (la v2 con mascara_organica y rampa de 3 cm bajo el título: sin cuadro)",
+  "frente-clara": "sin-miedo-dtf-v2/frente-clara.png"
+ },
+ "06-en-paz": {
+  "espalda-oscura": "en-paz-dtf-v4/espalda-oscura.png (config-en-paz-v4o.json, con máscara orgánica: sin cuadro)",
+  "frente-oscura": "en-paz-dtf-v3/frente-oscura.png",
+  "espalda-clara": "en-paz-dtf-v4/espalda-clara.png (la v2 con mascara_organica y rampa de 3 cm bajo el título: sin cuadro)",
+  "frente-clara": "en-paz-dtf-v2/frente-clara.png"
+ },
+ "07-la-promesa": {
+  "espalda-oscura": "la-promesa-dtf-v4/espalda-oscura.png (config-la-promesa-v4o.json, con máscara orgánica: sin cuadro)",
+  "frente-oscura": "la-promesa-dtf-v3/frente-oscura.png",
+  "espalda-clara": "la-promesa-dtf-v4/espalda-clara.png (la v2 con mascara_organica y rampa de 3 cm bajo el título: sin cuadro)",
+  "frente-clara": "la-promesa-dtf-v2/frente-clara.png"
+ }
+}

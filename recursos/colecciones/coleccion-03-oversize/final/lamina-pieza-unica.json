@@ -1,0 +1,7 @@
+{"salida": "01-pieza-unica-lamina-v1.jpg",
+ "titulo": "PIEZA ÚNICA · rótulo de barrio sobre la foto · Nano Banana 3 4K separado a tintas",
+ "medida_espalda": "30 × 41 cm", "medida_frente": "9,5 × 11,5 cm",
+ "filas": [
+  {"tela": "#151515", "nombre": "Negro", "espalda": "pieza-unica-dtf/espalda-oscura.png", "frente": "pieza-unica-dtf/frente-oscura.png"},
+  {"tela": "#F4F3F0", "nombre": "Blanco", "espalda": "pieza-unica-dtf/espalda-clara.png", "frente": "pieza-unica-dtf/frente-clara.png"}
+ ]}

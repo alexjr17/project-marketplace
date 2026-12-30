@@ -1,0 +1,27 @@
+LOS DE SIEMPRE · arte completo (espalda + frente + textos, prenda negra y prenda blanca) · Nano Banana 3, 16:9, resolución normal
+Versión 2 · 2026-12-29 · La IA genera todo; en local solo se separa, se limpia a tintas exactas y se ubica.
+
+One single 16:9 print-artwork sheet split vertically into TWO halves. LEFT HALF: solid pure black background #000000 (artwork for a BLACK oversized t-shirt). RIGHT HALF: solid pure white background #FFFFFF (artwork for a WHITE oversized t-shirt). No t-shirts, no mockups, no frames, no borders, no labels: only the flat print artwork. Both halves contain exactly the same design, same photo, same people, same pose, same marks in the same places, each colored for its fabric.
+
+Each half holds TWO artworks: the BACK print, big, filling the left two thirds of that half; and the FRONT print, small, in the lower right corner of that half, with clear empty space between them.
+
+BACK PRINT (portrait, about 1:1.1):
+- At the top, the title "LOS DE SIEMPRE" in one line, ultra bold condensed sans-serif poster type (like Anton), all caps, tight spacing, solid flat ink, perfectly spelled, as wide as the photo below.
+- Under the title, overlapping it slightly, a real candid documentary street photograph at night: five young friends seen from behind on a working-class Latin American neighborhood corner, arms over each other's shoulders, loose oversized hoodies, wide jeans, two plain caps with no logos; androgynous gender-neutral slim builds, faces not visible. Behind them plain clean closed metal shop shutters (no graffiti, no writing), a concrete utility pole with tangled wires, one streetlamp lighting them from above, wet asphalt. At the left and right edges two blurred people holding phones up, partly cut by the frame.
+- The photo is rendered as a COARSE SCREEN-PRINT HALFTONE of round solid dots (big visible dots, like a vintage street poster), and its outer edges dissolve into smaller and smaller dots into the background: no rectangle, no hard edge. The fabric shows between the dots.
+- Hand-drawn intervention over the photo with a thick spray-paint marker, SOLID FLAT ink, NOT halftone, opaque, clean edges: one big loose oval line enclosing the five friends (start and end overlap on the left, two short drips at the bottom right), a small simple crown above each of the five heads, a big X over each of the two blurred people at the edges, and a small crescent moon in the upper right sky.
+
+FRONT PRINT (small, landscape): the phrase on two stacked lines "LOS MISMOS" / "DE LA FOTO" in the same ultra bold condensed poster type, solid flat ink, perfectly spelled, enclosed by one loose hand-drawn spray-marker oval like the one on the back, solid flat ink with one short drip. Nothing else on the front.
+
+COLORS, LEFT HALF (black fabric), only these flat inks:
+- title: bone white #EEE8DC;
+- photo halftone: violet #AA72FF for the midtones and bone white #EEE8DC dots for the highlights (lamp light on hoods, shoulders and caps); shadows and night sky are the black background;
+- marker marks (oval, crowns, X, moon, front oval): lime #B7E33A;
+- front phrase: violet #AA72FF.
+COLORS, RIGHT HALF (white fabric), designed for white, NOT an inverted negative of the left:
+- title: deep violet #3B1A78;
+- photo halftone: deep violet #3B1A78 dots for the shadows (folds, dark jeans, space between bodies, shadows under their feet) and mid violet #7C4DDB dots for the midtones; the lit parts of the hoodies stay white; the night sky, shutters and far street are almost white, barely suggested, so the group is the clearest shape; no big dark masses;
+- marker marks: dark lime green #3F7A00;
+- front phrase: deep violet #3B1A78.
+
+Only the text "LOS DE SIEMPRE", "LOS MISMOS" and "DE LA FOTO" may appear, each written twice (once per half), spelled exactly. No other letters, words or numbers. DO NOT INCLUDE: graffiti, tags, brand logos, cars, skulls, weapons, anarchy symbol, star in a circle, manga or anime style, bare torsos, gendered bodies, faces looking at the camera, skin tones in color, any color outside the hex codes above, gradients, transparency, glow, smoke, film grain.

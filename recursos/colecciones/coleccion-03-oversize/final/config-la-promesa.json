@@ -1,0 +1,70 @@
+{
+ "hoja": "07-la-promesa-4k-v1.jpg",
+ "salida": "la-promesa-dtf",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    110,
+    723,
+    1653,
+    2335
+   ],
+   "ancho_cm": 32,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   }
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    1794,
+    1167,
+    2596,
+    1957
+   ],
+   "ancho_cm": 11,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   }
+  },
+  {
+   "nombre": "espalda-clara",
+   "caja": [
+    2829,
+    723,
+    4387,
+    2340
+   ],
+   "ancho_cm": 32,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   }
+  },
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    4515,
+    1168,
+    5316,
+    1956
+   ],
+   "ancho_cm": 11,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   }
+  }
+ ]
+}

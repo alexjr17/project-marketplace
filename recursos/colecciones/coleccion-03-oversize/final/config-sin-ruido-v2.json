@@ -1,0 +1,70 @@
+{
+ "hoja": "04-sin-ruido-4k-v2.jpg",
+ "salida": "sin-ruido-dtf-v2",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    140,
+    480,
+    1627,
+    2625
+   ],
+   "ancho_cm": 29,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   }
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    1736,
+    1078,
+    2581,
+    2070
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   }
+  },
+  {
+   "nombre": "espalda-clara",
+   "caja": [
+    2859,
+    481,
+    4346,
+    2624
+   ],
+   "ancho_cm": 29,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   }
+  },
+  {
+   "nombre": "frente-clara",
+   "caja": [
+    4448,
+    1078,
+    5309,
+    2075
+   ],
+   "ancho_cm": 10.5,
+   "fondo": "#FFFFFF",
+   "tintas": {
+    "violeta_noche": "#3B1A78",
+    "violeta_medio": "#7C4DDB",
+    "lima_noche": "#3F7A00"
+   }
+  }
+ ]
+}

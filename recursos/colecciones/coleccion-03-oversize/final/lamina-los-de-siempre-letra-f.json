@@ -1,0 +1,9 @@
+{"salida": "03-los-de-siempre-lamina-letra-f.jpg",
+ "titulo": "LOS DE SIEMPRE · letra F en el diseño 4K · arriba título Anton, abajo título gótico",
+ "medida_espalda": "32 × 30 cm", "medida_frente": "12,8 × 7 cm",
+ "filas": [
+  {"tela": "#151515", "nombre": "Negro", "espalda": "los-de-siempre-dtf/espalda-oscura.png", "frente": "los-de-siempre-dtf/letra-f/frente-oscura.png"},
+  {"tela": "#F4F3F0", "nombre": "Blanco", "espalda": "los-de-siempre-dtf/espalda-clara.png", "frente": "los-de-siempre-dtf/letra-f/frente-clara.png"},
+  {"tela": "#151515", "nombre": "Negro", "espalda": "los-de-siempre-dtf/letra-f/espalda-oscura-titulo-gotico.png", "frente": "los-de-siempre-dtf/letra-f/frente-oscura.png"},
+  {"tela": "#F4F3F0", "nombre": "Blanco", "espalda": "los-de-siempre-dtf/letra-f/espalda-clara-titulo-gotico.png", "frente": "los-de-siempre-dtf/letra-f/frente-clara.png"}
+ ]}

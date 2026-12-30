@@ -1,0 +1,69 @@
+{
+ "hoja": "03-los-de-siempre-4k-v2-titulo-detras.jpg",
+ "salida": "los-de-siempre-dtf-v3",
+ "artes": [
+  {
+   "nombre": "espalda-oscura",
+   "caja": [
+    140,
+    895,
+    1635,
+    2635
+   ],
+   "ancho_cm": 32,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ]
+  },
+  {
+   "nombre": "frente-oscura",
+   "caja": [
+    1730,
+    1235,
+    2595,
+    1895
+   ],
+   "ancho_cm": 12.8,
+   "fondo": "#000000",
+   "tintas": {
+    "violeta": "#AA72FF",
+    "hueso": "#EEE8DC",
+    "lima": "#B7E33A"
+   },
+   "anillo": "violeta",
+   "centro": "hueso",
+   "marcador": "lima",
+   "reparto": "tono",
+   "espacio": "srgb",
+   "reparto_umbral": [
+    0.12,
+    0.5
+   ],
+   "plano_std": 14,
+   "celda_mm": 0.8,
+   "zona_solida": [
+    [
+     0,
+     0,
+     1,
+     0.47
+    ]
+   ],
+   "suavizado": 0.3,
+   "curva": 1.1,
+   "nitidez": 1.0
+  }
+ ]
+}
