@@ -2,6 +2,33 @@
 
 Este es el camino completo de una colección, desde la idea hasta la campaña lista para publicar. Sale de lo que se hizo con la Colección 01 (CONSTRUCTED SPIRITS). Cada colección nueva sigue los mismos pasos. Las piezas que se entregan son siempre las mismas, pero cada colección las cuenta a su manera.
 
+## Cómo se arranca (después de MARKED, 30-dic-2026)
+
+La Colección 03 MARKED tuvo 7 diseños y costó 26.328 créditos, más que CS y NG con 12: se botó un 33 % y el dueño hizo 45 correcciones. Casi todo vino del orden roto y de que la sesión principal hizo el trabajo de los agentes sin sus reglas. El análisis completo está en `retrospectiva-coleccion-03.md`. Desde ahora:
+
+- **El dueño dice «hagamos una colección» y se usa la skill `coleccion-toclex`.** La skill conduce los pasos en orden y en cada uno dice qué se necesita del dueño para empezar, qué deciden los agentes, qué cuesta y con qué se cierra.
+- **Paso 0 primero, con una sola pregunta al dueño que lo pide todo:**
+  - prenda y referencia real del proveedor;
+  - número de diseños, cerrado;
+  - inspiración;
+  - precio;
+  - colores de venta;
+  - fecha tentativa;
+  - inventario o bajo pedido;
+  - pareja;
+  - cuenta de ElevenLabs y presupuesto total de créditos.
+
+  En MARKED el precio, los colores y la referencia de la prenda llegaron al final, y eso obligó a rehacer.
+- **Orden fijo:** concepto → dirección de arte y piloto → arte final, DTF y tonalidades → productos y 7 colores → pareja y set → poses y estampado → mockups → portada → campaña → reels y clips → producción.
+- **Cada colección lleva su `recursos/colecciones/<coleccion>/ESTADO.md`.** Ahí se anota el paso actual, lo que aprobó el dueño, los créditos gastados contra el presupuesto y lo que falta. Un paso no empieza si el anterior no está cerrado ahí.
+- **Los agentes hacen el trabajo y el revisor lo cuestiona.**
+  - Antes de cada gasto y al cerrar cada paso, la sesión principal pasa el plan o la entrega a `revisor-coleccion-toclex`.
+  - Si el revisor dice «corregir» o «parar», se corrige antes de mostrarle nada al dueño.
+  - Los subagentes pueden quedar bloqueados por el permiso del modo automático al usar ElevenLabs. En ese caso dejan el prompt listo y la generación la lanza la sesión principal.
+- **Una sesión dedicada por colección.** En MARKED el resumen automático de la conversación borró reglas 16 veces porque la sesión mezclaba otros temas.
+- **Tope de vueltas:** si algo se rechaza 2 veces con la misma técnica, se cambia de técnica o de idea.
+- **Las lecciones van al archivo del agente y a este documento.** Las dos copias de cada agente (`.claude/agents/` del repo y `C:\Users\Kondory\.claude\agents\`) se mantienen iguales, comprobado con `diff`.
+
 Reglas que valen en todos los pasos:
 
 - **Lo creativo y lo técnico lo deciden los agentes.** Al dueño solo se le pregunta lo de negocio (fechas, precios, canales) y se le piden las aprobaciones.
@@ -22,6 +49,7 @@ Reglas que valen en todos los pasos:
 | `fotografo-toclex` | Fotos en pareja (Mateo y Valentina) con el arte estampado | `.claude/agents/fotografo-toclex.md` |
 | `campana-toclex` | Plan de campaña, estilo visual, textos comerciales, calendario | `.claude/agents/campana-toclex.md` |
 | `estudio-video-toclex` | Clips con modelos en movimiento, reel con música y marca | `.claude/agents/estudio-video-toclex.md` |
+| `revisor-coleccion-toclex` | Cuestiona cada plan antes de gastar y cada entrega antes de mostrarla | `.claude/agents/revisor-coleccion-toclex.md` |
 
 Antes de lanzar un agente, se lee su archivo y se corrige si no sabe lo último. Si se cambia, se cambian las dos copias: la de `C:\Users\Kondory\.claude\agents\` y la del repo raíz en `.claude/agents/`.
 
@@ -33,7 +61,7 @@ Antes de lanzar un agente, se lee su archivo y se corrige si no sabe lo último.
    - Las imágenes se generan en ElevenLabs con los créditos del dueño, o con ChatGPT o Gemini. Para ChatGPT o Gemini se arma un paquete: una carpeta por foto e imágenes numeradas.
 4. **PNG para DTF.** Fondo transparente y medidas de la camiseta básica (pecho 9×9 cm, espalda 30×38 cm). Se revisan los bordes con zoom sobre fondo claro y sobre color, para que no quede el filo negro del fondo.
 5. **Dos tonalidades.** Una para prenda oscura y su par para prenda blanca, tinta por tinta. En la app: menú de la colección → **Crear versión clara**, que deja en cada diseño la variante «Versión clara» sin tocar el original.
-6. **Colores de prenda.** Menú de la colección → **Proponer colores de prenda**. El agente de color mide cada diseño, en su versión oscura y en la clara, sobre cada color de tela de la tienda. Propone 7 colores para ver el diseño en el editor de arte, repartidos entre las dos versiones. De esos 7, marca 4 como variantes, que son las que se venden: 2 con la versión oscura y 2 con la clara. Primero los que quedan bien y después los más comerciales. Todo se guarda con el diseño, en la base de datos.
+6. **Colores de prenda (siempre 7 por diseño: 4 a la venta y 3 de muestra; en MARKED se cargaron 4 y el dueño lo reclamó dos veces).** Menú de la colección → **Proponer colores de prenda**. El agente de color mide cada diseño, en su versión oscura y en la clara, sobre cada color de tela de la tienda. Propone 7 colores para ver el diseño en el editor de arte, repartidos entre las dos versiones. De esos 7, marca 4 como variantes, que son las que se venden: 2 con la versión oscura y 2 con la clara. Primero los que quedan bien y después los más comerciales. Todo se guarda con el diseño, en la base de datos.
    - En cada color el dueño elige qué versión del diseño lleva, porque a veces la oscura queda mejor en una tela clara. También elige cuáles son variantes. Las variantes salen en «Variantes» y al crear el producto.
    - Un color queda «con cuidado» si se lee menos del 90 % del arte o si se pierde la tinta de acento (por ejemplo, el cobalto sobre una tela azul).
    - Siempre son 2 oscuros y 2 claros. Si ningún otro oscuro pasa la medición, entra la tela que mejor conserva el arte y sus acentos. En CS todos los diseños llevan Negro, Blanco y Beige. El segundo oscuro es Azul Marino en seis diseños (02, 05, 06, 07, 08 y 09). En los otros seis es Vinotinto: ningún oscuro pasaba la medición, y en vinotinto es donde mejor se conservan el arte y el cobalto.
@@ -86,6 +114,8 @@ Es la foto que muestra la colección entera en la tienda web: la portada de la p
 4. Una toma 16:9 para computador y, si el corte de celular queda chico, una segunda en 4:5 con la misma escena; lo importante al centro.
 5. Primero dos pruebas baratas de composición (gpt-image-2 1K low, ~126 créditos cada una) y después una sola final con Nano Banana 3 en 2K, con la foto de la pareja en el set y la prueba elegida de referencia (en CS: 382 créditos con 3 referencias; en NO GRAVITY: 305 con 2).
    - La de celular 4:5 sale recortando la 16:9 (1224 × 1530) si la escena cabe; solo si no cabe se genera otra.
+   - Las referencias van juntas en **una sola lámina chica** (unos 1536 × 1024): en MARKED, tres referencias sueltas estimaban 689 créditos por prueba y la lámina, 252 (se cobraron 126). La luz de la final se toma de las fotos con modelo ya aprobadas (en MARKED, flash directo y luz blanca), no de la prueba.
+   - Con camiseta y pantalón negros, `detectar_camiseta.py` puede pegar la camiseta al pantalón: revisar el `--ver` y, si pasa, marcar a mano el ruedo y cortar la máscara bajo el ruedo.
 6. Se guarda como `imagen-principal-16x9.jpg` y `imagen-principal-4x5.jpg` en la carpeta de la colección (mesa de trabajo).
 7. **Se sube en la app:** Administración → Colecciones → la colección → acordeón **«Portada de la colección»**: una para computador (16:9) y otra para celular (4:5); si falta la de celular, se usa la de computador. Se puede subir directo en producción, sin seeder (en CS se subió con `ToclexImagenPrincipalSeeder`, antes de que existiera el botón).
 8. **El inicio de la tienda solo muestra lo que está en la base de datos:** la portada de la colección arriba (si no hay, la foto del producto más nuevo) y el muro «Hecho para usarse» con las fotos con modelo de los productos (se oculta si hay menos de 4). Nada de fotos de stock.
@@ -103,7 +133,7 @@ Los agentes no tocan la base de datos: los productos los crea la sesión princip
    - **Fotos, hasta 2 por color:** el color principal lleva las fotos con modelo (la espalda primero, con zoom); los otros colores, el mockup de espalda y de frente en ese color.
    - **La colección queda como etiqueta** y el diseño enlazado a su producto.
 2. **Descripción comercial.** El gancho y el texto de cada diseño se escriben con las reglas «Cómo escribes» del agente `campana-toclex` (prueba de la calle) y se guardan en `<coleccion>/productos/descripciones.json`. Debajo va, igual en todos: qué es la camiseta (el diseño en la espalda y el escudo en el pecho, DTF, hecha en Sucre), los otros colores, las tallas y «¿Dudas con la talla? Escríbenos por WhatsApp».
-3. **Precio:** lo decide el dueño (en CS y en NO GRAVITY, $45.000 de lanzamiento, pendiente de ajustar con el costo real del empaque).
+3. **Precio:** se pide en el paso 0, nunca al crear el producto (en MARKED se creó con $50.000 provisional y el real era $60.000). Lo decide el dueño (en CS y en NO GRAVITY, $45.000 de lanzamiento, pendiente de ajustar con el costo real del empaque).
 4. **Inventario o bajo pedido:** es decisión de negocio, se le pregunta al dueño.
    - Con inventario: el producto queda sin existencias y sale como AGOTADO hasta que se cargue stock (así quedó CS).
    - Bajo pedido: el producto tiene prendido «Vender bajo pedido (sin inventario)». Se compra aunque tenga 0 existencias, lleva la etiqueta «Bajo pedido», la descripción dice «Se estampa al recibir tu pedido» y al pagar no descuenta inventario. El POS y Fábrica siguen con su control de stock. Así quedó NO GRAVITY.
@@ -162,7 +192,7 @@ Los títulos cambian según el tema (en CS: «La grieta», «La luz»). El total
 
 ## Paso 7. Reels (Remotion, sin créditos)
 
-1. Los reels 1 a 4 se hacen en `D:\Remotion\toclex` con el arte exacto, las fotos de la pareja, el logo oficial y **el eslogan de la marca**, nunca escrito a mano: sale de `BrandIdentityService::SLOGAN` (hoy «Hazlo tuyo») con `node tools/slogan.mjs`, que genera `src/campana/marca.ts`. Si el eslogan cambia, se corre antes de renderizar.
+1. Los reels 1 a 4 se hacen en `D:\Remotion\toclex` con el arte exacto, las fotos de la pareja, el logo oficial y **el eslogan de la marca**, nunca escrito a mano: hoy «Hazlo tuyo», guardado en `general_settings.slogan` y copiado en `src/campana/marca.ts`. (En MARKED `tools/slogan.mjs` falló y `BrandIdentityService::SLOGAN` ya no existe: si el eslogan cambia, se actualiza `marca.ts` antes de renderizar.)
 2. El video se entrega en 1080×1920, a 30 fps y en menos de 20 MB.
 3. Gancho en los primeros 0–2 s, el producto antes de los 3 s, el llamado a comprar al final y el logo en una esquina.
 4. Sin voz, a menos que el dueño la pida (la locutora es Salomé).

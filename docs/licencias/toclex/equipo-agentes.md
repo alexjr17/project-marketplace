@@ -17,6 +17,7 @@ Quién hace qué para que la marca funcione por todos los lados. Los agentes de 
 | `fotografo-toclex` | Fotografía | Fotos con modelo en pareja, láminas y mockups por color |
 | `estudio-video-toclex` | Video | Reels de campaña en Remotion (con IA de video solo con monto autorizado) |
 | `campana-toclex` | Lanzamientos | Plan de campaña de cada colección, fechas según festivos y quincenas, calendario que la app programa sola |
+| `revisor-coleccion-toclex` | Control de colecciones | Cuestiona cada plan antes de gastar créditos y cada entrega antes de mostrarla al dueño, contra el paso a paso y los errores de MARKED; veredicto seguir / corregir / parar |
 | `community-toclex` | Marca y comunidad | Plan semanal de contenido de marca sin depender de productos, piezas listas, rutina de interacción, aliados locales e informe de resultados |
 | `auditor-tienda-toclex` | Tienda online | Recorre toclex.com como comprador (celular y computador): camino de compra, productos, velocidad, Google, confianza y tienda lista antes de cada lanzamiento |
 | `disenador-tienda-toclex` | Diseño de la tienda | Rediseña de verdad la portada y las páginas de la tienda (estructura, layout, cómo se muestran productos y colecciones) y lo construye en el código, con capturas revisadas; cuestiona la estructura antes que los textos |
@@ -25,7 +26,7 @@ Quién hace qué para que la marca funcione por todos los lados. Los agentes de 
 
 ## Cómo se conectan
 
-- **Colección nueva:** director de colección → fotógrafo → campaña (+ estudio de video) → «Programar en redes» en la app.
+- **Colección nueva:** el dueño dice «hagamos una colección» y la sesión principal usa la skill `coleccion-toclex`: paso 0 con todos los datos de negocio → director → productos → fotógrafo → campaña (+ estudio de video) → «Programar en redes». El revisor entra antes de cada gasto y al cerrar cada paso, y el estado queda en `recursos/colecciones/<coleccion>/ESTADO.md`.
 - **Semana a semana:** community arma el contenido de marca; no pisa los días de lanzamiento de campaña.
 - **Atención:** los agentes de la app responden; atención revisa lo que respondieron y corrige la base de conocimiento y sus reglas; las preguntas repetidas en redes pasan de community a atención y vuelven como contenido útil.
 

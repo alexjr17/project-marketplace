@@ -1,0 +1,537 @@
+{
+  "idea": "Marca lo tuyo.",
+  "objective": "Vender la primera tanda de MARKED (7 camisetas oversize) en toclex.com y por WhatsApp con link de pago de Wompi, sin pauta. Mostrar que TOCLEX ya tiene una línea oversize de calle, distinta de la básica de CS y NG. Antes de D0 la expectativa junta contactos de WhatsApp y notificaciones para avisarles el día D.",
+  "audience": "Gente de 18 a 35 años de Sincelejo, Sampués y la costa que se viste oversize y de calle, sale de noche con su gente, ve ropa en Instagram y TikTok y compra por chat. Quiere una camiseta grande que diga algo de quien la lleva sin gritarlo. Segundo público: quien regala a su amigo de siempre, a su pareja o a su mamá.",
+  "truth": "Cada camiseta es una escena de la calle de noche, en puntos violeta y hueso, que una mano marca con marcador lima: el que no es copia, el que va a su ritmo, los de siempre, la una de cien, el que dejó el miedo atrás, lo que nace de lo que se fue y la promesa. Foto en la espalda, frase adelante, una lunita escondida en cada una. Oversize, unisex, hechas en Sucre.",
+  "tone": "Como alguien de la tienda que también sale de noche: corto, seguro, sin gritar. Se habla de la camiseta (espalda, frase adelante, oversize, colores) y de lo que marca de quien la lleva (su estilo, su ritmo, su gente, su palabra). Nada de «trama», «semitono» ni «intervención» en los textos de venta. Antes de D0 nunca se promete compra.",
+  "visual": [
+    "Siempre la noche de la colección: la esquina con poste, cortinas metálicas y asfalto mojado (sceneImage, set/set-esquina-2k.jpg y set/set-calle-mojada-2k.jpg) o las fotos de la pareja; nada de fondos planos de estudio ni de stock.",
+    "Siempre la pareja Joel y Keila, juntos, con la camiseta de la colección y pantalón negro; Mateo, Valentina, Samuel y Sara son de las otras colecciones.",
+    "La trama: el texto se apoya en una banda de puntos de noche que se deshace hacia la foto, como el estampado se deshace en la tela. Sin degradados lisos ni viñetas.",
+    "La mano: trazos de marcador lima #B7E33A hechos a pulso (círculo que no cierra y gotea, flecha, corona, subrayado, X). Nunca cruzan el estampado ni la cara; marcan el número, la palabra o el lugar.",
+    "Titular en Anton en mayúsculas, hueso #EEE8DC con la sombra violeta #AA72FF desplazada, igual que las espaldas; acento en Permanent Marker lima, girado unos 4°; microtexto en mayúsculas espaciadas con la barra violeta delante.",
+    "Alineado a la izquierda, como la frase del frente. Márgenes de 72 px en 1080 de ancho; máximo 2 líneas de titular y 1 de acento.",
+    "La prenda ocupa del 75 al 90 % del ancho: fotos de la pareja a sangre o recortes del arte a 84 %; los colores van en grupo, tocándose.",
+    "Logo oficial claro abajo a la derecha (46 px de alto) con el eslogan de Configuración en mayúsculas debajo; nunca redibujado.",
+    "En los reels la marca se dibuja sola (trazo de 0,4 s) y la cámara empuja despacio hacia el estampado; cortes secos al compás. Nada flota (NO GRAVITY) ni golpea (CS).",
+    "En 9:16 nada importante en los 250 px de arriba, los 340 px de abajo ni los 120 px de la derecha. En la prenda nunca va número ni el nombre de la colección; en las piezas sí.",
+    "Ruta de compra desde D0: toclex.com primero y WhatsApp como segunda vía. Antes de D0: activar notificaciones o escribir para que les avisemos."
+  ],
+  "launchDate": "2027-04-16",
+  "scheduledTime": "12:00",
+  "pieces": [
+    {
+      "type": "post",
+      "title": "Teaser 1 · Todos iguales",
+      "phase": "expectativa",
+      "day": "D-3",
+      "format": "4:5, 1080x1350 + estado 9:16",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "purpose": "Abrir la expectativa con la idea sin mostrar la camiseta: en un paradero todos van iguales y uno solo está marcado.",
+      "uses": "Hecha en lote local (salida/teaser-1-todos-iguales/): escena del paradero del arte aprobado de 01 PIEZA ÚNICA, sin título, sobre la calle mojada del set pasada a trama. 0 créditos.",
+      "copy": "Placa: TODOS IGUALES. / menos uno. + MARKED · FALTAN 3 DÍAS. Caption: Todos iguales. Menos uno.\nEl viernes sale MARKED, la nueva colección de TOCLEX: 7 camisetas oversize con escenas de la calle de noche, marcadas a mano en verde lima. Faltan 3 días.\nEscríbenos por WhatsApp y te avisamos primero.\n#TOCLEX #HazloTuyo #Marked. Estado de WhatsApp: En 3 días sale MARKED, la nueva colección de TOCLEX. ¿Quieres verla antes? Respóndeme este estado y te aviso."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 1 · Teaser",
+      "phase": "expectativa",
+      "day": "D-2",
+      "format": "9:16, 1080x1920; portada 4:5 centrada",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook",
+        "whatsapp"
+      ],
+      "purpose": "Intriga en movimiento: la mano marca, una por una, lo que importa en tres escenas; cierra con la idea.",
+      "uses": "videos-toclex con Remotion, sin voz ni clips de IA: calle mojada del set, recortes del arte de 01, 02 y 03 (el trazo lima se dibuja solo encima), foto 9:16 de espalda de 01. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo en su propia línea; ningún trazo lima cruza el estampado.",
+      "copy": "0-1,5 s: calle mojada vacía, empuje lento; texto TODOS IGUALES. 1,5-4 s: el paradero de PIEZA ÚNICA, el marcador dibuja la corona y las flechas; texto MENOS UNO. 4-6 s: A MI RITMO, el círculo se dibuja alrededor del que cruza; texto A SU RITMO. 6-8 s: LOS DE SIEMPRE, el círculo abraza a los cinco y las X tachan a los de la foto; texto LOS DE SIEMPRE. 8-10 s: la pareja de espaldas con PIEZA ÚNICA, la cámara se acerca al estampado; texto MARCA LO TUYO. 10-12 s: la esquina del set + logo; texto MARKED · FALTAN 2 DÍAS. Movimiento: cortes secos al compás y el trazo lima que se dibuja en 0,4 s; nada flota (eso es de NO GRAVITY). Portada 4:5: TODOS IGUALES. / menos uno. + Faltan 2 días. Caption: Todos iguales. Menos uno.\nEn 2 días sale MARKED: 7 camisetas oversize de TOCLEX, cada una con una escena de calle marcada a mano. Hechas en Sucre.\nActiva las notificaciones o escríbenos por WhatsApp y te avisamos.\n#TOCLEX #HazloTuyo #Marked"
+    },
+    {
+      "type": "historia",
+      "title": "Historias de cuenta regresiva · La esquina",
+      "phase": "expectativa",
+      "day": "D-1",
+      "format": "9:16, 1080x1920",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "purpose": "Juntar recordatorios, votos y contactos de WhatsApp la víspera.",
+      "uses": "Hechas en lote local (salida/historias-de-cuenta-regresiva-la-esquina/): la esquina vacía del set con un círculo lima en el charco de luz, recortes de 03, 02 y 05. Sticker de cuenta regresiva y encuesta de Instagram al publicar. 0 créditos.",
+      "copy": "Historia 1: MAÑANA. / sale MARKED. + sticker de cuenta regresiva «Sale MARKED» sobre la cortina. Historia 2: MAÑANA SALEN / las 7. Historia 3: ¿QUÉ MARCAS TÚ? / tu ritmo, tu gente o tu palabra + encuesta Tu ritmo / Tu gente / Tu palabra. Estado de WhatsApp: MAÑANA / sale. + Mañana a las 12 sale MARKED: 7 camisetas oversize de TOCLEX. Respóndeme y te mando las 7 apenas salgan."
+    },
+    {
+      "type": "portada",
+      "title": "Portada web de la colección",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "16:9, 2400x1350 + celular 4:5, 1224x1530",
+      "channels": [
+        "web"
+      ],
+      "purpose": "Primera impresión en la página de la colección y en el inicio de toclex.com, a donde van todos los enlaces desde D0.",
+      "uses": "Celular: la imagen principal 4:5 que ya existe (coverImageMobile). Escritorio: provisional sin IA, díptico de PIEZA ÚNICA y LOS DE SIEMPRE (salida/portada-web-de-la-coleccion/). La definitiva 16:9 es fase 2 (1 imagen con IA, con el estampado puesto en local). Sin texto encima: el nombre y el botón los pone la tienda.",
+      "copy": "Titular: MARCA LO TUYO. Subtítulo: MARKED, la nueva colección de TOCLEX: 7 camisetas oversize con escenas de la calle de noche marcadas a mano. Foto en la espalda, frase adelante. Hechas en Sucre. Botón: Ver las 7 camisetas. Línea bajo el botón: ¿Prefieres el chat? Escríbenos por WhatsApp."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 2 · Lanzamiento",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "9:16, 1080x1920; portada 4:5 centrada",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "purpose": "La pieza fuerte del día: las 7 espaldas puestas, cada una con lo que marca, y cómo pedir.",
+      "uses": "videos-toclex con Remotion, sin voz: fotos 9:16 de espalda de los 7 (fotos-pareja/NN-slug/02-espalda-9x16.jpg), frentes de 05 y 06, fotos de color, el set. 0 créditos. Versión con la pareja en movimiento: fase 2 (opcional). Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo en su propia línea; ningún trazo lima cruza el estampado.",
+      "copy": "0-2 s: la pareja con PIEZA ÚNICA en 9:16; texto HOY SALE MARKED. 2-16 s: las 7 espaldas, 2 s cada una, la cámara se acerca y un círculo lima se dibuja alrededor del estampado (sin tocarlo); una palabra por foto: TU ESTILO, TU RITMO, TU GENTE, TU BRILLO, TU PASO, TU CALMA, TU PALABRA. 16-18 s: frentes de SIN MIEDO y EN PAZ; texto Y ADELANTE, LA FRASE. 18-20 s: las 4 camisetas de color; texto EN 4 COLORES. 20-22 s: la esquina + logo; texto MARCA LO TUYO. + toclex.com. Portada 4:5: la pareja de LOS DE SIEMPRE + MARCA / lo tuyo. Caption: Marca lo tuyo.\nYa salió MARKED, la nueva colección de TOCLEX: 7 camisetas oversize con escenas de la calle de noche marcadas a mano. Tu estilo, tu ritmo, tu gente, tu palabra: cada una marca algo tuyo. Foto en la espalda, frase adelante. Hechas en Sucre.\nPídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+    },
+    {
+      "type": "historia",
+      "title": "Historias del lanzamiento",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "9:16, 1080x1920",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "purpose": "Llevar a comprar el mismo día: qué salió, para quién, colores y cómo pedir.",
+      "uses": "Hechas en lote local (salida/historias-del-lanzamiento/): fotos 9:16 de 01, 03 y 07, los 4 colores de 01 y CÓMO PEDIR. Sticker de enlace a toclex.com y de mención al publicar. 0 créditos.",
+      "copy": "Historia 1: HOY SALE / MARKED. Historia 2: ETIQUETA A / los de siempre. (sticker de mención) Historia 3: PARA QUIEN / cumple su palabra. Historia 4: EN 4 COLORES / y de S a XL. Historia 5: CÓMO PEDIR: 1 Escoge tu diseño en toclex.com, 2 Escoge color y talla, 3 Paga en la página o pide el link por WhatsApp + sticker de enlace. Estado de WhatsApp (historia 1): Ya salió MARKED, la nueva colección de TOCLEX. Dime cuál te gustó y te mando colores, tallas y el link de pago."
+    },
+    {
+      "type": "carrusel",
+      "title": "Carrusel Las 7",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "4:5, 1080x1350, 9 slides",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "purpose": "La colección completa para que cada quien escoja su número, con colores, tallas y cómo pedir.",
+      "uses": "Hecho en lote local (salida/carrusel-las-7/): portada con la idea, las 7 espaldas con la pareja (número escrito a mano, nombre y frase) y cierre con los 4 colores. En Facebook va como álbum. 0 créditos.",
+      "copy": "Caption: ¿Cuál marcas tú?\n01 Pieza única · 02 A mi ritmo · 03 Los de siempre · 04 Sin ruido · 05 Sin miedo · 06 En paz · 07 La promesa.\nCamiseta oversize unisex, foto en la espalda y frase adelante. [PRECIO], tallas S a XL, en negro, azul marino, vinotinto y blanco. Comenta el número de la tuya.\nYa disponible en toclex.com o por WhatsApp.\n#TOCLEX #HazloTuyo #Marked"
+    },
+    {
+      "type": "catalogo",
+      "title": "Catálogo de WhatsApp",
+      "phase": "lanzamiento",
+      "day": "D0",
+      "format": "1:1, 1080x1080",
+      "channels": [
+        "whatsapp"
+      ],
+      "purpose": "Vender por chat: una ficha por diseño que se entiende sin leer el mensaje.",
+      "uses": "Hecho en lote local (salida/catalogo-de-whatsapp/): ficha 1:1 por diseño con la espalda en la pareja y los 4 colores. Detrás van las fotos de producto que ya tiene la tienda. El dueño las sube al catálogo de WhatsApp Business. 0 créditos.",
+      "copy": "Descripción de cada producto en el catálogo: [NOMBRE] · camiseta oversize unisex TOCLEX. En la espalda, [LÍNEA DEL DISEÑO]. Adelante, la frase «[FRASE]». Negro, azul marino, vinotinto y blanco. Tallas S a XL. [PRECIO]. Escríbenos y te mandamos el link de pago. Mensaje a la lista de difusión (D0, 12:05): ¡Hola! Ya salió MARKED, la nueva colección de TOCLEX: 7 camisetas oversize. Te dejo el catálogo. Dime cuál te gustó, en qué color y talla, y te mando el link de pago."
+    },
+    {
+      "type": "lookbook",
+      "title": "Lookbook de la sesión",
+      "phase": "lanzamiento",
+      "day": "D+1",
+      "format": "4:5, 1080x1350, 10 en IG y 12 en la página",
+      "channels": [
+        "instagram",
+        "facebook",
+        "web"
+      ],
+      "purpose": "Mostrar la sesión completa: cómo se ven puestas, de espalda y de frente, en la esquina de noche.",
+      "uses": "Hecho en lote local (salida/lookbook-de-la-sesion/): portada MARKED / de noche, en la esquina. + 12 fotos con la pareja en orden que alterna calle y cortina. 0 créditos.",
+      "copy": "Caption: De noche, en la esquina.\nAsí se llevan las 7 de MARKED: oversize, foto en la espalda y frase adelante. Las fotos son de nuestra sesión en la calle.\nGuarda la que te guste y pídela en toclex.com o por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #Oversize"
+    },
+    {
+      "type": "catalogo",
+      "title": "Marketplace y grupos de Facebook",
+      "phase": "lanzamiento",
+      "day": "D+1",
+      "format": "1:1 y 4:5",
+      "channels": [
+        "facebook"
+      ],
+      "purpose": "Llegar a quien busca ropa en Marketplace y en los grupos de compra y venta de la zona.",
+      "uses": "La ficha 1:1 del catálogo + la espalda y el frente con la pareja (productos/NN-modelo-*-zoom.jpg) + una foto de color. Lo publica el dueño a mano; se renueva cada sábado con otra foto. 0 créditos.",
+      "copy": "Título: Camiseta oversize [NOMBRE] TOCLEX · negro, azul marino, vinotinto y blanco. Descripción: Camiseta oversize unisex de TOCLEX, colección MARKED. Espalda: [LÍNEA DEL DISEÑO], estampado de 32 cm de ancho. Frente: la frase «[FRASE]». Tallas S a XL (la M mide 60 cm de axila a axila y 74 cm de largo). [PRECIO]. [CIUDAD]. Escríbeme por aquí o por WhatsApp y te mando el link de pago."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 3 · ¿Cuál marcas tú?",
+      "phase": "lanzamiento",
+      "day": "D+2",
+      "format": "9:16, 1080x1920; portada 4:5",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "purpose": "Juego de fin de semana que pide comentar el número: más comentarios, más alcance.",
+      "uses": "videos-toclex con Remotion: las 7 espaldas en fila; un círculo lima salta de una a otra, cada vez más lento, y se queda en una. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo en su propia línea; ningún trazo lima cruza el estampado.",
+      "copy": "0-2 s: texto ¿CUÁL MARCAS TÚ? 2-11 s: el círculo lima salta entre las 7 espaldas (las fotos pasan detrás) y frena en una. 11-13 s: la elegida a pantalla completa, el círculo gotea; texto ¿TE TOCÓ LA TUYA? 13-15 s: logo + COMENTA EL NÚMERO. Caption: ¿Cuál marcas tú? Comenta el número.\n01 Pieza única · 02 A mi ritmo · 03 Los de siempre · 04 Sin ruido · 05 Sin miedo · 06 En paz · 07 La promesa. Las 7 están en toclex.com.\n#TOCLEX #HazloTuyo #Marked"
+    },
+    {
+      "type": "carrusel",
+      "title": "Carrusel por diseño (plantilla x7)",
+      "phase": "sostenimiento",
+      "day": "D+3",
+      "format": "4:5, 1080x1350, 4 slides por diseño",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "purpose": "Un diseño cada dos días: qué marca, la espalda puesta, el detalle del arte, la frase del frente y los colores.",
+      "uses": "Hecho en lote local (salida/carrusel-por-diseno-plantilla-x7/): 7 x 4 slides (espalda con la pareja, detalle del arte, frente con la frase, los 4 colores y cómo pedir), en el orden 03, 01, 07, 02, 05, 04, 06. 0 créditos. La app la reconoce como serie solo si el título lleva x12 (ver Lo que cuestiono).",
+      "copy": "Caption de cada diseño: los de texts.captions. Slide 1: TU [GENTE/ESTILO…]. + «frase». Slide 2: nombre + lo que pasa en la escena + DETALLE DE LA ESPALDA. Slide 3: la frase + y adelante, la frase. Slide 4: nombre + en 4 colores. + OVERSIZE · S A XL · TOCLEX.COM · O PÍDELA POR WHATSAPP."
+    },
+    {
+      "type": "reel",
+      "title": "Reel 4 · Una historia (plantilla x7)",
+      "phase": "sostenimiento",
+      "day": "D+4",
+      "format": "9:16, 1080x1920; portada 4:5",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "purpose": "Un reel corto por diseño, alternado con su carrusel: la escena se marca y la camiseta aparece puesta.",
+      "uses": "videos-toclex con Remotion, una por diseño en el orden 03, 01, 07, 02, 05, 04, 06: recorte de la escena (el trazo lima se dibuja), espalda 9:16 de la pareja, frente, colores. 0 créditos. Zona segura: todo texto desde y>=260 y hasta y<=1580; el logo en su propia línea; ningún trazo lima cruza el estampado.",
+      "copy": "0-2 s: la escena del diseño, el trazo lima se dibuja; texto con lo que marca (TU GENTE, TU ESTILO…). 2-6 s: la pareja de espaldas, la cámara se acerca al estampado; texto el nombre del diseño. 6-8 s: el frente con la frase; texto «la frase». 8-10 s: los 4 colores + logo; texto toclex.com. Caption: la del diseño en texts.captions."
+    },
+    {
+      "type": "carrusel",
+      "title": "De la foto a la camiseta",
+      "phase": "sostenimiento",
+      "day": "D+7",
+      "format": "4:5, 1080x1350, 5 slides",
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "purpose": "Mostrar cómo se hace un diseño (es verdad y da valor): de la escena a la camiseta puesta, con LOS DE SIEMPRE.",
+      "uses": "Hecho en lote local (salida/de-la-foto-a-la-camiseta/): la escena de prueba, la trama de puntos, el arte final, la lámina en 4 colores y la camiseta puesta. 0 créditos.",
+      "copy": "Slides: PRIMERO, la escena. · EN PUNTOS violeta y hueso. · Y LA MARCA, a mano. · EN 4 colores. · ASÍ QUEDA. Caption: Así se hizo LOS DE SIEMPRE.\nPrimero la escena: cinco amigos abrazados en la esquina. Después la pasamos a puntos violeta y hueso, y la marcamos a mano en lima: el círculo, las coronas y la X a los que solo llegan para la foto. Así queda en la camiseta oversize.\nEtiqueta a los tuyos. Está en toclex.com.\n#TOCLEX #HazloTuyo #Marked"
+    },
+    {
+      "type": "otro",
+      "title": "Los primeros en llevarla",
+      "phase": "sostenimiento",
+      "day": "D+11",
+      "format": "9:16 historias, 4:5 post y tarjeta 1:1",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp",
+        "tiktok"
+      ],
+      "purpose": "Prueba social: fotos reales de quienes ya la tienen.",
+      "uses": "Fotos de clientes con su permiso (se piden en la tarjeta de entrega); se republican tal cual con un marco de trama y un círculo lima a mano. community-toclex la arma con lo que llegue. 0 créditos.",
+      "copy": "Historia: YA LA MARCARON. + mención al cliente. Post: Ya la tienen.\nGracias a los primeros que se llevaron su MARKED. Si tienes la tuya, tómate una foto y etiquétanos: te compartimos.\nLas 7 siguen en toclex.com.\n#TOCLEX #HazloTuyo #Marked. Tarjeta de entrega: Gracias por tu compra. Si te tomas una foto con tu camiseta y nos etiquetas en Instagram, TikTok o Facebook, te compartimos. HAZLO TUYO."
+    },
+    {
+      "type": "post",
+      "title": "La promesa · Día de la Madre",
+      "phase": "sostenimiento",
+      "day": "D+20",
+      "format": "4:5 + historia 9:16",
+      "channels": [
+        "instagram",
+        "facebook",
+        "whatsapp"
+      ],
+      "purpose": "Usar la fecha de regalos de mayo con el diseño que habla de cuidar a los tuyos, sin cambiar la camiseta.",
+      "uses": "Las slides de LA PROMESA del carrusel por diseño (espalda y detalle de los meñiques) y su historia 3 del lanzamiento. 0 créditos.",
+      "copy": "Caption: Para la que nunca dejó que faltara nada.\nLA PROMESA: dos meñiques enganchados bajo el poste de la esquina, uno grande y uno pequeño. Adelante, «Que no falte nada». Camiseta oversize de TOCLEX para regalar el domingo, o para llevarla tú por ella.\nSi es para regalo, escríbenos por WhatsApp y te decimos si llega a tiempo.\n#TOCLEX #HazloTuyo #Marked"
+    }
+  ],
+  "texts": {
+    "headline": "Marca lo tuyo.",
+    "description": "MARKED es la nueva colección de TOCLEX: 7 camisetas oversize con escenas de la calle de noche marcadas a mano en verde lima. Cada una marca algo tuyo: tu estilo, tu ritmo, tu gente, tu brillo, tu paso, tu calma y tu palabra. Foto en la espalda, frase adelante. Unisex, tallas S a XL, en negro, azul marino, vinotinto y blanco. Hechas en Sucre.",
+    "cta": "Ver las 7 camisetas",
+    "hashtags": [
+      "#TOCLEX",
+      "#HazloTuyo",
+      "#Marked",
+      "#StreetwearColombia",
+      "#Sincelejo",
+      "#Oversize"
+    ],
+    "captions": [
+      {
+        "design": "01 PIEZA ÚNICA",
+        "text": "No naciste para ser copia.\nPIEZA ÚNICA: en la espalda, un paradero lleno de gente igual y uno solo marcado con corona y llamas. Adelante, la frase «No nací para ser copia». Camiseta oversize de TOCLEX, hecha en Sucre.\nPídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      },
+      {
+        "design": "02 A MI RITMO",
+        "text": "Nadie te apura.\nA MI RITMO: las 3 de la mañana, la calle vacía y alguien que la cruza a su tiempo, encerrado en un círculo de marcador. Adelante, «Nadie me apura». Camiseta oversize en negro, azul marino, vinotinto y blanco.\nEtiqueta a quien va a su paso y nadie lo cambia. Pídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      },
+      {
+        "design": "03 LOS DE SIEMPRE",
+        "text": "Etiqueta a los de siempre.\nLOS DE SIEMPRE: cinco amigos abrazados en la esquina, cada uno con su corona, y los que solo aparecen para la foto, tachados. Adelante, «Los mismos de la foto». Camiseta oversize de TOCLEX, hecha en Sucre.\nPídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      },
+      {
+        "design": "04 SIN RUIDO",
+        "text": "Una de cien.\nSIN RUIDO: veinte estrellas tachadas en el piso de la calle y una sola con corona. Para quien brilla sin hacer bulla. Adelante, «Una de cien». Camiseta oversize en 4 colores.\nPídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      },
+      {
+        "design": "05 SIN MIEDO",
+        "text": "El miedo se quedó atrás.\nSIN MIEDO: alguien sigue caminando de noche y su sombra se queda atrás, encerrada en un círculo lima. Adelante, «El miedo se quedó atrás». Para quien ya dio el paso. Camiseta oversize de TOCLEX, hecha en Sucre.\nPídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      },
+      {
+        "design": "06 EN PAZ",
+        "text": "De lo que se fue, algo nace.\nEN PAZ: un papel quemado en el piso y, de la ceniza, un brote verde. Para cerrar un ciclo con calma. Adelante, la frase completa. Camiseta oversize en 4 colores.\nPídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      },
+      {
+        "design": "07 LA PROMESA",
+        "text": "Que no falte nada.\nLA PROMESA: dos meñiques enganchados bajo el poste de la esquina, uno grande y uno pequeño, con un nudo y una corona. Para quien cumple su palabra. Camiseta oversize de TOCLEX, hecha en Sucre.\nEtiqueta a quien te la cumplió. Pídela en toclex.com (enlace en el perfil) o escríbenos por WhatsApp.\n#TOCLEX #HazloTuyo #Marked #StreetwearColombia #Sincelejo"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "day": "D-3",
+      "channel": "instagram",
+      "piece": "Teaser 1 · Todos iguales"
+    },
+    {
+      "day": "D-3",
+      "channel": "facebook",
+      "piece": "Teaser 1 · Todos iguales"
+    },
+    {
+      "day": "D-3",
+      "channel": "whatsapp",
+      "piece": "Teaser 1 · Todos iguales"
+    },
+    {
+      "day": "D-2",
+      "channel": "instagram",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-2",
+      "channel": "tiktok",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-2",
+      "channel": "facebook",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-2",
+      "channel": "whatsapp",
+      "piece": "Reel 1 · Teaser"
+    },
+    {
+      "day": "D-1",
+      "channel": "instagram",
+      "piece": "Historias de cuenta regresiva · La esquina"
+    },
+    {
+      "day": "D-1",
+      "channel": "facebook",
+      "piece": "Historias de cuenta regresiva · La esquina"
+    },
+    {
+      "day": "D-1",
+      "channel": "whatsapp",
+      "piece": "Historias de cuenta regresiva · La esquina"
+    },
+    {
+      "day": "D0",
+      "channel": "web",
+      "piece": "Portada web de la colección"
+    },
+    {
+      "day": "D0",
+      "channel": "instagram",
+      "piece": "Reel 2 · Lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "tiktok",
+      "piece": "Reel 2 · Lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "facebook",
+      "piece": "Reel 2 · Lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "instagram",
+      "piece": "Historias del lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "facebook",
+      "piece": "Historias del lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "whatsapp",
+      "piece": "Historias del lanzamiento"
+    },
+    {
+      "day": "D0",
+      "channel": "instagram",
+      "piece": "Carrusel Las 7"
+    },
+    {
+      "day": "D0",
+      "channel": "facebook",
+      "piece": "Carrusel Las 7"
+    },
+    {
+      "day": "D0",
+      "channel": "whatsapp",
+      "piece": "Catálogo de WhatsApp"
+    },
+    {
+      "day": "D+1",
+      "channel": "instagram",
+      "piece": "Lookbook de la sesión"
+    },
+    {
+      "day": "D+1",
+      "channel": "facebook",
+      "piece": "Lookbook de la sesión"
+    },
+    {
+      "day": "D+1",
+      "channel": "web",
+      "piece": "Lookbook de la sesión"
+    },
+    {
+      "day": "D+1",
+      "channel": "facebook",
+      "piece": "Marketplace y grupos de Facebook"
+    },
+    {
+      "day": "D+2",
+      "channel": "instagram",
+      "piece": "Reel 3 · ¿Cuál marcas tú?"
+    },
+    {
+      "day": "D+2",
+      "channel": "tiktok",
+      "piece": "Reel 3 · ¿Cuál marcas tú?"
+    },
+    {
+      "day": "D+2",
+      "channel": "facebook",
+      "piece": "Reel 3 · ¿Cuál marcas tú?"
+    },
+    {
+      "day": "D+3",
+      "channel": "instagram",
+      "piece": "Carrusel por diseño (plantilla x7)"
+    },
+    {
+      "day": "D+3",
+      "channel": "facebook",
+      "piece": "Carrusel por diseño (plantilla x7)"
+    },
+    {
+      "day": "D+4",
+      "channel": "instagram",
+      "piece": "Reel 4 · Una historia (plantilla x7)"
+    },
+    {
+      "day": "D+4",
+      "channel": "tiktok",
+      "piece": "Reel 4 · Una historia (plantilla x7)"
+    },
+    {
+      "day": "D+4",
+      "channel": "facebook",
+      "piece": "Reel 4 · Una historia (plantilla x7)"
+    },
+    {
+      "day": "D+7",
+      "channel": "instagram",
+      "piece": "De la foto a la camiseta"
+    },
+    {
+      "day": "D+7",
+      "channel": "facebook",
+      "piece": "De la foto a la camiseta"
+    },
+    {
+      "day": "D+11",
+      "channel": "instagram",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+11",
+      "channel": "facebook",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+11",
+      "channel": "whatsapp",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+11",
+      "channel": "tiktok",
+      "piece": "Los primeros en llevarla"
+    },
+    {
+      "day": "D+20",
+      "channel": "instagram",
+      "piece": "La promesa · Día de la Madre"
+    },
+    {
+      "day": "D+20",
+      "channel": "facebook",
+      "piece": "La promesa · Día de la Madre"
+    },
+    {
+      "day": "D+20",
+      "channel": "whatsapp",
+      "piece": "La promesa · Día de la Madre"
+    }
+  ],
+  "measure": [
+    "Expectativa (D-3 a D-1): alcance del Reel 1, personas que escriben al WhatsApp para que les avisen (meta 50 en la lista sumando CS y NG) y recordatorios activados. Si el teaser no rueda, el Reel 1 cambia su primera toma por la pareja de LOS DE SIEMPRE.",
+    "D0 a D+2: visitas y compras en toclex.com, mensajes de WhatsApp, reproducciones y guardados del Reel 2, comentarios con número en Las 7 y en el Reel 3.",
+    "Si hay alcance y no hay clics: fijar la historia CÓMO PEDIR, poner toclex.com en la primera línea del caption y responder cada comentario con el enlace en la primera hora.",
+    "Sostenimiento: guardados, compartidos y etiquetas por diseño; ventas por diseño, color y talla. Los 2 diseños que más etiquetan suben de turno en la serie; si un color vende más, va primero en sus fotos.",
+    "Vinotinto: si vende menos del 10 % en las dos primeras semanas, sale de la próxima tanda de impresión.",
+    "Todo: preguntar en el chat «¿por dónde nos viste?» y si es para regalo; mover el esfuerzo al canal que vende."
+  ],
+  "questions": [
+    "¿Se aprueba el lanzamiento el viernes 16 de abril de 2027 a las 12:00, con expectativa del 13 al 15?",
+    "¿El precio final es $50.000 (hoy provisional)? Los textos con precio esperan esa respuesta.",
+    "¿Se abre la venta el jueves 15 a las 6:00 p. m. solo para la lista de WhatsApp y los clientes de CS y NG (sin descuento)?",
+    "¿Cómo se abre la venta el día D: inventario por color y talla o bajo pedido (y con qué tiempo de entrega)? ¿Se oculta la colección en la tienda hasta el D-1?",
+    "¿Se autoriza la fase 2 (portada 16:9 con IA, unos 700 créditos; los clips son aparte y opcionales)?",
+    "¿Qué ciudad va en Marketplace y hay envíos a otras ciudades?"
+  ],
+  "style": {
+    "headingFont": "Anton",
+    "accentFont": "Permanent Marker",
+    "headingCase": "upper",
+    "paper": "#15121C",
+    "ink": "#EEE8DC",
+    "accent": "#B7E33A",
+    "mark": "#AA72FF",
+    "panel": "#0E0C12",
+    "markShape": "bar",
+    "background": "set",
+    "align": "left",
+    "notes": "Recortes de la escena sin el título (justo debajo): el marcado del paradero (01), el que cruza en su círculo (02), los cinco con corona (03), la estrella con corona (04), la sombra encerrada (05), el brote en la ceniza (06), los meñiques con nudo (07). Trama de noche detrás del texto; trazos lima a mano que no tocan el estampado."
+  }
+}

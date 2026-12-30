@@ -1,0 +1,449 @@
+{
+ "pieces": [
+  {
+   "title": "Teaser 1 · Todos iguales",
+   "assets": [
+    {
+     "file": "teaser-1-todos-iguales/01-teaser.jpg",
+     "label": "Post 4:5 · TODOS IGUALES. menos uno."
+    },
+    {
+     "file": "teaser-1-todos-iguales/02-estado-whatsapp.jpg",
+     "label": "Estado de WhatsApp 9:16 · FALTAN 3 DÍAS · ESCRÍBENOS Y TE AVISAMOS"
+    }
+   ]
+  },
+  {
+   "title": "Historias de cuenta regresiva · La esquina",
+   "assets": [
+    {
+     "file": "historias-de-cuenta-regresiva-la-esquina/01-manana.jpg",
+     "label": "Historia 1 · MAÑANA. sale MARKED. (el sticker de cuenta regresiva va sobre la cortina, entre el titular y el círculo)"
+    },
+    {
+     "file": "historias-de-cuenta-regresiva-la-esquina/02-salen-las-7.jpg",
+     "label": "Historia 2 · MAÑANA SALEN las 7."
+    },
+    {
+     "file": "historias-de-cuenta-regresiva-la-esquina/03-encuesta.jpg",
+     "label": "Historia 3 · ¿QUÉ MARCAS TÚ? (encuesta Tu ritmo / Tu gente / Tu palabra sobre la foto, abajo)"
+    },
+    {
+     "file": "historias-de-cuenta-regresiva-la-esquina/04-estado-whatsapp.jpg",
+     "label": "Estado de WhatsApp D-1 · MAÑANA sale."
+    }
+   ]
+  },
+  {
+   "title": "Carrusel Las 7",
+   "assets": [
+    {
+     "file": "carrusel-las-7/01-portada.jpg",
+     "label": "Slide 1 · MARCA lo tuyo. · 7 CAMISETAS OVERSIZE · DESLIZA"
+    },
+    {
+     "file": "carrusel-las-7/02-01-pieza-unica.jpg",
+     "label": "Slide 2 · 01 PIEZA ÚNICA · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/03-02-a-mi-ritmo.jpg",
+     "label": "Slide 3 · 02 A MI RITMO · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/04-03-los-de-siempre.jpg",
+     "label": "Slide 4 · 03 LOS DE SIEMPRE · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/05-04-sin-ruido.jpg",
+     "label": "Slide 5 · 04 SIN RUIDO · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/06-05-sin-miedo.jpg",
+     "label": "Slide 6 · 05 SIN MIEDO · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/07-06-en-paz.jpg",
+     "label": "Slide 7 · 06 EN PAZ · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/08-07-la-promesa.jpg",
+     "label": "Slide 8 · 07 LA PROMESA · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-las-7/09-cierre.jpg",
+     "label": "Slide 9 · ¿CUÁL ES LA TUYA? · los 4 colores y cómo pedir"
+    }
+   ]
+  },
+  {
+   "title": "Historias del lanzamiento",
+   "assets": [
+    {
+     "file": "historias-del-lanzamiento/01-01-pieza-unica.jpg",
+     "label": "Historia 1 · HOY SALE MARKED."
+    },
+    {
+     "file": "historias-del-lanzamiento/02-03-los-de-siempre.jpg",
+     "label": "Historia 2 · ETIQUETA A los de siempre."
+    },
+    {
+     "file": "historias-del-lanzamiento/03-07-la-promesa.jpg",
+     "label": "Historia 3 · PARA QUIEN cumple su palabra. (LA PROMESA)"
+    },
+    {
+     "file": "historias-del-lanzamiento/04-colores.jpg",
+     "label": "Historia 4 · EN 4 COLORES y de S a XL."
+    },
+    {
+     "file": "historias-del-lanzamiento/05-como-pedir.jpg",
+     "label": "Historia 5 · CÓMO PEDIR (sticker de enlace a toclex.com debajo de TOCA EL ENLACE)"
+    }
+   ]
+  },
+  {
+   "title": "Catálogo de WhatsApp",
+   "assets": [
+    {
+     "file": "catalogo-de-whatsapp/01-01-pieza-unica-ficha.jpg",
+     "label": "01 PIEZA ÚNICA · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/02-02-a-mi-ritmo-ficha.jpg",
+     "label": "02 A MI RITMO · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/03-03-los-de-siempre-ficha.jpg",
+     "label": "03 LOS DE SIEMPRE · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/04-04-sin-ruido-ficha.jpg",
+     "label": "04 SIN RUIDO · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/05-05-sin-miedo-ficha.jpg",
+     "label": "05 SIN MIEDO · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/06-06-en-paz-ficha.jpg",
+     "label": "06 EN PAZ · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    },
+    {
+     "file": "catalogo-de-whatsapp/07-07-la-promesa-ficha.jpg",
+     "label": "07 LA PROMESA · ficha 1:1 (espalda con la pareja y los 4 colores)"
+    }
+   ]
+  },
+  {
+   "title": "Carrusel por diseño (plantilla x7)",
+   "assets": [
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/03-03-los-de-siempre-1-espalda.jpg",
+     "label": "03 LOS DE SIEMPRE · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/03-03-los-de-siempre-2-detalle.jpg",
+     "label": "03 LOS DE SIEMPRE · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/03-03-los-de-siempre-3-frente.jpg",
+     "label": "03 LOS DE SIEMPRE · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/03-03-los-de-siempre-4-colores.jpg",
+     "label": "03 LOS DE SIEMPRE · slide 4 · los 4 colores y cómo pedir"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/01-01-pieza-unica-1-espalda.jpg",
+     "label": "01 PIEZA ÚNICA · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/01-01-pieza-unica-2-detalle.jpg",
+     "label": "01 PIEZA ÚNICA · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/01-01-pieza-unica-3-frente.jpg",
+     "label": "01 PIEZA ÚNICA · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/01-01-pieza-unica-4-colores.jpg",
+     "label": "01 PIEZA ÚNICA · slide 4 · los 4 colores y cómo pedir"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/07-07-la-promesa-1-espalda.jpg",
+     "label": "07 LA PROMESA · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/07-07-la-promesa-2-detalle.jpg",
+     "label": "07 LA PROMESA · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/07-07-la-promesa-3-frente.jpg",
+     "label": "07 LA PROMESA · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/07-07-la-promesa-4-colores.jpg",
+     "label": "07 LA PROMESA · slide 4 · los 4 colores y cómo pedir"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/02-02-a-mi-ritmo-1-espalda.jpg",
+     "label": "02 A MI RITMO · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/02-02-a-mi-ritmo-2-detalle.jpg",
+     "label": "02 A MI RITMO · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/02-02-a-mi-ritmo-3-frente.jpg",
+     "label": "02 A MI RITMO · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/02-02-a-mi-ritmo-4-colores.jpg",
+     "label": "02 A MI RITMO · slide 4 · los 4 colores y cómo pedir"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/05-05-sin-miedo-1-espalda.jpg",
+     "label": "05 SIN MIEDO · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/05-05-sin-miedo-2-detalle.jpg",
+     "label": "05 SIN MIEDO · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/05-05-sin-miedo-3-frente.jpg",
+     "label": "05 SIN MIEDO · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/05-05-sin-miedo-4-colores.jpg",
+     "label": "05 SIN MIEDO · slide 4 · los 4 colores y cómo pedir"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/04-04-sin-ruido-1-espalda.jpg",
+     "label": "04 SIN RUIDO · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/04-04-sin-ruido-2-detalle.jpg",
+     "label": "04 SIN RUIDO · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/04-04-sin-ruido-3-frente.jpg",
+     "label": "04 SIN RUIDO · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/04-04-sin-ruido-4-colores.jpg",
+     "label": "04 SIN RUIDO · slide 4 · los 4 colores y cómo pedir"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/06-06-en-paz-1-espalda.jpg",
+     "label": "06 EN PAZ · slide 1 · espalda con la pareja"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/06-06-en-paz-2-detalle.jpg",
+     "label": "06 EN PAZ · slide 2 · detalle del arte de la espalda"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/06-06-en-paz-3-frente.jpg",
+     "label": "06 EN PAZ · slide 3 · frente con la frase"
+    },
+    {
+     "file": "carrusel-por-diseno-plantilla-x7/06-06-en-paz-4-colores.jpg",
+     "label": "06 EN PAZ · slide 4 · los 4 colores y cómo pedir"
+    }
+   ]
+  },
+  {
+   "title": "Lookbook de la sesión",
+   "assets": [
+    {
+     "file": "lookbook-de-la-sesion/00-portada.jpg",
+     "label": "Portada para redes · MARKED de noche, en la esquina."
+    },
+    {
+     "file": "lookbook-de-la-sesion/01-01-pieza-unica-espalda.jpg",
+     "label": "Foto 1 · 01 PIEZA ÚNICA · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/02-01-pieza-unica-frente.jpg",
+     "label": "Foto 2 · 01 PIEZA ÚNICA · frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/03-02-a-mi-ritmo-espalda.jpg",
+     "label": "Foto 3 · 02 A MI RITMO · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/04-03-los-de-siempre-espalda.jpg",
+     "label": "Foto 4 · 03 LOS DE SIEMPRE · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/05-05-sin-miedo-frente.jpg",
+     "label": "Foto 5 · 05 SIN MIEDO · frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/06-04-sin-ruido-espalda.jpg",
+     "label": "Foto 6 · 04 SIN RUIDO · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/07-05-sin-miedo-espalda.jpg",
+     "label": "Foto 7 · 05 SIN MIEDO · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/08-03-los-de-siempre-frente.jpg",
+     "label": "Foto 8 · 03 LOS DE SIEMPRE · frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/09-06-en-paz-espalda.jpg",
+     "label": "Foto 9 · 06 EN PAZ · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/10-06-en-paz-frente.jpg",
+     "label": "Foto 10 · 06 EN PAZ · frente"
+    },
+    {
+     "file": "lookbook-de-la-sesion/11-07-la-promesa-espalda.jpg",
+     "label": "Foto 11 · 07 LA PROMESA · espalda"
+    },
+    {
+     "file": "lookbook-de-la-sesion/12-07-la-promesa-frente.jpg",
+     "label": "Foto 12 · 07 LA PROMESA · frente"
+    }
+   ]
+  },
+  {
+   "title": "Portada web de la colección",
+   "assets": [
+    {
+     "file": "portada-web-de-la-coleccion/01-banner-16x9-provisional.jpg",
+     "label": "Banner web 16:9 · provisional sin IA (díptico PIEZA ÚNICA + LOS DE SIEMPRE), sin texto"
+    },
+    {
+     "file": "portada-web-de-la-coleccion/02-recorte-movil-4x5.jpg",
+     "label": "Recorte móvil 4:5 · la imagen principal que ya existe"
+    }
+   ]
+  },
+  {
+   "title": "De la foto a la camiseta",
+   "assets": [
+    {
+     "file": "de-la-foto-a-la-camiseta/01-paso.jpg",
+     "label": "Slide 1 · PRIMERO, la escena."
+    },
+    {
+     "file": "de-la-foto-a-la-camiseta/02-paso.jpg",
+     "label": "Slide 2 · EN PUNTOS violeta y hueso."
+    },
+    {
+     "file": "de-la-foto-a-la-camiseta/03-paso.jpg",
+     "label": "Slide 3 · Y LA MARCA, a mano."
+    },
+    {
+     "file": "de-la-foto-a-la-camiseta/04-paso.jpg",
+     "label": "Slide 4 · EN 4 colores."
+    },
+    {
+     "file": "de-la-foto-a-la-camiseta/05-puesta.jpg",
+     "label": "Slide 5 · ASÍ QUEDA. puesta en Joel y Keila"
+    }
+   ]
+  },
+  {
+   "title": "Reel 1 · Teaser",
+   "assets": [
+    {
+     "file": "reel-1-teaser/01-teaser.mp4",
+     "label": "Reel 9:16 · 12 s · la mano marca el paradero, el que cruza y a los de siempre · FALTAN 2 DÍAS · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-1-teaser/01-teaser-portada.jpg",
+     "label": "Portada 4:5 · TODOS IGUALES. menos uno. · FALTAN 2 DÍAS"
+    }
+   ]
+  },
+  {
+   "title": "Reel 2 · Lanzamiento",
+   "assets": [
+    {
+     "file": "reel-2-lanzamiento/01-lanzamiento.mp4",
+     "label": "Reel 9:16 · 23 s · HOY SALE MARKED (portada + la pareja de frente en movimiento), las 7 espaldas con su «tu…», la frase (la pareja caminando), los 4 colores y toclex.com · 2 clips de IA de frente (Kling 3 Pro) · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-2-lanzamiento/01-lanzamiento-portada.jpg",
+     "label": "Portada 4:5 · MARCA lo tuyo."
+    }
+   ]
+  },
+  {
+   "title": "Reel 3 · ¿Cuál marcas tú?",
+   "assets": [
+    {
+     "file": "reel-3-cual-marcas-tu/01-cual-marcas-tu.mp4",
+     "label": "Reel 9:16 · 15 s · las 7 pasan bajo el círculo lima y frena en LOS DE SIEMPRE · COMENTA EL NÚMERO · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-3-cual-marcas-tu/01-cual-marcas-tu-portada.jpg",
+     "label": "Portada 4:5 · ¿CUÁL ES LA TUYA? con los 4 colores"
+    }
+   ]
+  },
+  {
+   "title": "Reel 4 · Una historia (plantilla x7)",
+   "assets": [
+    {
+     "file": "reel-4-una-historia-plantilla-x7/03-los-de-siempre.mp4",
+     "label": "03 LOS DE SIEMPRE · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/03-los-de-siempre-portada.jpg",
+     "label": "03 LOS DE SIEMPRE · Portada 4:5"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/01-pieza-unica.mp4",
+     "label": "01 PIEZA ÚNICA · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · el frente es la pareja en movimiento (clip de IA) · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/01-pieza-unica-portada.jpg",
+     "label": "01 PIEZA ÚNICA · Portada 4:5"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/07-la-promesa.mp4",
+     "label": "07 LA PROMESA · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/07-la-promesa-portada.jpg",
+     "label": "07 LA PROMESA · Portada 4:5"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/02-a-mi-ritmo.mp4",
+     "label": "02 A MI RITMO · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/02-a-mi-ritmo-portada.jpg",
+     "label": "02 A MI RITMO · Portada 4:5"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/05-sin-miedo.mp4",
+     "label": "05 SIN MIEDO · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · el frente es la pareja caminando (clip de IA) · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/05-sin-miedo-portada.jpg",
+     "label": "05 SIN MIEDO · Portada 4:5"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/04-sin-ruido.mp4",
+     "label": "04 SIN RUIDO · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · el frente va sin la frase en cuadro hasta arreglar la corona · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/04-sin-ruido-portada.jpg",
+     "label": "04 SIN RUIDO · Portada 4:5"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/06-en-paz.mp4",
+     "label": "06 EN PAZ · Reel 9:16 · 10 s · la escena se marca, la espalda puesta, el frente y los 4 colores · ambiente de calle y efectos propios, sin música (la canción se pone al publicar)"
+    },
+    {
+     "file": "reel-4-una-historia-plantilla-x7/06-en-paz-portada.jpg",
+     "label": "06 EN PAZ · Portada 4:5"
+    }
+   ]
+  }
+ ]
+}
