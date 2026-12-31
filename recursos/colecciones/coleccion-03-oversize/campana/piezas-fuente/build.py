@@ -472,8 +472,98 @@ def proceso():
     return res
 
 
+def marketplace():
+    """Marketplace y grupos de Facebook: por diseño la ficha, la espalda y el frente con la pareja y un color, en 1:1."""
+    title = 'Marketplace y grupos de Facebook'
+    slug = 'marketplace-y-grupos-de-facebook'
+    w = h = 1080
+    otro = {1: 'Vinotinto', 2: 'Azul Marino', 3: 'Vinotinto', 4: 'Azul Marino', 5: 'Vinotinto', 6: 'Azul Marino', 7: 'Vinotinto'}
+    for n in range(1, 8):
+        d = D[n]
+        base = d['slug']
+        shutil.copy(out('catalogo-de-whatsapp', f'{n:02d}-{base}-ficha.jpg'), out(slug, f'{base}-1-ficha.jpg'))
+        reg(title, f'{slug}/{base}-1-ficha.jpg', f'{n:02d} {d["name"]} · foto 1 · ficha (espalda y los 4 colores)')
+        for i, (src, cara) in enumerate([(zoom(n, 'espalda'), 'espalda'), (zoom(n, 'frente'), 'frente')], 2):
+            mk.save(mk.cover(src, w, h, ay=0.38), out(slug, f'{base}-{i}-{cara}.jpg'))
+            reg(title, f'{slug}/{base}-{i}-{cara}.jpg', f'{n:02d} {d["name"]} · foto {i} · {cara} con la pareja')
+        c = otro[n]
+        cs = c.lower().replace(' ', '-')
+        mk.save(mk.cover(color_foto(n, c), w, h, ay=0.5), out(slug, f'{base}-4-{cs}.jpg'))
+        reg(title, f'{slug}/{base}-4-{cs}.jpg', f'{n:02d} {d["name"]} · foto 4 · en {c.lower()}')
+    return []
+
+
+def primeros():
+    """Los primeros en llevarla: tarjeta de entrega, invitación (historia y post) y plantilla para la foto del cliente."""
+    title = 'Los primeros en llevarla'
+    slug = 'los-primeros-en-llevarla'
+    res = []
+    # 1 · tarjeta de entrega 1:1
+    w = h = 1080
+    img = fondo_noche(w, h, SET_ESQUINA, ay=0.6)
+    hb = mk.anton(img, (60, 52), 'GRACIAS POR', 96)
+    mk.marker(img, (70, hb[3] + 4), 'tu compra.', 58, angle=-3)
+    ph = mk.cover(zoom(3, 'espalda'), 960, 560, ay=0.42)
+    img.paste(frame(ph), (60 - 5, 300 - 5))
+    for i, t in enumerate(['SI TE TOMAS UNA FOTO CON TU CAMISETA', 'Y NOS ETIQUETAS EN INSTAGRAM, TIKTOK', 'O FACEBOOK, TE COMPARTIMOS.']):
+        mk.micro(img, (60, 900 + i * 40), t, 22, bar=(i == 0))
+    mk.logo(img, w - 60, h - 40, h=40)
+    mk.save(img, out(slug, '01-tarjeta-entrega.jpg'))
+    reg(title, f'{slug}/01-tarjeta-entrega.jpg', 'Tarjeta de entrega 1:1 · GRACIAS POR tu compra. · para imprimir y meter en el paquete')
+    # 2 · historia de invitación 9:16
+    w, h = 1080, 1920
+    img = mk.cover(foto916(5, 'espalda'), w, h, ay=0.5)
+    mk.trama(img, (0, 0, w, 520), side='top', solid=0.55)
+    mk.trama(img, (0, h - 520, w, h), side='bottom', solid=0.6)
+    hb = mk.anton(img, (72, 262), 'YA LA MARCARON.', 118)
+    mk.marker(img, (84, hb[3] + 6), '¿Ya encontraste la luna de la tuya?', 50, angle=-4)
+    mk.micro(img, (72, h - 470), 'ETIQUÉTANOS Y TE COMPARTIMOS', 24, fill=LIMA)
+    firma(img, bottom=h - 262)
+    mk.save(img, out(slug, '02-historia-invitacion.jpg'))
+    reg(title, f'{slug}/02-historia-invitacion.jpg', 'Historia 9:16 · YA LA MARCARON. ¿Ya encontraste la luna de la tuya? (mención al cliente encima)')
+    # 3 · post de invitación 4:5
+    img = placa_espalda(3, headline='YA LA TIENEN.', accent='Etiquétanos con la tuya.')
+    mk.save(img, out(slug, '03-post-invitacion.jpg'))
+    reg(title, f'{slug}/03-post-invitacion.jpg', 'Post 4:5 · YA LA TIENEN. · gracias a los primeros')
+    # 4 · plantilla para la foto real del cliente 9:16
+    img = fondo_noche(w, h, SET_ESQUINA, ay=0.5)
+    hb = mk.anton(img, (72, 262), 'YA TIENE', 130)
+    mk.marker(img, (84, hb[3] + 4), 'la suya.', 76, angle=-4)
+    y0 = hb[3] + 150
+    box = (90, y0, w - 90, h - 560)
+    hueco = Image.new('RGB', (box[2] - box[0], box[3] - box[1]), (34, 31, 40))
+    img.paste(frame(hueco, 8), (box[0] - 8, box[1] - 8))
+    mk.micro(img, (box[0] + 60, (box[1] + box[3]) // 2), 'FOTO REAL DEL CLIENTE', 26, fill=LIMA)
+    firma(img, bottom=h - 262)
+    mk.save(img, out(slug, '04-plantilla-foto-cliente.jpg'))
+    reg(title, f'{slug}/04-plantilla-foto-cliente.jpg', 'Plantilla 9:16 · YA TIENE la suya. · se pone encima la foto del cliente (con su permiso)')
+    return res
+
+
+def madre():
+    """La promesa · Día de la Madre: LA PROMESA para regalar, en 4:5 y en 9:16."""
+    title = 'La promesa · Día de la Madre'
+    slug = 'la-promesa-dia-de-la-madre'
+    img = placa_espalda(7, headline='PARA LA QUE', accent='nunca dejó que faltara nada.')
+    mk.save(img, out(slug, '01-post-4x5.jpg'))
+    reg(title, f'{slug}/01-post-4x5.jpg', 'Post 4:5 · PARA LA QUE nunca dejó que faltara nada. · LA PROMESA')
+    w, h = 1080, 1920
+    img = mk.cover(foto916(7, 'espalda'), w, h, ay=0.5)
+    mk.trama(img, (0, 0, w, 520), side='top', solid=0.55)
+    mk.trama(img, (0, h - 520, w, h), side='bottom', solid=0.6)
+    hb = mk.anton(img, (72, 262), 'PARA LA QUE', 124)
+    mk.marker(img, (84, hb[3] + 6), 'nunca dejó que faltara nada.', 52, angle=-4)
+    mk.micro(img, (72, h - 510), '07 LA PROMESA · «QUE NO FALTE NADA»', 24)
+    mk.micro(img, (72, h - 466), 'ESCRÍBENOS POR WHATSAPP SI ES PARA REGALO', 22, fill=LIMA, bar=False)
+    firma(img, bottom=h - 262)
+    mk.save(img, out(slug, '02-historia-9x16.jpg'))
+    reg(title, f'{slug}/02-historia-9x16.jpg', 'Historia 9:16 · PARA LA QUE nunca dejó que faltara nada. · cómo pedirla para regalo')
+    return []
+
+
 PIEZAS = {'teaser': teaser, 'cuenta': cuenta_regresiva, 'las7': las7, 'historias': historias_lanzamiento,
-          'catalogo': catalogo, 'diseno': por_diseno, 'lookbook': lookbook, 'portada': portada_web, 'proceso': proceso}
+          'catalogo': catalogo, 'diseno': por_diseno, 'lookbook': lookbook, 'portada': portada_web, 'proceso': proceso,
+          'marketplace': marketplace, 'primeros': primeros, 'madre': madre}
 
 if __name__ == '__main__':
     names = sys.argv[1:] or list(PIEZAS)
