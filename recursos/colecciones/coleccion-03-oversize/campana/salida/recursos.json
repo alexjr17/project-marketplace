@@ -311,12 +311,12 @@
    "title": "Portada web de la colección",
    "assets": [
     {
-     "file": "portada-web-de-la-coleccion/01-banner-16x9-provisional.jpg",
-     "label": "Banner web 16:9 · provisional sin IA (díptico PIEZA ÚNICA + LOS DE SIEMPRE), sin texto"
+     "file": "portada-web-de-la-coleccion/01-banner-16x9.jpg",
+     "label": "Banner web 16:9 · la imagen principal: Joel de espaldas con PIEZA ÚNICA y Keila de frente al fondo, sin texto"
     },
     {
      "file": "portada-web-de-la-coleccion/02-recorte-movil-4x5.jpg",
-     "label": "Recorte móvil 4:5 · la imagen principal que ya existe"
+     "label": "Recorte móvil 4:5 · la imagen principal"
     }
    ]
   },

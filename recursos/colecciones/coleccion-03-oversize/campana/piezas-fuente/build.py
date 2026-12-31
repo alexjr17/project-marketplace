@@ -408,19 +408,13 @@ def lookbook():
 
 
 def portada_web():
-    """Provisional sin IA: díptico 16:9 de dos fotos de la sesión, sin texto (la tienda pone el nombre)."""
+    """La imagen principal de la colección (Joel de espaldas y Keila de frente al fondo), en 16:9 y en 4:5."""
     title = 'Portada web de la colección'
     slug = 'portada-web-de-la-coleccion'
-    W, H = 2400, 1350
-    img = Image.new('RGB', (W, H), NOCHE)
-    a = mk.cover(foto(1, 'espalda'), W // 2 - 4, H, ay=0.45)
-    b = mk.cover(foto(3, 'espalda'), W // 2 - 4, H, ay=0.45)
-    img.paste(a, (0, 0))
-    img.paste(b, (W // 2 + 4, 0))
-    mk.save(img, out(slug, '01-banner-16x9-provisional.jpg'))
-    reg(title, f'{slug}/01-banner-16x9-provisional.jpg', 'Banner web 16:9 · provisional sin IA (díptico PIEZA ÚNICA + LOS DE SIEMPRE), sin texto')
+    shutil.copy(f'{DATA}/imagen-principal-16x9.jpg', out(slug, '01-banner-16x9.jpg'))
+    reg(title, f'{slug}/01-banner-16x9.jpg', 'Banner web 16:9 · la imagen principal: Joel de espaldas con PIEZA ÚNICA y Keila de frente al fondo, sin texto')
     shutil.copy(f'{DATA}/imagen-principal-4x5.jpg', out(slug, '02-recorte-movil-4x5.jpg'))
-    reg(title, f'{slug}/02-recorte-movil-4x5.jpg', 'Recorte móvil 4:5 · la imagen principal que ya existe')
+    reg(title, f'{slug}/02-recorte-movil-4x5.jpg', 'Recorte móvil 4:5 · la imagen principal')
     return []
 
 
